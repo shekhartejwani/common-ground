@@ -15,3 +15,9 @@ function addLibrary(L) {
   if (!L) try { const r = await box?.match('library') || (location.protocol !== 'file:' && await fetch('data/library.json')); if (r && r.ok !== false) L = await r.json(); } catch { }
   addLibrary(L);
 })();
+/* Sad or serious news always comes before anything else, even as the first message of a chat */
+const readFirst = readAs;
+readAs = q => !/^(meeting|what|how|should|can i|explain)\b/i.test(q) && ['died', 'serious', 'low', 'breakup'].includes(LINES.find(l => l[1].test(q))?.[0]) ? 'said' : readFirst(q);
+byId.ilegacy.t = 'Handing over the business and the family story'; IDX.find(d => d.x.id === 'ilegacy').t.delete('pass');
+const thinkFirst = think;
+think = (q, m) => { if (m !== 'scene' || !['died', 'serious'].includes(LINES.find(l => l[1].test(q))?.[0])) return thinkFirst(q, m); const x = byId.ksad; T.set = true; S.sad = true; S.last = { q, mode: m }; return { mode: m, tell: two(x), say: 'I am so sorry. I do not have the right words.', alts: [['Then, only if they want to', 'Would you like to tell me about them?']], tip: x.care, topic: x, safe: true }; };
