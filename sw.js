@@ -1,6 +1,6 @@
 /* Keeps a copy of the app on the device. Online: newest version first. Offline: the saved copy. */
-const V = 'common-ground-v4', LIB = 'common-ground-lib';
-const FILES = ['./', 'app.css', 'avatar.css', 'cards.js', 'quiz.js', 'extra.js', 'industry.js', 'depth.js', 'names.js', 'funds.js', 'places.js', 'more.js', 'avatar.js', 'lookup.js', 'sources.js', 'lines.js', 'mind.js', 'coach.js', 'app.js', 'grow.js', 'install.js', 'icon.svg', 'manifest.webmanifest', 'data/daily.json'];
+const V = 'common-ground-v5', LIB = 'common-ground-lib';
+const FILES = ['./', 'app.css', 'avatar.css', 'cards.js', 'quiz.js', 'extra.js', 'industry.js', 'depth.js', 'names.js', 'funds.js', 'places.js', 'more.js', 'avatar.js', 'lookup.js', 'sources.js', 'lines.js', 'mind.js', 'gemini.js', 'coach.js', 'app.js', 'grow.js', 'install.js', 'icon.svg', 'manifest.webmanifest', 'data/daily.json'];
 const EXTRA = ['https://cdn.jsdelivr.net/npm/@fontsource-variable/figtree@5.3.1/files/figtree-latin-wght-normal.woff2'];
 self.addEventListener('install', e => e.waitUntil((async () => {
   const c = await caches.open(V); await c.addAll(FILES.map(f => new Request(f, { cache: 'reload' })));
