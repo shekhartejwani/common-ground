@@ -1,25 +1,15 @@
 {
- "at": 1798612750441,
+ "at": 1798616191623,
  "items": [
   {
    "topic": "Markets",
-   "h": "Want to ride the 2027 market rally? Axis Direct names 9 stocks with up to 54% upside",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/want-to-ride-the-2027-market-rally-axis-direct-names-9-stocks-with-up-to-54-upside/slideshow/137159876.cms"
+   "h": "Micron shares fall 4.5% for seventh straight session: What's behind the decline?",
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/micron-shares-fall-4-5-for-seventh-straight-session-whats-behind-the-decline/slideshow/137161445.cms"
   },
   {
    "topic": "Markets",
-   "h": "Investors seek new winners on D-Street as blue-chip bets unravel",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/investors-seek-new-winners-on-d-street-as-blue-chip-bets-unravel/articleshow/137158662.cms"
-  },
-  {
-   "topic": "Markets",
-   "h": "HEG Advanced Materials among 5 stocks closing below VWAP. Do you own any?",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/heg-advanced-materials-among-5-stocks-closing-below-vwap-do-you-own-any/slideshow/137157698.cms"
-  },
-  {
-   "topic": "Business",
-   "h": "Discount retailer Poundstretcher on brink of administration",
-   "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss"
+   "h": "Critical Metals stock jumps: Why the Greenland rare-earth developer is back in focus",
+   "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/critical-metals-stock-jumps-why-the-greenland-rare-earth-developer-is-back-in-focus/slideshow/137161116.cms"
   },
   {
    "topic": "Business",
@@ -28,13 +18,13 @@
   },
   {
    "topic": "Business",
-   "h": "India's biggest corporate feuds that went public in 2026",
-   "url": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss"
+   "h": "The end of the world? Why some experts are worried - and others aren't",
+   "url": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss"
   },
   {
    "topic": "Companies in India",
-   "h": "Meta AI chief Alexandr Wang apologizes after facing backlash over ‘We’re such retards. Humans are so stupid’ remark",
-   "url": "https://www.livemint.com/companies/news/meta-ai-chief-alexandr-wang-apologises-after-facing-backlash-over-we-are-such-retards-humans-are-stupid-remark-11798605538428.html"
+   "h": "Merger News: Ashok Leyland completes amalgamation of subsidiary Hinduja Leyland Finance with NDL Ventures",
+   "url": "https://www.livemint.com/companies/merger-news-ashok-leyland-completes-amalgamation-of-subsidiary-hinduja-leyland-finance-with-ndl-ventures-11798612690898.html"
   },
   {
    "topic": "Companies in India",
@@ -42,39 +32,29 @@
    "url": "https://www.livemint.com/companies/news/bengalurubased-deeptech-startup-minus-zero-to-wind-down-operations-after-five-years-announces-co-founder-here-s-why-11798601067784.html"
   },
   {
-   "topic": "Companies in India",
-   "h": "FBI to investigate as Google says hacker stole software code from recently released AI models",
-   "url": "https://www.livemint.com/companies/news/fbi-to-investigate-as-google-says-hacker-stole-software-code-from-recently-released-ai-models-11798598159619.html"
+   "topic": "Reserve Bank of India",
+   "h": "RBI invites public comments on the Reserve Bank of India (Non-Banking Financial Companies – Branch Authorisation) Second Amendment Directions",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64278"
+  },
+  {
+   "topic": "SEBI",
+   "h": "Advertisement Code for Online Bond Platform Providers (OBPPs)",
+   "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/advertisement-code-for-online-bond-platform-providers-obpps-_106527.html"
+  },
+  {
+   "topic": "US Federal Reserve",
+   "h": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm"
   },
   {
    "topic": "World",
-   "h": "Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
+   "h": "Trump says US talking to Cuba 'on daily basis' after strikes",
    "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
   },
   {
    "topic": "World",
    "h": "Cuba backlash puts distance between US and European allies",
    "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "topic": "World",
-   "h": "Cubans tell of anxiety and fears over what could follow US strikes",
-   "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "topic": "Sport",
-   "h": "Rulli justifies Donnarumma call but Man City fail to put pressure on Arsenal",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cw2334r01velo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "topic": "Sport",
-   "h": "'Passports out for Farke' - why Leeds fans are dreaming of Europe",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cqrkkn8jzlgpo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "topic": "Sport",
-   "h": "Spurs on the up but De Zerbi must fix obvious striker flaw",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cm3vvw70lek6o?at_medium=RSS&at_campaign=rss"
   },
   {
    "topic": "Watches",
@@ -87,11 +67,6 @@
    "url": "https://www.hodinkee.com/articles/the-4-story-of-26-climbing-high-with-the-vacheron-constantin-overseas-dual-time-cardinal-points"
   },
   {
-   "topic": "Watches",
-   "h": "Year In Review: The #5 Story of '26: The Swatch x Audemars Piguet Royal Pop (Impressions, Live Photos, And More)",
-   "url": "https://www.hodinkee.com/articles/the-5-story-of-26-the-swatch-x-audemars-piguet-royal-pop-impressions-live-photos-and-more"
-  },
-  {
    "topic": "Cars, homes and wine",
    "h": "Oceanco’s Award-Winning 197-Foot Superyacht Has a New Owner",
    "url": "https://robbreport.com/motors/marine/oceanco-alfa-g-superyacht-sale-1238934821/"
@@ -100,11 +75,6 @@
    "topic": "Cars, homes and wine",
    "h": "Suntory Made a Mellow Scotch and Japanese Whisky Blend to Appeal to Young Drinkers",
    "url": "https://robbreport.com/food-drink/spirits/suntory-gate-blend-of-scotch-and-japanese-whisky-1238935447/"
-  },
-  {
-   "topic": "Cars, homes and wine",
-   "h": "Ukraine Has Evacuated Nearly 800 Artifacts to the Louvre and Other European Museums",
-   "url": "https://robbreport.com/lifestyle/news/ukraine-evacuates-museum-artifacts-louvre-museum-1238934068/"
   },
   {
    "topic": "Art",
@@ -117,9 +87,39 @@
    "url": "https://www.theartnewspaper.com/2026/12/29/what-can-we-expect-from-the-art-market-in-2027"
   },
   {
-   "topic": "Art",
-   "h": "The must-see exhibitions of 2027: from Rembrandt to Caravaggio and Frida Kahlo",
-   "url": "https://www.theartnewspaper.com/2026/12/29/the-must-see-exhibitions-of-2027-from-rembrandt-to-caravaggio-and-frida-kahlo"
+   "topic": "Travel",
+   "h": "Anglesey in miniature: a two-day winter walk around Holy Island",
+   "url": "https://www.theguardian.com/travel/2026/dec/30/anglesey-coastal-walk-holy-island-wales-hiking"
+  },
+  {
+   "topic": "World heritage",
+   "h": "Renewing momentum for World Heritage conservation in Papua New Guinea",
+   "url": "https://whc.unesco.org/en/news/2949"
+  },
+  {
+   "topic": "Food",
+   "h": "Lemongrass poussin, celeriac som tam and passion fruit creme brulee: Ravinder Bhogal’s New Year’s Eve recipes",
+   "url": "https://www.theguardian.com/food/2026/dec/30/lemongrass-poussin-celeriac-som-tam-and-passion-fruit-creme-brulee-recipes-ravinder-bhogal"
+  },
+  {
+   "topic": "Books",
+   "h": "The Last Best Place on the Internet by Richard Cooke review – how Wikipedia conquered the world",
+   "url": "https://www.theguardian.com/books/2026/dec/30/the-last-best-place-on-the-internet-by-richard-cooke-review-how-wikipedia-conquered-the-world"
+  },
+  {
+   "topic": "History and culture",
+   "h": "'It's Amazing': Meet China's Rare All-White Panda, Which Wildlife Researchers Tracked for Seven Years as He Grew Into an Adult",
+   "url": "https://www.smithsonianmag.com/smart-news/its-amazing-meet-chinas-rare-all-white-panda-which-wildlife-researchers-tracked-for-seven-years-as-he-grew-into-an-adult-180990119/"
+  },
+  {
+   "topic": "Sport in India",
+   "h": "Newsmakers of 2026",
+   "url": "https://www.thehindu.com/news/national/newsmakers-of-2026/article71864029.ece"
+  },
+  {
+   "topic": "Sport",
+   "h": "Rulli justifies Donnarumma call but Man City fail to put pressure on Arsenal",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cw2334r01velo?at_medium=RSS&at_campaign=rss"
   },
   {
    "topic": "Studying abroad",
@@ -127,14 +127,19 @@
    "url": "https://thepienews.com/the-year-in-review-the-stories-that-shaped-international-education-in-australia-in-2026/"
   },
   {
-   "topic": "Studying abroad",
-   "h": "Kazakhstan’s TNE strategy with a regional impact",
-   "url": "https://thepienews.com/kazakhstans-tne-strategy-with-a-regional-impact/"
+   "topic": "Research",
+   "h": "When should you really start focusing on heart health? As soon as possible.",
+   "url": "https://news.harvard.edu/gazette/story/2026/12/when-should-you-really-start-focusing-on-heart-health-as-soon-as-possible/"
   },
   {
-   "topic": "Studying abroad",
-   "h": "University of Delaware vice provost wins lifetime achievement award",
-   "url": "https://thepienews.com/university-of-delaware-vice-provost-wins-lifetime-achievement-award/"
+   "topic": "Health",
+   "h": "Scientists discover a hidden weakness in drug-resistant breast cancer",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261229020631.htm"
+  },
+  {
+   "topic": "Space",
+   "h": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/"
   }
  ],
  "figs": [
@@ -156,11 +161,11 @@
   ],
   [
    "Gold, 1 ounce (by gold token)",
-   "$3,548"
+   "$3,541"
   ],
   [
    "Bitcoin",
-   "$48,599"
+   "$48,462"
   ]
  ],
  "leaders": [
@@ -273,5 +278,17 @@
   "title": "Antarctica",
   "text": "Antarctica is Earth's southernmost and least-populated continent. Situated almost entirely south of the Antarctic Circle and surrounded by the Southern Ocean, it contains the geographic South Pole. Antarctica is the fifth-largest continent, being about 40% larger than Europe, and has an area of 14,200,000 km2 (5,500,000 sq mi). Most of Antarctica is covered by the Antarctic ice sheet, with an average thickness of 1.9 km (1.2 mi).",
   "url": "https://en.wikipedia.org/wiki/Antarctica"
- }
+ },
+ "onday": [
+  {
+   "y": 1940,
+   "t": "The Arroyo Seco Parkway, one of the first freeways built in the U.S., connecting downtown Los Angeles with Pasadena, California, was officially dedicated.",
+   "u": "https://en.wikipedia.org/wiki/Arroyo_Seco_Parkway"
+  },
+  {
+   "y": 1902,
+   "t": "The Discovery Expedition under Robert Falcon Scott attained a new Farthest South point in Antarctica.",
+   "u": "https://en.wikipedia.org/wiki/Discovery_Expedition"
+  }
+ ]
 }

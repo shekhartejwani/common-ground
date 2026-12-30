@@ -1,0 +1,19 @@
+/* Guide portraits */
+.face{display:block;position:relative;flex:none;overflow:hidden;border-radius:50%;background:linear-gradient(165deg,#fdfeff,#d3e3fb 50%,#b3c4f3);box-shadow:0 0 0 1px #9fb6e055,0 2px 6px #3c64a01f}
+.face img{position:absolute;width:116%;height:auto;max-width:none;left:-8%;top:5%;margin:0;border-radius:0;pointer-events:none;user-select:none}
+.stage{height:auto;overflow:visible;padding:22px 0 20px;align-items:center}
+.face.big{width:172px;height:172px;margin:0;animation:none;box-shadow:0 0 0 6px light-dark(#ffffffb8,#33446a),0 18px 44px #3c64a038}
+.face.side{width:92px;height:92px;box-shadow:0 0 0 4px light-dark(#ffffffb8,#33446a),0 10px 26px #3c64a02b}
+.face.mini,.rep .face{width:42px;height:42px}
+.hrow{align-items:center;margin-bottom:14px}.hrow h1{padding-bottom:0;margin-bottom:0}
+.gbtn{border-radius:999px;padding:5px 16px 5px 6px}
+.big.talks{animation:glow 1.4s ease-in-out infinite}
+@keyframes glow{50%{box-shadow:0 0 0 12px light-dark(#ffffff80,#33446a88),0 18px 44px #3c64a038}}
+@media(min-width:900px){.stage{height:auto;padding-top:34px}.face.big{width:200px;height:200px}}
+@media(max-width:420px){.face.side{width:72px;height:72px}.hrow h1{padding-bottom:0}.rep .face{width:36px;height:36px}}
+@media(prefers-reduced-motion:reduce){.big.talks{animation:none}}
+/* Chat */
+.tell{font-size:17px;line-height:1.55;margin:0 0 10px}.cue{color:var(--mut);font-size:14px;margin:14px 0 2px}.next .q{margin:0 0 10px}
+.alt{margin:0 0 6px;padding-left:12px;border-left:2px solid light-dark(#c9d9f3,#3a4b6d)}.alt b{display:block;color:var(--mut);font-size:13px;font-weight:600}
+.flip{background:none;border:0;padding:4px 0 4px 8px;color:inherit;font:inherit;font-weight:500;text-decoration:underline;opacity:.9;cursor:pointer;min-height:28px}
+.acts{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:12px;font-size:15px}.acts a,.acts .lnk{min-height:32px;display:inline-flex;align-items:center}.aiopt{margin:18px 0}
