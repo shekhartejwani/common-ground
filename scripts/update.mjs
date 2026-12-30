@@ -2,8 +2,6 @@
 import { readFile, writeFile } from 'node:fs/promises';
 import { execSync } from 'node:child_process';
 import vm from 'node:vm';
-import { bank } from './bank.mjs';
-import { reading } from './reading.mjs';
 const UA = { 'User-Agent': 'Mozilla/5.0 (compatible; CommonGround/1.0; +https://github.com/shekhartejwani/common-ground)', Accept: '*/*' };
 const OUT = new URL('../data/daily.json', import.meta.url);
 const old = JSON.parse(await readFile(OUT, 'utf8').catch(() => '{}'));
@@ -117,6 +115,6 @@ if (lib.day !== day || lib.items.length < FIRST) {
   }, null);
   if (add.length) console.log('Lessons added:', add.map(x => x.t).join(' | '));
 }
-await safe('Reading room', () => reading(get), 1);
-await safe('Subject bank', () => bank(get, plain, Date.now() + 15e4), 1);
+// The other jobs, each in its own file. The list is in jobs.json
+for (const n of JSON.parse(await readFile(new URL('./jobs.json', import.meta.url), 'utf8'))) await safe(n, async () => (await import(`./${n}.mjs`))[n](get, plain, Date.now() + 15e4), 1);
 if (process.env.GITHUB_ACTIONS) execSync('git add data');

@@ -1,0 +1,83 @@
+// Builds the calendar for the coming years: data/calendar.json for the app, and data/calendar.ics for Google Calendar and phones.
+// Festivals come from Google's public holiday calendars. The position of sun and moon is calculated here: it fills the gaps and checks Google.
+import { readFile, writeFile } from 'node:fs/promises';
+import vm from 'node:vm';
+const R = Math.PI / 180, sin = x => Math.sin(x * R), cos = x => Math.cos(x * R), mod = (x, n = 360) => ((x % n) + n) % n, two = n => String(n).padStart(2, '0');
+/* Longitudes of sun and moon in degrees (Meeus, shortened). jd: Julian day in world time */
+const T0 = jd => (jd + 75 / 86400 - 2451545) / 36525;
+export function sun(jd) { const t = T0(jd), M = 357.52911 + 35999.05029 * t, C = (1.914602 - .004817 * t) * sin(M) + .019993 * sin(2 * M) + .000289 * sin(3 * M), O = 125.04 - 1934.136 * t; return mod(280.46646 + 36000.76983 * t + C - .00569 - .00478 * sin(O)); }
+const LUN = [[0, 0, 1, 0, 6288774], [2, 0, -1, 0, 1274027], [2, 0, 0, 0, 658314], [0, 0, 2, 0, 213618], [0, 1, 0, 0, -185116], [0, 0, 0, 2, -114332], [2, 0, -2, 0, 58793], [2, -1, -1, 0, 57066], [2, 0, 1, 0, 53322], [2, -1, 0, 0, 45758], [0, 1, -1, 0, -40923], [1, 0, 0, 0, -34720], [0, 1, 1, 0, -30383], [2, 0, 0, -2, 15327], [0, 0, 1, 2, -12528], [0, 0, 1, -2, 10980], [4, 0, -1, 0, 10675], [0, 0, 3, 0, 10034], [4, 0, -2, 0, 8548], [2, 1, -1, 0, -7888], [2, 1, 0, 0, -6766], [1, 0, -1, 0, -5163], [1, 1, 0, 0, 4987], [2, -1, 1, 0, 4036], [2, 0, 2, 0, 3994], [4, 0, 0, 0, 3861], [2, 0, -3, 0, 3665], [0, 1, -2, 0, -2689], [2, 0, -1, 2, -2602], [2, -1, -2, 0, 2390], [1, 0, 1, 0, -2348], [2, -2, 0, 0, 2236], [0, 1, 2, 0, -2120], [0, 2, 0, 0, -2069], [2, -2, -1, 0, 2048], [2, 0, 1, -2, -1773], [2, 0, 0, 2, -1595], [4, -1, -1, 0, 1215], [0, 0, 2, 2, -1110]];
+export function moon(jd) { const t = T0(jd), D = 297.8501921 + 445267.1114034 * t, M = 357.5291092 + 35999.0502909 * t, N = 134.9633964 + 477198.8675055 * t, F = 93.272095 + 483202.0175233 * t, e = 1 - .002516 * t, O = 125.04 - 1934.136 * t; let s = 0; for (const [d, m, n, f, a] of LUN) s += a * e ** Math.abs(m) * sin(d * D + m * M + n * N + f * F); s += 3958 * sin(119.75 + 131.849 * t) + 1962 * sin(218.3164477 + 481267.88123421 * t - F) + 318 * sin(53.09 + 479264.29 * t); return mod(218.3164477 + 481267.88123421 * t + s / 1e6 - .00478 * sin(O)); }
+const elong = jd => mod(moon(jd) - sun(jd)), AYAN = jd => 23.853 + (jd - 2451545) / 365.25 * .013972, sign = jd => Math.floor(mod(sun(jd) - AYAN(jd)) / 30);
+/* Days in India. A day is counted by its midnight in Delhi (half past six in the evening, world time) */
+const jd0 = (y, m, d) => Date.UTC(y, m - 1, d) / 864e5 + 2440587.5 - 5.5 / 24, dateOf = jd => new Date((jd + 5.5 / 24 - 2440587.5) * 864e5), iso = jd => dateOf(jd).toISOString().slice(0, 10);
+function rise(j, set) { const lat = 28.61, lon = 77.21, noon = j + .5; let t = noon; for (let i = 0; i < 3; i++) { const n = t - 2451545, L = sun(t), dec = Math.asin(sin(23.439) * sin(L)) / R, ra = mod(Math.atan2(cos(23.439) * sin(L), cos(L)) / R), eq = (mod(280.46 + .9856474 * n - ra + 180) - 180) * 4, H = Math.acos((sin(-.833) - sin(lat) * sin(dec)) / (cos(lat) * cos(dec))) / R; t = j + (720 - 4 * (lon - 82.5) - eq + (set ? 4 : -4) * H) / 1440; } return t; }
+const tithi = jd => Math.floor(elong(jd) / 12) + 1; // 1 to 15 bright half, 16 to 30 dark half
+/* Lunar months between new moons. Named by the sign that the sun enters: 0 is Chaitra. No sign entered: an extra month */
+function months(y) {
+  const out = []; let j = jd0(y - 1, 11, 1), prev = elong(j); const nm = [];
+  for (; j < jd0(y + 1, 3, 1); j += .25) { const e = elong(j + .25); if (e < prev - 180) { let a = j, b = j + .25; for (let i = 0; i < 25; i++) { const c = (a + b) / 2; elong(c) > 180 ? a = c : b = c; } nm.push(b); } prev = e; }
+  for (let i = 0; i < nm.length - 1; i++) { const s = sign(nm[i]), n = sign(nm[i + 1]); out.push({ a: nm[i], b: nm[i + 1], m: mod(s + 1, 12), extra: s === n }); } return out;
+}
+/* The day on which a tithi rules. when: at sunrise, noon, dusk or midnight */
+function dayOf(ms, y, m, t, when = 'rise') {
+  for (const x of ms) if (x.m === m && !x.extra) { const j0 = jd0(...iso(x.a - 1).split('-').map(Number)); let fall = null; for (let k = 0; k < 33; k++) { const j = j0 + k, p = when === 'noon' ? (rise(j) + rise(j, 1)) / 2 : when === 'dusk' ? rise(j, 1) + .03 : when === 'night' ? (rise(j, 1) + rise(j + 1)) / 2 : rise(j); if (p < x.a || p > x.b + 1) continue; const at = tithi(p); if (at === t && p <= x.b) { if (iso(j).startsWith(y + '')) return iso(j); break; } if (at === t + 1 && fall === null && k > t - 3) { fall = j; const s = iso(j - 1); if (s.startsWith(y + '')) return s; break; } } } return null;
+}
+const addDays = (s, n) => iso(jd0(...s.split('-').map(Number)) + n);
+export function sky(y) { // full and new moons, and Ekadashi, by the tithi at sunrise
+  const ek = [], pu = [], am = []; for (let m = 0; m < 12; m++) { ek.push([]); pu.push([]); am.push([]); }
+  for (let j = jd0(y - 1, 12, 30); iso(j) <= `${y}-12-31`; j++) { const t = tithi(rise(j)), n = tithi(rise(j + 1)); for (const [k, L] of [[11, ek], [26, ek], [15, pu], [30, am]]) { const own = t === k && n !== k || t === k - 1 && n === (k === 30 ? 1 : k + 1); if (own) { const s = iso(j); if (s.startsWith(y + '')) L[+s.slice(5, 7) - 1].push(+s.slice(8)); } } }
+  return { ek: ek.map(x => x.join(' ')), pu: pu.map(x => x.join(' ')), am: am.map(x => x.join(' ')) };
+}
+/* name in the app's own list | words in Google's calendar | lunar month, tithi, time of day | name to show, if different */
+const FEST = [
+  ['Lohri', '', '01-13'], ['Uttarayan', '', '01-14'], ['Makar Sankranti and Pongal', 'Makar Sankranti'], ['Republic Day', 'Republic Day', '01-26'], ['Vasant Panchami', 'Vasant Panchami', [10, 5, 'noon']], ['Maha Shivaratri', 'Maha Shivaratri', [10, 29, 'night']],
+  ['Holi', 'Holi', [11, 15, 'dusk', 1]], ['Gudi Padwa, Ugadi, Cheti Chand and Navratri', 'Gudi Padwa', [0, 1]], ['Baisakhi, Vishu, Tamil new year and Ambedkar Jayanti', 'Ambedkar Jayanti', '04-14'], ['Ram Navami', 'Rama Navami', [0, 9, 'noon']], ['Mahavir Jayanti', 'Mahavir Jayanti', [0, 13]], ['Hanuman Jayanti', '', [0, 15]],
+  ['Gujarat Day and Maharashtra Day', '', '05-01'], ['Akshaya Tritiya', '', [1, 3]], ['Buddha Purnima', 'Buddha Purnima', [1, 15]], ['Nirjala Ekadashi', '', [2, 11]], ['Rath Yatra', 'Rath Yatra', [3, 2]], ['Devshayani Ekadashi: Chaturmas begins', '', [3, 11]], ['Guru Purnima', '', [3, 15]], ['Nag Panchami', '', [4, 5]],
+  ['Independence Day', 'Independence Day', '08-15'], ['Raksha Bandhan', 'Raksha Bandhan', [4, 15]], ['Janmashtami', 'Janmashtami', [4, 23, 'night']], ['Ganesh Chaturthi', 'Ganesh Chaturthi', [5, 4, 'noon']], ['Onam', 'Onam'], ['Anant Chaturdashi', '', [5, 14]], ['Navratri begins', 'First Day of Sharad Navratri', [6, 1]],
+  ['Gandhi Jayanti', 'Mahatma Gandhi Jayanti', '10-02'], ['Durga Ashtami', 'Maha Ashtami', [6, 8]], ['Dussehra', 'Dussehra', [6, 10, 'noon']], ['Sharad Purnima', '', [6, 15, 'night']], ['Karwa Chauth', 'Karaka Chaturthi', [6, 19, 'dusk']], ['Dhanteras', '', [6, 28, 'dusk']], ['Diwali', 'Diwali/Deepavali', [6, 30, 'dusk']], ['Gujarati new year and Govardhan Puja', '', [7, 1]], ['Bhai Dooj', 'Bhai Duj', [7, 2, 'noon']], ['Chhath Puja', 'Chhat Puja', [7, 6]], ['Dev Uthani Ekadashi: weddings begin again', '', [7, 11]], ['Guru Nanak Jayanti and Dev Deepawali', 'Guru Nanak Jayanti', [7, 15]], ['Gita Jayanti', '', [8, 11]],
+  ['Good Friday', 'Good Friday'], ['Easter Sunday', '@christian Easter Sunday'], ['Passover begins in the evening', '@jewish Passover Eve'], ['Rosh Hashanah begins in the evening', '@jewish Rosh Hashana Eve'], ['Christmas', 'Christmas', '12-25'], ['New Year\'s Eve', '', '12-31'], ['Lunar New Year and Mauni Amavasya', '@china Chinese New Year', null, 'Lunar New Year'], ['Navroz and Holika Dahan', '', '03-21', 'Navroz'],
+  ['Ramadan begins, about now', 'Ramadan Start'], ['Eid al-Fitr, about now', 'Ramzan Id'], ['Eid al-Adha (Bakrid), about now', 'Bakrid'], ['Muharram (Ashura), about now', 'Muharram/Ashura'], ['Union Budget, expected', '', '02-01'], ['Financial year ends', '', '03-31'], ['New financial year', '', '04-01']];
+const GCAL = c => `https://calendar.google.com/calendar/ical/en.${c}%23holiday%40group.v.calendar.google.com/public/basic.ics`;
+const events = t => t.replace(/\r\n[ \t]/g, '').replace(/\r/g, '').split('BEGIN:VEVENT').slice(1).map(e => [e.match(/DTSTART[^:]*:(\d{8})/)?.[1].replace(/(\d{4})(\d\d)(\d\d)/, '$1-$2-$3'), e.match(/SUMMARY:(.*)/)?.[1]]).filter(e => e[0] && e[1]);
+/* Sport and art: dates from Wikidata, once somebody has entered them */
+const SHOWS = [['Wimbledon', y => `${y} Wimbledon Championships`], ['Monaco Grand Prix', y => `${y} Monaco Grand Prix`], ['Cricket World Cup', y => y % 4 === 3 ? `${y} Cricket World Cup` : ''], ['Olympic Games', y => y % 4 === 0 ? `${y} Summer Olympics` : ''], ['Football World Cup', y => y % 4 === 2 ? `${y} FIFA World Cup` : ''], ['G20 summit', y => `${y} G20 summit`]];
+export function festivals(y, G) {
+  const ms = months(y), out = [], miss = [], has = c => (G[c] || []).some(e => e[0].startsWith(y + ''));
+  for (const [ref, word, rule, show] of FEST) {
+    const cal = word.match(/^@(\w+) /)?.[1] || 'indian', w = word.replace(/^@\w+ /, ''), g = w && (G[cal] || []).find(e => e[0].startsWith(y + '') && (e[1] === w || e[1].startsWith(w) && !/Holika|Smarta/.test(e[1])))?.[0];
+    let mine = typeof rule === 'string' ? `${y}-${rule}` : Array.isArray(rule) ? dayOf(ms, y, ...rule) : null; if (mine && Array.isArray(rule) && rule[3]) mine = addDays(mine, 1);
+    if (g && mine && Array.isArray(rule) && g !== mine) miss.push([ref, g, mine]); const d = g || mine; if (!d) continue;
+    const moonly = /about now/.test(ref), sure = moonly || /expected/.test(ref) ? 0 : typeof rule === 'string' || g && (!mine || g === mine) ? 1 : 0; out.push([d.slice(5), '', ref, show || '', sure]);
+  }
+  const at = r => out.find(e => e[2] === r)?.[0], gan = at('Ganesh Chaturthi'); if (gan) out.push([addDays(`${y}-${gan}`, -7).slice(5), addDays(`${y}-${gan}`, 1).slice(5), 'Paryushan, about now', '', 0]);
+  return { e: out.sort((a, b) => a[0].localeCompare(b[0])), miss, has };
+}
+/* Quiet times: the sun in Sagittarius and Pisces, Chaturmas, and the fortnight of the ancestors */
+export function quiet(y) {
+  const ms = months(y), q = [], run = (s, name) => { let a = null; for (let j = jd0(y, 1, 1); iso(j) <= `${y}-12-31`; j++) { const inn = sign(j + .6) === s; if (inn && a === null) a = iso(j); if (!inn && a !== null) { q.push([a, addDays(iso(j), -1), name]); a = null; } } if (a !== null) q.push([a, `${y}-12-31`, name]); };
+  run(8, 'Kharmas'); run(11, 'Kharmas'); const s = dayOf(ms, y, 3, 11), e = dayOf(ms, y, 7, 11), p = dayOf(ms, y, 5, 15), n = dayOf(ms, y, 6, 1); if (s && e) q.push([s, addDays(e, -1), 'Chaturmas']); if (p && n) q.push([addDays(p, 1), addDays(n, -1), 'Pitru Paksha']); return q.sort();
+}
+const MON = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+export async function calendar(get, plain) {
+  const file = f => new URL('../data/' + f, import.meta.url), old = JSON.parse(await readFile(file('calendar.json'), 'utf8').catch(() => '{}')), now = new Date(Date.now() + 198e5), y0 = now.getUTCFullYear(), try1 = async (n, f, keep) => { try { return await f(); } catch (e) { console.log('kept', n, e.message); return keep; } };
+  const G = {}; for (const c of ['indian', 'christian', 'jewish', 'china']) G[c] = await try1('Google ' + c, async () => events(await (await get(GCAL(c))).text()), []);
+  // US interest rate days, from the Federal Reserve's own page
+  const fed = await try1('Federal Reserve', async () => { const t = plain(await (await get('https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm')).text()), o = {}; for (const m of t.matchAll(/(20\d\d) FOMC Meetings(.*?)(?=20\d\d FOMC Meetings|Last Update|$)/g)) { const l = [...m[2].split('Note:')[0].matchAll(/([A-Z][a-z]{2,8})(?:\/([A-Z][a-z]{2,8}))? (\d{1,2})-(\d{1,2})(?!\d)\*?(?! *(?:Monetary Policy Strategy|\(notation))/g)].map(x => [MON.findIndex(k => k.startsWith((x[2] || x[1]).slice(0, 3))), x[4]]).filter(x => x[0] >= 0).map(x => `${two(x[0] + 1)}-${two(x[1])}`); if (l.length > 4) o[m[1]] = [...new Set(l)]; } return o; }, {});
+  // Days when the Indian exchanges are closed
+  const shut = await try1('Exchange holidays', async () => { const t = plain(await (await get('https://zerodha.com/marketintel/holiday-calendar/')).text()), o = {}; for (const m of t.matchAll(/(\d\d) ([A-Z][a-z]{2}) (20\d\d) (?:Mon|Tues|Wednes|Thurs|Fri)day/g)) { const k = MON.findIndex(x => x.startsWith(m[2])); if (k >= 0) (o[m[3]] ??= new Set()).add(`${two(k + 1)}-${m[1]}`); } return Object.fromEntries(Object.entries(o).filter(e => e[1].size > 6).map(e => [e[0], [...e[1]].sort()])); }, {});
+  const years = {}; for (let y = Math.max(y0, 2028); y <= Math.max(y0 + 4, 2031); y++) await try1('Year ' + y, async () => {
+    const f = festivals(y, G), was = old.years?.[y], e = f.has('indian') ? f.e : was?.e || f.e; for (const d of fed[y] || was?.fed || []) e.push([d, '', 'US interest rate decision', '', 1]);
+    const shows = was?.shows || {}; if (y <= y0 + 1) for (const [ref, title] of SHOWS) if (title(y) && !shows[ref]) await try1(title(y), async () => { const d = await (await get('https://www.wikidata.org/w/api.php?' + new URLSearchParams({ action: 'wbgetentities', sites: 'enwiki', titles: title(y), props: 'claims', format: 'json' }), { 'User-Agent': 'CommonGroundBot/1.0 (https://github.com/shekhartejwani/common-ground)' })).json(), c = Object.values(d.entities)[0].claims || {}, day = p => c[p]?.[0]?.mainsnak?.datavalue?.value, a = day('P580') || day('P585'), b = day('P582'), s = v => v?.precision >= 11 && v.time.slice(1, 5) === y + '' ? v.time.slice(6, 11) : ''; if (s(a)) shows[ref] = [s(a), s(b)]; await new Promise(r => setTimeout(r, 1200)); });
+    for (const [ref, [a, b]] of Object.entries(shows)) e.push([a, b && b !== a ? b : '', ref, '', 1]);
+    years[y] = { e: e.filter((x, i) => e.findIndex(z => z[0] === x[0] && z[2] === x[2]) === i).sort((a, b) => a[0].localeCompare(b[0])), q: quiet(y), ...sky(y), fed: fed[y] || was?.fed || [], shut: shut[y] || was?.shut || [], shows }; if (f.miss.length) console.log(y, 'Google and the moon differ:', f.miss.map(m => m.join(' ')).join(', '));
+  }, old.years?.[y] && (years[y] = old.years[y]));
+  if (!Object.keys(years).length) throw Error('empty'); await writeFile(file('calendar.json'), JSON.stringify({ day: now.toISOString().slice(0, 10), years }) + '\n');
+  // The same dates for Google Calendar and phones. What to know and what to say comes from the app's own list
+  const app = async f => await readFile(new URL('../' + f, import.meta.url), 'utf8'), { CAL, tidyNote, KNEW } = vm.runInNewContext((await app('cal.js')).match(/const CAL = \[[\s\S]*?\]\];/)[0] + (await app('years.js')).match(/\/\* robot reads this \*\/([\s\S]*?)\/\* robot stops \*\//)[1] + ';({CAL,tidyNote,KNEW})', {});
+  const safe = s => String(s).replace(/\\/g, '\\\\').replace(/([,;])/g, '\\$1').replace(/\n/g, '\\n'), fold = l => l.match(/.{1,60}/gu).join('\r\n '), ics = [], put = (a, b, name, note) => ics.push('BEGIN:VEVENT', `UID:${a}-${name.toLowerCase().replace(/[^a-z0-9]+/g, '-').slice(0, 50)}@commonground.fundvaani.in`, `DTSTAMP:${now.toISOString().slice(0, 10).replace(/-/g, '')}T000000Z`, `DTSTART;VALUE=DATE:${a.replace(/-/g, '')}`, `DTEND;VALUE=DATE:${addDays(b || a, 1).replace(/-/g, '')}`, fold('SUMMARY:' + safe(name)), fold('DESCRIPTION:' + safe(note)), 'TRANSP:TRANSPARENT', 'END:VEVENT');
+  const say = (n, s) => [n, s && `You could say: "${s}"`].filter(Boolean).join('\n'); if (y0 <= 2027) for (const c of CAL) put('2027-' + c[0], c[1] && '2027-' + c[1], c[3], say(c[4], c[5]));
+  for (const [y, Y] of Object.entries(years)) for (const [a, b, ref, show, sure] of Y.e) { const c = CAL.find(c => c[3] === ref || c[3].startsWith(ref)) || KNEW.find(c => c[3] === ref) || []; put(`${y}-${a}`, b && `${y}-${b}`, show || ref, say([tidyNote(c[4] || ''), sure ? '' : 'Expected date. Please check it nearer the time.'].filter(Boolean).join(' '), c[5])); }
+  await writeFile(file('calendar.ics'), ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Common Ground//Important dates//EN', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH', 'X-WR-CALNAME:Common Ground: important dates', 'X-WR-TIMEZONE:Asia/Kolkata', 'REFRESH-INTERVAL;VALUE=DURATION:P1D', 'X-PUBLISHED-TTL:P1D', ...ics, 'END:VCALENDAR'].join('\r\n') + '\r\n');
+  console.log('ok   Calendar', Object.keys(years).join(' '), ics.filter(x => x === 'BEGIN:VEVENT').length, 'events'); return years;
+}
