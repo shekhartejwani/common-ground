@@ -1,0 +1,3243 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Common Ground//Important dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Common Ground: important dates
+X-WR-TIMEZONE:Asia/Kolkata
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:2027-01-01-new-roles-in-the-world@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:New roles in the world
+DESCRIPTION:The United States leads the G7 this year\, Singa
+ pore leads ASEAN and China leads BRICS. The UK leads the G20
+ .\nYou could say: "New chairs for the G7 and G20 this year. 
+ Do you think it changes anything for business?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-13-lohri@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Lohri
+DESCRIPTION:Bonfires in Punjabi homes. A first Lohri after a
+  wedding or a birth is a big day.\nYou could say: "Happy Loh
+ ri! Is it a special one in the family this year?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-14-uttarayan@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Uttarayan
+DESCRIPTION:The kite festival\, and the biggest family day o
+ f winter in Gujarat. The quiet month of Kharmas ends tonight
+ .\nYou could say: "Are you on the terrace today? Who is the 
+ kite expert in the family?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-15-makar-sankranti-and-pongal@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Makar Sankranti and Pongal
+DESCRIPTION:The sun turns north. Weddings and new work begin
+  again. Pongal is the harvest festival of Tamil families.\nY
+ ou could say: "Happy Sankranti. Is there something new you a
+ re starting now?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-18-davos-world-economic-forum@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270123
+SUMMARY:Davos: World Economic Forum
+DESCRIPTION:Heads of companies and governments meet in Switz
+ erland.\nYou could say: "Anything from Davos that caught you
+ r eye?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-26-republic-day@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Republic Day
+DESCRIPTION:National holiday. Markets are closed.\nYou could
+  say: "Happy Republic Day. Do you watch the parade?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-27-us-interest-rate-decision@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:US interest rate decision
+DESCRIPTION:The Federal Reserve decides. News reaches India 
+ after midnight.\nYou could say: "Everyone is waiting for the
+  Fed. Does it touch your business at all?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-28-art-basel-qatar-doha@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270131
+SUMMARY:Art Basel Qatar\, Doha
+DESCRIPTION:A new stop for collectors from the Gulf and Indi
+ a.\nYou could say: "Have you ever bought anything at an art 
+ fair?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-01-union-budget-expected@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Union Budget\, expected
+DESCRIPTION:Every Budget since 2017 has come on 1 February. 
+ Check for the official notice. Tax changes matter to every c
+ lient.\nYou could say: "What is the one thing you wish the B
+ udget would change?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-04-india-art-fair-new-delhi@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270208
+SUMMARY:India Art Fair\, New Delhi
+DESCRIPTION:The biggest week for Indian art.\nYou could say:
+  "Are you going to the Art Fair this week?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-05-rbi-interest-rate-decision@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:RBI interest rate decision
+DESCRIPTION:The last meeting of the financial year\, 3 to 5 
+ February.\nYou could say: "Do you expect the RBI to move thi
+ s time?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-06-lunar-new-year-and-mauni-amavasya@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Lunar New Year and Mauni Amavasya
+DESCRIPTION:New year for Chinese families. For Hindus a day 
+ of silence and holy baths.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-08-ramadan-begins-about-now@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Ramadan begins\, about now
+DESCRIPTION:Depends on the moon. Avoid lunch meetings with c
+ lients who fast. Late evening is better.\nYou could say: "Ra
+ madan Mubarak. What time suits you best this month?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-11-vasant-panchami@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:Vasant Panchami
+DESCRIPTION:Day of Saraswati\, for learning\, music and begi
+ nnings. Many weddings.\nYou could say: "It is Saraswati Puja
+  today. How are the children doing in their studies?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-06-maha-shivaratri@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Maha Shivaratri
+DESCRIPTION:Many keep a fast and stay awake at night.\nYou c
+ ould say: "Are you keeping the fast today?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-10-eid-al-fitr-about-now@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:Eid al-Fitr\, about now
+DESCRIPTION:End of Ramadan. Depends on the moon. Markets are
+  closed.\nYou could say: "Eid Mubarak to you and the family!
+ "
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-17-us-interest-rate-decision@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:US interest rate decision
+DESCRIPTION:
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-21-navroz-and-holika-dahan@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Navroz and Holika Dahan
+DESCRIPTION:Spring new year for Parsi\, Iranian and Ismaili 
+ families. Holi bonfires at night.\nYou could say: "Navroz Mu
+ barak! What is always on your table today?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-22-holi@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:Holi
+DESCRIPTION:Markets are closed. The central government holid
+ ay is on the 23rd.\nYou could say: "Happy Holi! Do you still
+  play\, or do you watch now?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-25-art-basel-hong-kong@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270328
+SUMMARY:Art Basel Hong Kong
+DESCRIPTION:
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-26-good-friday@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Good Friday
+DESCRIPTION:A serious day of prayer. Do not say "Happy". Mar
+ kets are closed.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-28-easter-sunday@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Easter Sunday
+DESCRIPTION:The most joyful day for Christian families.\nYou
+  could say: "Happy Easter! Is everyone home for lunch?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-31-financial-year-ends@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Financial year ends
+DESCRIPTION:Last day for tax-saving steps of 2026-27. Client
+ s and their accountants are busy.\nYou could say: "I know th
+ is is a busy week. Shall we talk calmly in April?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-01-new-financial-year@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:New financial year
+DESCRIPTION:A natural time for a yearly review.\nYou could s
+ ay: "New year for the accounts. What would you like to do di
+ fferently this time?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-05-watches-and-wonders-geneva@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270412
+SUMMARY:Watches and Wonders\, Geneva
+DESCRIPTION:The biggest week of new watches. The public may 
+ visit from the 9th to the 11th.\nYou could say: "The new wat
+ ches come out in Geneva this week. Which brand are you curio
+ us about?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-07-gudi-padwa-ugadi-cheti-chand-and-navratri@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:Gudi Padwa\, Ugadi\, Cheti Chand and Navratri
+DESCRIPTION:Hindu new year for Marathi\, Telugu\, Kannada an
+ d Sindhi families. Very good for homes\, gold and new work.\
+ nYou could say: "Happy new year! Have you planned anything n
+ ew for today?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-14-baisakhi-vishu-tamil-new-year-and-ambedkar-jayanti@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:Baisakhi\, Vishu\, Tamil new year and Ambedkar Jayan
+ ti
+DESCRIPTION:New year in many states. Markets are closed. Kha
+ rmas ends.\nYou could say: "Happy Baisakhi! Is it a big day 
+ at home?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-15-ram-navami@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Ram Navami
+DESCRIPTION:Birth of Lord Ram. Markets are closed.\nYou coul
+ d say: "Happy Ram Navami. Do you have a puja at home?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-19-mahavir-jayanti@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270420
+SUMMARY:Mahavir Jayanti
+DESCRIPTION:The most important birthday for Jain families. M
+ arkets are closed.\nYou could say: "Happy Mahavir Jayanti to
+  you and the family."
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-20-hanuman-jayanti@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:Hanuman Jayanti
+DESCRIPTION:
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-21-passover-begins-in-the-evening@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:Passover begins in the evening
+DESCRIPTION:Jewish families gather. Diamond clients may be a
+ way.\nYou could say: "Chag Sameach! Is the family together t
+ his week?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-28-us-interest-rate-decision@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:US interest rate decision
+DESCRIPTION:
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-01-gujarat-day-and-maharashtra-day@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Gujarat Day and Maharashtra Day
+DESCRIPTION:Both states were born on this day in 1960.\nYou 
+ could say: "Happy Gujarat Day! What is the most Gujarati thi
+ ng about you?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-09-akshaya-tritiya@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Akshaya Tritiya
+DESCRIPTION:One of the best days of the year. Whatever begin
+ s today is believed to grow. Families buy gold and start bus
+ inesses.\nYou could say: "Happy Akshaya Tritiya. Does the fa
+ mily still buy a little gold today?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-17-eid-al-adha-bakrid-about-now@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:Eid al-Adha (Bakrid)\, about now
+DESCRIPTION:Depends on the moon. Markets are closed.\nYou co
+ uld say: "Eid Mubarak! Is the family together today?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-20-buddha-purnima@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:Buddha Purnima
+DESCRIPTION:
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-04-monaco-grand-prix@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270607
+SUMMARY:Monaco Grand Prix
+DESCRIPTION:The most glamorous race of the year\, with yacht
+ s in the harbour.\nYou could say: "Would you rather watch Mo
+ naco from a yacht or from the pits?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-09-us-interest-rate-decision@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:US interest rate decision
+DESCRIPTION:
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-14-nirjala-ekadashi@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:Nirjala Ekadashi
+DESCRIPTION:The hardest fast of the year\, without water.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-16-muharram-ashura-about-now@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270617
+SUMMARY:Muharram (Ashura)\, about now
+DESCRIPTION:A day of mourning for many Muslims. Do not send 
+ greetings. Markets are closed.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-17-art-basel-switzerland@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270621
+SUMMARY:Art Basel\, Switzerland
+DESCRIPTION:The most important art fair in the world.\nYou c
+ ould say: "If you could own one painting\, whose would it be
+ ?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-28-wimbledon@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270712
+SUMMARY:Wimbledon
+DESCRIPTION:Two weeks of tennis in London. Many Indian famil
+ ies go.\nYou could say: "Are you following Wimbledon? Who is
+  your favourite?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-05-rath-yatra@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+SUMMARY:Rath Yatra
+DESCRIPTION:Lord Jagannath's chariot. Huge in Puri and Ahmed
+ abad. New year for the Kutchi community.\nYou could say: "Ha
+ ppy Rath Yatra! Have you ever pulled the chariot rope?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-10-america-s-cup-naples@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270720
+SUMMARY:America's Cup\, Naples
+DESCRIPTION:The oldest trophy in sailing.\nYou could say: "D
+ o you sail\, or do you only enjoy the view?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-14-devshayani-ekadashi-chaturmas-begins@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270715
+SUMMARY:Devshayani Ekadashi: Chaturmas begins
+DESCRIPTION:No weddings until 10 November. Many Jain and Hin
+ du families eat and travel more simply.\nYou could say: "Do 
+ you change anything at home for Chaturmas?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-18-guru-purnima@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:Guru Purnima
+DESCRIPTION:The day to thank teachers.\nYou could say: "Toda
+ y is for teachers. Who taught you the most about business?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-24-the-president-s-term-ends@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270724
+DTEND;VALUE=DATE:20270725
+SUMMARY:The President's term ends
+DESCRIPTION:President Droupadi Murmu took office on 25 July 
+ 2022 for five years. A new President is chosen before this. 
+ The Election Commission gives the date.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-28-us-interest-rate-decision@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270728
+DTEND;VALUE=DATE:20270729
+SUMMARY:US interest rate decision
+DESCRIPTION:
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-02-total-eclipse-of-the-sun@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+SUMMARY:Total eclipse of the sun
+DESCRIPTION:Total over Luxor in Egypt for more than six minu
+ tes\, and partly visible from parts of India. Many families 
+ do not begin anything new or eat during an eclipse.\nYou cou
+ ld say: "Some people are flying to Egypt just for the eclips
+ e. Would you?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-06-nag-panchami@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270806
+DTEND;VALUE=DATE:20270807
+SUMMARY:Nag Panchami
+DESCRIPTION:
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-15-independence-day-and-parsi-new-year@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Independence Day\, and Parsi new year
+DESCRIPTION:Milad-un-Nabi is also about now. Shahenshahi Par
+ sis keep their new year.\nYou could say: "Happy Independence
+  Day. Does your family have a story from 1947?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-17-raksha-bandhan@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270818
+SUMMARY:Raksha Bandhan
+DESCRIPTION:Brothers and sisters.\nYou could say: "Happy Rak
+ hi! Did your sister come home this year?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-25-janmashtami@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270826
+SUMMARY:Janmashtami
+DESCRIPTION:Birth of Krishna at midnight. Some keep it on th
+ e 24th.\nYou could say: "Happy Janmashtami! Is there a dahi 
+ handi near you?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-28-paryushan-about-now@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270906
+SUMMARY:Paryushan\, about now
+DESCRIPTION:The holiest days for Jain families: fasting and 
+ forgiveness. Dates differ a little by community. On the last
+  day they say "Micchami Dukkadam".\nYou could say: "Micchami
+  Dukkadam. If I have hurt you in any way\, please forgive me
+ ."
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-04-ganesh-chaturthi@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270905
+SUMMARY:Ganesh Chaturthi
+DESCRIPTION:The remover of obstacles comes home. Very good f
+ or beginnings.\nYou could say: "Ganpati Bappa Morya! Do you 
+ bring him home?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-12-onam@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:Onam
+DESCRIPTION:Harvest festival of Kerala\, with a feast on a b
+ anana leaf.\nYou could say: "Happy Onam! How many dishes on 
+ the leaf this year?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-14-anant-chaturdashi@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270915
+SUMMARY:Anant Chaturdashi
+DESCRIPTION:Ganesh leaves. Traffic stops in Mumbai.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-15-us-interest-rate-decision@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:US interest rate decision
+DESCRIPTION:
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-30-navratri-begins@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:Navratri begins
+DESCRIPTION:Nine nights of the goddess\, and Garba in Gujara
+ t. Shopping starts again.\nYou could say: "Happy Navratri! D
+ o you play Garba\, or only enjoy the music?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-01-rosh-hashanah-begins-in-the-evening@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:Rosh Hashanah begins in the evening
+DESCRIPTION:Jewish new year.\nYou could say: "Shana Tova! Ma
+ y it be a sweet year."
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-02-gandhi-jayanti@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271003
+SUMMARY:Gandhi Jayanti
+DESCRIPTION:National holiday.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-02-cricket-world-cup@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271122
+SUMMARY:Cricket World Cup
+DESCRIPTION:In South Africa\, Zimbabwe and Namibia. India pl
+ ays Pakistan in Johannesburg on 10 October. The final is on 
+ 21 November.\nYou could say: "Will you fly to South Africa f
+ or the India and Pakistan match?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-07-durga-ashtami@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271007
+DTEND;VALUE=DATE:20271008
+SUMMARY:Durga Ashtami
+DESCRIPTION:The heart of Durga Puja for Bengali families.\nY
+ ou could say: "Shubho Ashtami! Which pandal is the best this
+  year?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-09-dussehra@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY:Dussehra
+DESCRIPTION:Good wins over evil. One of the best days for a 
+ car\, a home or a new business.\nYou could say: "Happy Dusse
+ hra! Anything new coming home today?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-14-sharad-purnima@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271015
+SUMMARY:Sharad Purnima
+DESCRIPTION:Kheer under the full moon.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-18-karwa-chauth@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271019
+SUMMARY:Karwa Chauth
+DESCRIPTION:Wives fast until they see the moon. Do not plan 
+ a dinner with a couple.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-22-art-basel-paris@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271025
+SUMMARY:Art Basel Paris
+DESCRIPTION:
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-27-dhanteras@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271028
+SUMMARY:Dhanteras
+DESCRIPTION:The day for gold\, silver and new things for the
+  house.\nYou could say: "Happy Dhanteras! Gold\, silver\, or
+  just a new spoon?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-28-choti-diwali@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271029
+SUMMARY:Choti Diwali
+DESCRIPTION:
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-29-diwali@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:Diwali
+DESCRIPTION:Lakshmi Puja in the evening. Markets are closed\
+ , and open only for the special Muhurat trading.\nYou could 
+ say: "Happy Diwali! Do you still buy one share in Muhurat tr
+ ading\, for luck?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-30-gujarati-new-year-and-govardhan-puja@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271030
+DTEND;VALUE=DATE:20271031
+SUMMARY:Gujarati new year and Govardhan Puja
+DESCRIPTION:Samvat 2084 begins. Business families open new a
+ ccount books.\nYou could say: "Saal Mubarak! May the new boo
+ ks be full of good news."
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-31-bhai-dooj@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:Bhai Dooj
+DESCRIPTION:
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-11-04-chhath-puja@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271105
+SUMMARY:Chhath Puja
+DESCRIPTION:The great festival of Bihar and eastern Uttar Pr
+ adesh.\nYou could say: "Happy Chhath! Do you go home for it?
+ "
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-11-08-cop32-climate-talks-addis-ababa@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271120
+SUMMARY:COP32 climate talks\, Addis Ababa
+DESCRIPTION:World leaders on climate. It touches power\, coa
+ l\, cars and cement.\nYou could say: "Does any of the climat
+ e talk reach your factory yet?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-11-10-dev-uthani-ekadashi-weddings-begin-again@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271111
+SUMMARY:Dev Uthani Ekadashi: weddings begin again
+DESCRIPTION:Chaturmas ends\, and the wedding season opens.\n
+ You could say: "The season has started. How many invitations
+  have you got already?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-11-14-guru-nanak-jayanti-and-dev-deepawali@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271115
+SUMMARY:Guru Nanak Jayanti and Dev Deepawali
+DESCRIPTION:The most important day for Sikh families. Lamps 
+ on the river in Varanasi.\nYou could say: "Happy Gurpurab! H
+ ave you seen the Golden Temple at night?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-11-17-us-interest-rate-decision@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271118
+SUMMARY:US interest rate decision
+DESCRIPTION:The last one of the year.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-11-27-g20-summit-manchester@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271127
+DTEND;VALUE=DATE:20271129
+SUMMARY:G20 summit\, Manchester
+DESCRIPTION:Leaders of the largest economies meet in the UK.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-12-09-gita-jayanti@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271210
+SUMMARY:Gita Jayanti
+DESCRIPTION:
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-12-25-christmas@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Christmas
+DESCRIPTION:You could say: "Merry Christmas! Is everyone hom
+ e this year?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-12-31-new-year-s-eve@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:New Year's Eve
+DESCRIPTION:You could say: "What was the best day of your ye
+ ar?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-01-13-lohri@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280113
+DTEND;VALUE=DATE:20280114
+SUMMARY:Lohri
+DESCRIPTION:Bonfires in Punjabi homes. A first Lohri after a
+  wedding or a birth is a big day.\nYou could say: "Happy Loh
+ ri! Is it a special one in the family this year?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-01-14-uttarayan@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280114
+DTEND;VALUE=DATE:20280115
+SUMMARY:Uttarayan
+DESCRIPTION:The kite festival\, and the biggest family day o
+ f winter in Gujarat.\nYou could say: "Are you on the terrace
+  today? Who is the kite expert in the family?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-01-15-makar-sankranti-and-pongal@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280115
+DTEND;VALUE=DATE:20280116
+SUMMARY:Makar Sankranti and Pongal
+DESCRIPTION:The sun turns north. Weddings and new work begin
+  again. Pongal is the harvest festival of Tamil families.\nY
+ ou could say: "Happy Sankranti. Is there something new you a
+ re starting now?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-01-26-republic-day@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280126
+DTEND;VALUE=DATE:20280127
+SUMMARY:Republic Day
+DESCRIPTION:National holiday.\nYou could say: "Happy Republi
+ c Day. Do you watch the parade?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-01-26-lunar-new-year@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280126
+DTEND;VALUE=DATE:20280127
+SUMMARY:Lunar New Year
+DESCRIPTION:New year for Chinese families. For Hindus a day 
+ of silence and holy baths.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-01-29-ramadan-begins-about-now@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280129
+DTEND;VALUE=DATE:20280130
+SUMMARY:Ramadan begins\, about now
+DESCRIPTION:Depends on the moon. Avoid lunch meetings with c
+ lients who fast. Late evening is better. Expected date. Plea
+ se check it nearer the time.\nYou could say: "Ramadan Mubara
+ k. What time suits you best this month?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-01-31-vasant-panchami@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280131
+DTEND;VALUE=DATE:20280201
+SUMMARY:Vasant Panchami
+DESCRIPTION:Day of Saraswati\, for learning\, music and begi
+ nnings. Many weddings.\nYou could say: "It is Saraswati Puja
+  today. How are the children doing in their studies?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-02-01-union-budget-expected@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280201
+DTEND;VALUE=DATE:20280202
+SUMMARY:Union Budget\, expected
+DESCRIPTION:Check for the official notice. Tax changes matte
+ r to every client. Expected date. Please check it nearer the
+  time.\nYou could say: "What is the one thing you wish the B
+ udget would change?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-02-23-maha-shivaratri@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280223
+DTEND;VALUE=DATE:20280224
+SUMMARY:Maha Shivaratri
+DESCRIPTION:Many keep a fast and stay awake at night.\nYou c
+ ould say: "Are you keeping the fast today?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-02-27-eid-al-fitr-about-now@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280227
+DTEND;VALUE=DATE:20280228
+SUMMARY:Eid al-Fitr\, about now
+DESCRIPTION:End of Ramadan. Depends on the moon. Expected da
+ te. Please check it nearer the time.\nYou could say: "Eid Mu
+ barak to you and the family!"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-03-11-holi@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280311
+DTEND;VALUE=DATE:20280312
+SUMMARY:Holi
+DESCRIPTION:You could say: "Happy Holi! Do you still play\, 
+ or do you watch now?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-03-21-navroz@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280321
+DTEND;VALUE=DATE:20280322
+SUMMARY:Navroz
+DESCRIPTION:Spring new year for Parsi\, Iranian and Ismaili 
+ families. Holi bonfires at night.\nYou could say: "Navroz Mu
+ barak! What is always on your table today?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-03-27-gudi-padwa-ugadi-cheti-chand-and-navratri@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280327
+DTEND;VALUE=DATE:20280328
+SUMMARY:Gudi Padwa\, Ugadi\, Cheti Chand and Navratri
+DESCRIPTION:Hindu new year for Marathi\, Telugu\, Kannada an
+ d Sindhi families. Very good for homes\, gold and new work.\
+ nYou could say: "Happy new year! Have you planned anything n
+ ew for today?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-03-31-financial-year-ends@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280331
+DTEND;VALUE=DATE:20280401
+SUMMARY:Financial year ends
+DESCRIPTION:Clients and their accountants are busy.\nYou cou
+ ld say: "I know this is a busy week. Shall we talk calmly in
+  April?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-04-01-new-financial-year@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280401
+DTEND;VALUE=DATE:20280402
+SUMMARY:New financial year
+DESCRIPTION:A natural time for a yearly review.\nYou could s
+ ay: "New year for the accounts. What would you like to do di
+ fferently this time?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-04-03-ram-navami@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280403
+DTEND;VALUE=DATE:20280404
+SUMMARY:Ram Navami
+DESCRIPTION:Birth of Lord Ram.\nYou could say: "Happy Ram Na
+ vami. Do you have a puja at home?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-04-07-mahavir-jayanti@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280407
+DTEND;VALUE=DATE:20280408
+SUMMARY:Mahavir Jayanti
+DESCRIPTION:The most important birthday for Jain families.\n
+ You could say: "Happy Mahavir Jayanti to you and the family.
+ "
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-04-09-hanuman-jayanti@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280409
+DTEND;VALUE=DATE:20280410
+SUMMARY:Hanuman Jayanti
+DESCRIPTION:Expected date. Please check it nearer the time.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-04-10-passover-begins-in-the-evening@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280410
+DTEND;VALUE=DATE:20280411
+SUMMARY:Passover begins in the evening
+DESCRIPTION:Jewish families gather. Diamond clients may be a
+ way.\nYou could say: "Chag Sameach! Is the family together t
+ his week?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-04-14-baisakhi-vishu-tamil-new-year-and-ambedkar-jayanti@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280414
+DTEND;VALUE=DATE:20280415
+SUMMARY:Baisakhi\, Vishu\, Tamil new year and Ambedkar Jayan
+ ti
+DESCRIPTION:New year in many states. Kharmas ends.\nYou coul
+ d say: "Happy Baisakhi! Is it a big day at home?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-04-14-good-friday@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280414
+DTEND;VALUE=DATE:20280415
+SUMMARY:Good Friday
+DESCRIPTION:A serious day of prayer. Do not say "Happy".
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-04-16-easter-sunday@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280416
+DTEND;VALUE=DATE:20280417
+SUMMARY:Easter Sunday
+DESCRIPTION:The most joyful day for Christian families.\nYou
+  could say: "Happy Easter! Is everyone home for lunch?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-04-27-akshaya-tritiya@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280427
+DTEND;VALUE=DATE:20280428
+SUMMARY:Akshaya Tritiya
+DESCRIPTION:One of the best days of the year. Whatever begin
+ s today is believed to grow. Families buy gold and start bus
+ inesses. Expected date. Please check it nearer the time.\nYo
+ u could say: "Happy Akshaya Tritiya. Does the family still b
+ uy a little gold today?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-05-01-gujarat-day-and-maharashtra-day@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280501
+DTEND;VALUE=DATE:20280502
+SUMMARY:Gujarat Day and Maharashtra Day
+DESCRIPTION:You could say: "Happy Gujarat Day! What is the m
+ ost Gujarati thing about you?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-05-06-eid-al-adha-bakrid-about-now@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280506
+DTEND;VALUE=DATE:20280507
+SUMMARY:Eid al-Adha (Bakrid)\, about now
+DESCRIPTION:Depends on the moon. Expected date. Please check
+  it nearer the time.\nYou could say: "Eid Mubarak! Is the fa
+ mily together today?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-05-08-buddha-purnima@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280508
+DTEND;VALUE=DATE:20280509
+SUMMARY:Buddha Purnima
+DESCRIPTION:Expected date. Please check it nearer the time.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-06-03-nirjala-ekadashi@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280603
+DTEND;VALUE=DATE:20280604
+SUMMARY:Nirjala Ekadashi
+DESCRIPTION:The hardest fast of the year\, without water. Ex
+ pected date. Please check it nearer the time.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-06-04-muharram-ashura-about-now@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280604
+DTEND;VALUE=DATE:20280605
+SUMMARY:Muharram (Ashura)\, about now
+DESCRIPTION:A day of mourning for many Muslims. Do not send 
+ greetings. Expected date. Please check it nearer the time.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-06-24-rath-yatra@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280624
+DTEND;VALUE=DATE:20280625
+SUMMARY:Rath Yatra
+DESCRIPTION:Lord Jagannath's chariot. Huge in Puri and Ahmed
+ abad. New year for the Kutchi community.\nYou could say: "Ha
+ ppy Rath Yatra! Have you ever pulled the chariot rope?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-07-02-devshayani-ekadashi-chaturmas-begins@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280702
+DTEND;VALUE=DATE:20280703
+SUMMARY:Devshayani Ekadashi: Chaturmas begins
+DESCRIPTION:Many Jain and Hindu families eat and travel more
+  simply. Expected date. Please check it nearer the time.\nYo
+ u could say: "Do you change anything at home for Chaturmas?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-07-06-guru-purnima@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280706
+DTEND;VALUE=DATE:20280707
+SUMMARY:Guru Purnima
+DESCRIPTION:The day to thank teachers. Expected date. Please
+  check it nearer the time.\nYou could say: "Today is for tea
+ chers. Who taught you the most about business?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-07-26-nag-panchami@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280726
+DTEND;VALUE=DATE:20280727
+SUMMARY:Nag Panchami
+DESCRIPTION:Expected date. Please check it nearer the time.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-08-05-raksha-bandhan@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280805
+DTEND;VALUE=DATE:20280806
+SUMMARY:Raksha Bandhan
+DESCRIPTION:Brothers and sisters.\nYou could say: "Happy Rak
+ hi! Did your sister come home this year?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-08-13-janmashtami@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280813
+DTEND;VALUE=DATE:20280814
+SUMMARY:Janmashtami
+DESCRIPTION:Birth of Krishna at midnight.\nYou could say: "H
+ appy Janmashtami! Is there a dahi handi near you?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-08-15-independence-day@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280815
+DTEND;VALUE=DATE:20280816
+SUMMARY:Independence Day
+DESCRIPTION:You could say: "Happy Independence Day. Does you
+ r family have a story from 1947?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-08-16-paryushan-about-now@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280816
+DTEND;VALUE=DATE:20280825
+SUMMARY:Paryushan\, about now
+DESCRIPTION:The holiest days for Jain families: fasting and 
+ forgiveness. Dates differ a little by community. On the last
+  day they say "Micchami Dukkadam". Expected date. Please che
+ ck it nearer the time.\nYou could say: "Micchami Dukkadam. I
+ f I have hurt you in any way\, please forgive me."
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-08-23-ganesh-chaturthi@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280823
+DTEND;VALUE=DATE:20280824
+SUMMARY:Ganesh Chaturthi
+DESCRIPTION:The remover of obstacles comes home. Very good f
+ or beginnings.\nYou could say: "Ganpati Bappa Morya! Do you 
+ bring him home?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-09-01-onam@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280901
+DTEND;VALUE=DATE:20280902
+SUMMARY:Onam
+DESCRIPTION:Harvest festival of Kerala\, with a feast on a b
+ anana leaf.\nYou could say: "Happy Onam! How many dishes on 
+ the leaf this year?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-09-02-anant-chaturdashi@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280902
+DTEND;VALUE=DATE:20280903
+SUMMARY:Anant Chaturdashi
+DESCRIPTION:Ganesh leaves. Traffic stops in Mumbai. Expected
+  date. Please check it nearer the time.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-09-19-navratri-begins@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280919
+DTEND;VALUE=DATE:20280920
+SUMMARY:Navratri begins
+DESCRIPTION:Nine nights of the goddess\, and Garba in Gujara
+ t. Shopping starts again.\nYou could say: "Happy Navratri! D
+ o you play Garba\, or only enjoy the music?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-09-20-rosh-hashanah-begins-in-the-evening@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280920
+DTEND;VALUE=DATE:20280921
+SUMMARY:Rosh Hashanah begins in the evening
+DESCRIPTION:Jewish new year.\nYou could say: "Shana Tova! Ma
+ y it be a sweet year."
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-09-26-durga-ashtami@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280926
+DTEND;VALUE=DATE:20280927
+SUMMARY:Durga Ashtami
+DESCRIPTION:The heart of Durga Puja for Bengali families. Ex
+ pected date. Please check it nearer the time.\nYou could say
+ : "Shubho Ashtami! Which pandal is the best this year?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-09-27-dussehra@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20280927
+DTEND;VALUE=DATE:20280928
+SUMMARY:Dussehra
+DESCRIPTION:Good wins over evil. One of the best days for a 
+ car\, a home or a new business.\nYou could say: "Happy Dusse
+ hra! Anything new coming home today?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-10-02-gandhi-jayanti@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20281002
+DTEND;VALUE=DATE:20281003
+SUMMARY:Gandhi Jayanti
+DESCRIPTION:National holiday.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-10-02-sharad-purnima@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20281002
+DTEND;VALUE=DATE:20281003
+SUMMARY:Sharad Purnima
+DESCRIPTION:Kheer under the full moon. Expected date. Please
+  check it nearer the time.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-10-07-karwa-chauth@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20281007
+DTEND;VALUE=DATE:20281008
+SUMMARY:Karwa Chauth
+DESCRIPTION:Do not plan a dinner with a couple.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-10-15-dhanteras@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20281015
+DTEND;VALUE=DATE:20281016
+SUMMARY:Dhanteras
+DESCRIPTION:The day for gold\, silver and new things for the
+  house. Expected date. Please check it nearer the time.\nYou
+  could say: "Happy Dhanteras! Gold\, silver\, or just a new 
+ spoon?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-10-17-diwali@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20281017
+DTEND;VALUE=DATE:20281018
+SUMMARY:Diwali
+DESCRIPTION:Lakshmi Puja in the evening.\nYou could say: "Ha
+ ppy Diwali! Do you still buy one share in Muhurat trading\, 
+ for luck?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-10-18-gujarati-new-year-and-govardhan-puja@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20281018
+DTEND;VALUE=DATE:20281019
+SUMMARY:Gujarati new year and Govardhan Puja
+DESCRIPTION:Business families open new account books. Expect
+ ed date. Please check it nearer the time.\nYou could say: "S
+ aal Mubarak! May the new books be full of good news."
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-10-19-bhai-dooj@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20281019
+DTEND;VALUE=DATE:20281020
+SUMMARY:Bhai Dooj
+DESCRIPTION:
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-10-23-chhath-puja@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20281023
+DTEND;VALUE=DATE:20281024
+SUMMARY:Chhath Puja
+DESCRIPTION:The great festival of Bihar and eastern Uttar Pr
+ adesh.\nYou could say: "Happy Chhath! Do you go home for it?
+ "
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-10-28-dev-uthani-ekadashi-weddings-begin-again@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20281028
+DTEND;VALUE=DATE:20281029
+SUMMARY:Dev Uthani Ekadashi: weddings begin again
+DESCRIPTION:Chaturmas ends\, and the wedding season opens. E
+ xpected date. Please check it nearer the time.\nYou could sa
+ y: "The season has started. How many invitations have you go
+ t already?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-11-02-guru-nanak-jayanti-and-dev-deepawali@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20281102
+DTEND;VALUE=DATE:20281103
+SUMMARY:Guru Nanak Jayanti and Dev Deepawali
+DESCRIPTION:The most important day for Sikh families. Lamps 
+ on the river in Varanasi. Expected date. Please check it nea
+ rer the time.\nYou could say: "Happy Gurpurab! Have you seen
+  the Golden Temple at night?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-11-27-gita-jayanti@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20281127
+DTEND;VALUE=DATE:20281128
+SUMMARY:Gita Jayanti
+DESCRIPTION:Expected date. Please check it nearer the time.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-12-25-christmas@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20281225
+DTEND;VALUE=DATE:20281226
+SUMMARY:Christmas
+DESCRIPTION:You could say: "Merry Christmas! Is everyone hom
+ e this year?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2028-12-31-new-year-s-eve@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20281231
+DTEND;VALUE=DATE:20290101
+SUMMARY:New Year's Eve
+DESCRIPTION:You could say: "What was the best day of your ye
+ ar?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2029-01-13-lohri@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20290113
+DTEND;VALUE=DATE:20290114
+SUMMARY:Lohri
+DESCRIPTION:Bonfires in Punjabi homes. A first Lohri after a
+  wedding or a birth is a big day.\nYou could say: "Happy Loh
+ ri! Is it a special one in the family this year?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2029-01-14-uttarayan@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20290114
+DTEND;VALUE=DATE:20290115
+SUMMARY:Uttarayan
+DESCRIPTION:The kite festival\, and the biggest family day o
+ f winter in Gujarat.\nYou could say: "Are you on the terrace
+  today? Who is the kite expert in the family?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2029-01-14-makar-sankranti-and-pongal@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20290114
+DTEND;VALUE=DATE:20290115
+SUMMARY:Makar Sankranti and Pongal
+DESCRIPTION:The sun turns north. Weddings and new work begin
+  again. Pongal is the harvest festival of Tamil families.\nY
+ ou could say: "Happy Sankranti. Is there something new you a
+ re starting now?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2029-01-17-ramadan-begins-about-now@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20290117
+DTEND;VALUE=DATE:20290118
+SUMMARY:Ramadan begins\, about now
+DESCRIPTION:Depends on the moon. Avoid lunch meetings with c
+ lients who fast. Late evening is better. Expected date. Plea
+ se check it nearer the time.\nYou could say: "Ramadan Mubara
+ k. What time suits you best this month?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2029-01-19-vasant-panchami@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20290119
+DTEND;VALUE=DATE:20290120
+SUMMARY:Vasant Panchami
+DESCRIPTION:Day of Saraswati\, for learning\, music and begi
+ nnings. Many weddings.\nYou could say: "It is Saraswati Puja
+  today. How are the children doing in their studies?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2029-01-26-republic-day@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20290126
+DTEND;VALUE=DATE:20290127
+SUMMARY:Republic Day
+DESCRIPTION:National holiday.\nYou could say: "Happy Republi
+ c Day. Do you watch the parade?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2029-02-01-union-budget-expected@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20290201
+DTEND;VALUE=DATE:20290202
+SUMMARY:Union Budget\, expected
+DESCRIPTION:Check for the official notice. Tax changes matte
+ r to every client. Expected date. Please check it nearer the
+  time.\nYou could say: "What is the one thing you wish the B
+ udget would change?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2029-02-11-maha-shivaratri@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20290211
+DTEND;VALUE=DATE:20290212
+SUMMARY:Maha Shivaratri
+DESCRIPTION:Many keep a fast and stay awake at night.\nYou c
+ ould say: "Are you keeping the fast today?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2029-02-13-lunar-new-year@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20290213
+DTEND;VALUE=DATE:20290214
+SUMMARY:Lunar New Year
+DESCRIPTION:New year for Chinese families. For Hindus a day 
+ of silence and holy baths.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2029-02-15-eid-al-fitr-about-now@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20290215
+DTEND;VALUE=DATE:20290216
+SUMMARY:Eid al-Fitr\, about now
+DESCRIPTION:End of Ramadan. Depends on the moon. Expected da
+ te. Please check it nearer the time.\nYou could say: "Eid Mu
+ barak to you and the family!"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2029-03-01-holi@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20290301
+DTEND;VALUE=DATE:20290302
+SUMMARY:Holi
+DESCRIPTION:You could say: "Happy Holi! Do you still play\, 
+ or do you watch now?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2029-03-21-navroz@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20290321
+DTEND;VALUE=DATE:20290322
+SUMMARY:Navroz
+DESCRIPTION:Spring new year for Parsi\, Iranian and Ismaili 
+ families. Holi bonfires at night.\nYou could say: "Navroz Mu
+ barak! What is always on your table today?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2029-03-30-good-friday@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20290330
+DTEND;VALUE=DATE:20290331
+SUMMARY:Good Friday
+DESCRIPTION:A serious day of prayer. Do not say "Happy".
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2029-03-30-passover-begins-in-the-evening@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20290330
+DTEND;VALUE=DATE:20290331
+SUMMARY:Passover begins in the evening
+DESCRIPTION:Jewish families gather. Diamond clients may be a
+ way.\nYou could say: "Chag Sameach! Is the family together t
+ his week?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2029-03-31-financial-year-ends@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20290331
+DTEND;VALUE=DATE:20290401
+SUMMARY:Financial year ends
+DESCRIPTION:Clients and their accountants are busy.\nYou cou
+ ld say: "I know this is a busy week. Shall we talk calmly in
+  April?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2029-04-01-easter-sunday@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20290401
+DTEND;VALUE=DATE:20290402
+SUMMARY:Easter Sunday
+DESCRIPTION:The most joyful day for Christian families.\nYou
+  could say: "Happy Easter! Is everyone home for lunch?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2029-04-01-new-financial-year@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20290401
+DTEND;VALUE=DATE:20290402
+SUMMARY:New financial year
+DESCRIPTION:A natural time for a yearly review.\nYou could s
+ ay: "New year for the accounts. What would you like to do di
+ fferently this time?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2029-04-14-gudi-padwa-ugadi-cheti-chand-and-navratri@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20290414
+DTEND;VALUE=DATE:20290415
+SUMMARY:Gudi Padwa\, Ugadi\, Cheti Chand and Navratri
+DESCRIPTION:Hindu new year for Marathi\, Telugu\, Kannada an
+ d Sindhi families. Very good for homes\, gold and new work.\
+ nYou could say: "Happy new year! Have you planned anything n
+ ew for today?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2029-04-14-baisakhi-vishu-tamil-new-year-and-ambedkar-jayanti@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20290414
+DTEND;VALUE=DATE:20290415
+SUMMARY:Baisakhi\, Vishu\, Tamil new year and Ambedkar Jayan
+ ti
+DESCRIPTION:New year in many states. Kharmas ends.\nYou coul
+ d say: "Happy Baisakhi! Is it a big day at home?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2029-04-22-ram-navami@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20290422
+DTEND;VALUE=DATE:20290423
+SUMMARY:Ram Navami
+DESCRIPTION:Birth of Lord Ram.\nYou could say: "Happy Ram Na
+ vami. Do you have a puja at home?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2029-04-25-eid-al-adha-bakrid-about-now@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20290425
+DTEND;VALUE=DATE:20290426
+SUMMARY:Eid al-Adha (Bakrid)\, about now
+DESCRIPTION:Depends on the moon. Expected date. Please check
+  it nearer the time.\nYou could say: "Eid Mubarak! Is the fa
+ mily together today?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2029-04-26-mahavir-jayanti@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20290426
+DTEND;VALUE=DATE:20290427
+SUMMARY:Mahavir Jayanti
+DESCRIPTION:The most important birthday for Jain families.\n
+ You could say: "Happy Mahavir Jayanti to you and the family.
+ "
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2029-04-28-hanuman-jayanti@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20290428
+DTEND;VALUE=DATE:20290429
+SUMMARY:Hanuman Jayanti
+DESCRIPTION:Expected date. Please check it nearer the time.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2029-05-01-gujarat-day-and-maharashtra-day@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20290501
+DTEND;VALUE=DATE:20290502
+SUMMARY:Gujarat Day and Maharashtra Day
+DESCRIPTION:You could say: "Happy Gujarat Day! What is the m
+ ost Gujarati thing about you?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2029-05-16-akshaya-tritiya@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20290516
+DTEND;VALUE=DATE:20290517
+SUMMARY:Akshaya Tritiya
+DESCRIPTION:One of the best days of the year. Whatever begin
+ s today is believed to grow. Families buy gold and start bus
+ inesses. Expected date. Please check it nearer the time.\nYo
+ u could say: "Happy Akshaya Tritiya. Does the family still b
+ uy a little gold today?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2029-05-25-muharram-ashura-about-now@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20290525
+DTEND;VALUE=DATE:20290526
+SUMMARY:Muharram (Ashura)\, about now
+DESCRIPTION:A day of mourning for many Muslims. Do not send 
+ greetings. Expected date. Please check it nearer the time.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2029-05-27-buddha-purnima@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20290527
+DTEND;VALUE=DATE:20290528
+SUMMARY:Buddha Purnima
+DESCRIPTION:Expected date. Please check it nearer the time.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2029-06-22-nirjala-ekadashi@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20290622
+DTEND;VALUE=DATE:20290623
+SUMMARY:Nirjala Ekadashi
+DESCRIPTION:The hardest fast of the year\, without water. Ex
+ pected date. Please check it nearer the time.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2029-07-13-rath-yatra@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20290713
+DTEND;VALUE=DATE:20290714
+SUMMARY:Rath Yatra
+DESCRIPTION:Lord Jagannath's chariot. Huge in Puri and Ahmed
+ abad. New year for the Kutchi community.\nYou could say: "Ha
+ ppy Rath Yatra! Have you ever pulled the chariot rope?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2029-07-21-devshayani-ekadashi-chaturmas-begins@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20290721
+DTEND;VALUE=DATE:20290722
+SUMMARY:Devshayani Ekadashi: Chaturmas begins
+DESCRIPTION:Many Jain and Hindu families eat and travel more
+  simply. Expected date. Please check it nearer the time.\nYo
+ u could say: "Do you change anything at home for Chaturmas?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2029-07-25-guru-purnima@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20290725
+DTEND;VALUE=DATE:20290726
+SUMMARY:Guru Purnima
+DESCRIPTION:The day to thank teachers. Expected date. Please
+  check it nearer the time.\nYou could say: "Today is for tea
+ chers. Who taught you the most about business?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2029-08-14-nag-panchami@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20290814
+DTEND;VALUE=DATE:20290815
+SUMMARY:Nag Panchami
+DESCRIPTION:Expected date. Please check it nearer the time.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2029-08-15-independence-day@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20290815
+DTEND;VALUE=DATE:20290816
+SUMMARY:Independence Day
+DESCRIPTION:You could say: "Happy Independence Day. Does you
+ r family have a story from 1947?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2029-08-22-onam@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20290822
+DTEND;VALUE=DATE:20290823
+SUMMARY:Onam
+DESCRIPTION:Harvest festival of Kerala\, with a feast on a b
+ anana leaf.\nYou could say: "Happy Onam! How many dishes on 
+ the leaf this year?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2029-08-23-raksha-bandhan@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20290823
+DTEND;VALUE=DATE:20290824
+SUMMARY:Raksha Bandhan
+DESCRIPTION:Brothers and sisters. Expected date. Please chec
+ k it nearer the time.\nYou could say: "Happy Rakhi! Did your
+  sister come home this year?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2029-09-01-janmashtami@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20290901
+DTEND;VALUE=DATE:20290902
+SUMMARY:Janmashtami
+DESCRIPTION:Birth of Krishna at midnight. Expected date. Ple
+ ase check it nearer the time.\nYou could say: "Happy Janmash
+ tami! Is there a dahi handi near you?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2029-09-04-paryushan-about-now@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20290904
+DTEND;VALUE=DATE:20290913
+SUMMARY:Paryushan\, about now
+DESCRIPTION:The holiest days for Jain families: fasting and 
+ forgiveness. Dates differ a little by community. On the last
+  day they say "Micchami Dukkadam". Expected date. Please che
+ ck it nearer the time.\nYou could say: "Micchami Dukkadam. I
+ f I have hurt you in any way\, please forgive me."
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2029-09-09-rosh-hashanah-begins-in-the-evening@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20290909
+DTEND;VALUE=DATE:20290910
+SUMMARY:Rosh Hashanah begins in the evening
+DESCRIPTION:Jewish new year.\nYou could say: "Shana Tova! Ma
+ y it be a sweet year."
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2029-09-11-ganesh-chaturthi@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20290911
+DTEND;VALUE=DATE:20290912
+SUMMARY:Ganesh Chaturthi
+DESCRIPTION:The remover of obstacles comes home. Very good f
+ or beginnings.\nYou could say: "Ganpati Bappa Morya! Do you 
+ bring him home?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2029-09-21-anant-chaturdashi@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20290921
+DTEND;VALUE=DATE:20290922
+SUMMARY:Anant Chaturdashi
+DESCRIPTION:Ganesh leaves. Traffic stops in Mumbai. Expected
+  date. Please check it nearer the time.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2029-10-02-gandhi-jayanti@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20291002
+DTEND;VALUE=DATE:20291003
+SUMMARY:Gandhi Jayanti
+DESCRIPTION:National holiday.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2029-10-08-navratri-begins@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20291008
+DTEND;VALUE=DATE:20291009
+SUMMARY:Navratri begins
+DESCRIPTION:Nine nights of the goddess\, and Garba in Gujara
+ t. Shopping starts again.\nYou could say: "Happy Navratri! D
+ o you play Garba\, or only enjoy the music?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2029-10-14-durga-ashtami@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20291014
+DTEND;VALUE=DATE:20291015
+SUMMARY:Durga Ashtami
+DESCRIPTION:The heart of Durga Puja for Bengali families. Ex
+ pected date. Please check it nearer the time.\nYou could say
+ : "Shubho Ashtami! Which pandal is the best this year?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2029-10-16-dussehra@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20291016
+DTEND;VALUE=DATE:20291017
+SUMMARY:Dussehra
+DESCRIPTION:Good wins over evil. One of the best days for a 
+ car\, a home or a new business.\nYou could say: "Happy Dusse
+ hra! Anything new coming home today?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2029-10-21-sharad-purnima@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20291021
+DTEND;VALUE=DATE:20291022
+SUMMARY:Sharad Purnima
+DESCRIPTION:Kheer under the full moon. Expected date. Please
+  check it nearer the time.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2029-10-26-karwa-chauth@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20291026
+DTEND;VALUE=DATE:20291027
+SUMMARY:Karwa Chauth
+DESCRIPTION:Do not plan a dinner with a couple.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2029-11-03-dhanteras@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20291103
+DTEND;VALUE=DATE:20291104
+SUMMARY:Dhanteras
+DESCRIPTION:The day for gold\, silver and new things for the
+  house. Expected date. Please check it nearer the time.\nYou
+  could say: "Happy Dhanteras! Gold\, silver\, or just a new 
+ spoon?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2029-11-05-diwali@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20291105
+DTEND;VALUE=DATE:20291106
+SUMMARY:Diwali
+DESCRIPTION:Lakshmi Puja in the evening.\nYou could say: "Ha
+ ppy Diwali! Do you still buy one share in Muhurat trading\, 
+ for luck?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2029-11-06-gujarati-new-year-and-govardhan-puja@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20291106
+DTEND;VALUE=DATE:20291107
+SUMMARY:Gujarati new year and Govardhan Puja
+DESCRIPTION:Business families open new account books. Expect
+ ed date. Please check it nearer the time.\nYou could say: "S
+ aal Mubarak! May the new books be full of good news."
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2029-11-07-bhai-dooj@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20291107
+DTEND;VALUE=DATE:20291108
+SUMMARY:Bhai Dooj
+DESCRIPTION:
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2029-11-11-chhath-puja@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20291111
+DTEND;VALUE=DATE:20291112
+SUMMARY:Chhath Puja
+DESCRIPTION:The great festival of Bihar and eastern Uttar Pr
+ adesh.\nYou could say: "Happy Chhath! Do you go home for it?
+ "
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2029-11-16-dev-uthani-ekadashi-weddings-begin-again@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20291116
+DTEND;VALUE=DATE:20291117
+SUMMARY:Dev Uthani Ekadashi: weddings begin again
+DESCRIPTION:Chaturmas ends\, and the wedding season opens. E
+ xpected date. Please check it nearer the time.\nYou could sa
+ y: "The season has started. How many invitations have you go
+ t already?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2029-11-21-guru-nanak-jayanti-and-dev-deepawali@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20291121
+DTEND;VALUE=DATE:20291122
+SUMMARY:Guru Nanak Jayanti and Dev Deepawali
+DESCRIPTION:The most important day for Sikh families. Lamps 
+ on the river in Varanasi. Expected date. Please check it nea
+ rer the time.\nYou could say: "Happy Gurpurab! Have you seen
+  the Golden Temple at night?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2029-12-16-gita-jayanti@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20291216
+DTEND;VALUE=DATE:20291217
+SUMMARY:Gita Jayanti
+DESCRIPTION:Expected date. Please check it nearer the time.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2029-12-25-christmas@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20291225
+DTEND;VALUE=DATE:20291226
+SUMMARY:Christmas
+DESCRIPTION:You could say: "Merry Christmas! Is everyone hom
+ e this year?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2029-12-31-new-year-s-eve@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20291231
+DTEND;VALUE=DATE:20300101
+SUMMARY:New Year's Eve
+DESCRIPTION:You could say: "What was the best day of your ye
+ ar?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2030-01-06-ramadan-begins-about-now@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20300106
+DTEND;VALUE=DATE:20300107
+SUMMARY:Ramadan begins\, about now
+DESCRIPTION:Depends on the moon. Avoid lunch meetings with c
+ lients who fast. Late evening is better. Expected date. Plea
+ se check it nearer the time.\nYou could say: "Ramadan Mubara
+ k. What time suits you best this month?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2030-01-13-lohri@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20300113
+DTEND;VALUE=DATE:20300114
+SUMMARY:Lohri
+DESCRIPTION:Bonfires in Punjabi homes. A first Lohri after a
+  wedding or a birth is a big day.\nYou could say: "Happy Loh
+ ri! Is it a special one in the family this year?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2030-01-14-uttarayan@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20300114
+DTEND;VALUE=DATE:20300115
+SUMMARY:Uttarayan
+DESCRIPTION:The kite festival\, and the biggest family day o
+ f winter in Gujarat.\nYou could say: "Are you on the terrace
+  today? Who is the kite expert in the family?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2030-01-14-makar-sankranti-and-pongal@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20300114
+DTEND;VALUE=DATE:20300115
+SUMMARY:Makar Sankranti and Pongal
+DESCRIPTION:The sun turns north. Weddings and new work begin
+  again. Pongal is the harvest festival of Tamil families.\nY
+ ou could say: "Happy Sankranti. Is there something new you a
+ re starting now?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2030-01-26-republic-day@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20300126
+DTEND;VALUE=DATE:20300127
+SUMMARY:Republic Day
+DESCRIPTION:National holiday.\nYou could say: "Happy Republi
+ c Day. Do you watch the parade?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2030-02-01-union-budget-expected@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20300201
+DTEND;VALUE=DATE:20300202
+SUMMARY:Union Budget\, expected
+DESCRIPTION:Check for the official notice. Tax changes matte
+ r to every client. Expected date. Please check it nearer the
+  time.\nYou could say: "What is the one thing you wish the B
+ udget would change?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2030-02-03-lunar-new-year@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20300203
+DTEND;VALUE=DATE:20300204
+SUMMARY:Lunar New Year
+DESCRIPTION:New year for Chinese families. For Hindus a day 
+ of silence and holy baths.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2030-02-05-eid-al-fitr-about-now@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20300205
+DTEND;VALUE=DATE:20300206
+SUMMARY:Eid al-Fitr\, about now
+DESCRIPTION:End of Ramadan. Depends on the moon. Expected da
+ te. Please check it nearer the time.\nYou could say: "Eid Mu
+ barak to you and the family!"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2030-02-07-vasant-panchami@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20300207
+DTEND;VALUE=DATE:20300208
+SUMMARY:Vasant Panchami
+DESCRIPTION:Day of Saraswati\, for learning\, music and begi
+ nnings. Many weddings.\nYou could say: "It is Saraswati Puja
+  today. How are the children doing in their studies?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2030-03-02-maha-shivaratri@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20300302
+DTEND;VALUE=DATE:20300303
+SUMMARY:Maha Shivaratri
+DESCRIPTION:Many keep a fast and stay awake at night.\nYou c
+ ould say: "Are you keeping the fast today?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2030-03-20-holi@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20300320
+DTEND;VALUE=DATE:20300321
+SUMMARY:Holi
+DESCRIPTION:You could say: "Happy Holi! Do you still play\, 
+ or do you watch now?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2030-03-21-navroz@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20300321
+DTEND;VALUE=DATE:20300322
+SUMMARY:Navroz
+DESCRIPTION:Spring new year for Parsi\, Iranian and Ismaili 
+ families. Holi bonfires at night.\nYou could say: "Navroz Mu
+ barak! What is always on your table today?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2030-03-31-financial-year-ends@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20300331
+DTEND;VALUE=DATE:20300401
+SUMMARY:Financial year ends
+DESCRIPTION:Clients and their accountants are busy.\nYou cou
+ ld say: "I know this is a busy week. Shall we talk calmly in
+  April?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2030-04-01-new-financial-year@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20300401
+DTEND;VALUE=DATE:20300402
+SUMMARY:New financial year
+DESCRIPTION:A natural time for a yearly review.\nYou could s
+ ay: "New year for the accounts. What would you like to do di
+ fferently this time?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2030-04-03-gudi-padwa-ugadi-cheti-chand-and-navratri@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20300403
+DTEND;VALUE=DATE:20300404
+SUMMARY:Gudi Padwa\, Ugadi\, Cheti Chand and Navratri
+DESCRIPTION:Hindu new year for Marathi\, Telugu\, Kannada an
+ d Sindhi families. Very good for homes\, gold and new work.\
+ nYou could say: "Happy new year! Have you planned anything n
+ ew for today?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2030-04-12-ram-navami@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20300412
+DTEND;VALUE=DATE:20300413
+SUMMARY:Ram Navami
+DESCRIPTION:Birth of Lord Ram.\nYou could say: "Happy Ram Na
+ vami. Do you have a puja at home?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2030-04-14-baisakhi-vishu-tamil-new-year-and-ambedkar-jayanti@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20300414
+DTEND;VALUE=DATE:20300415
+SUMMARY:Baisakhi\, Vishu\, Tamil new year and Ambedkar Jayan
+ ti
+DESCRIPTION:New year in many states. Kharmas ends.\nYou coul
+ d say: "Happy Baisakhi! Is it a big day at home?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2030-04-14-eid-al-adha-bakrid-about-now@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20300414
+DTEND;VALUE=DATE:20300415
+SUMMARY:Eid al-Adha (Bakrid)\, about now
+DESCRIPTION:Depends on the moon. Expected date. Please check
+  it nearer the time.\nYou could say: "Eid Mubarak! Is the fa
+ mily together today?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2030-04-16-mahavir-jayanti@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20300416
+DTEND;VALUE=DATE:20300417
+SUMMARY:Mahavir Jayanti
+DESCRIPTION:The most important birthday for Jain families.\n
+ You could say: "Happy Mahavir Jayanti to you and the family.
+ "
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2030-04-17-passover-begins-in-the-evening@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20300417
+DTEND;VALUE=DATE:20300418
+SUMMARY:Passover begins in the evening
+DESCRIPTION:Jewish families gather. Diamond clients may be a
+ way.\nYou could say: "Chag Sameach! Is the family together t
+ his week?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2030-04-18-hanuman-jayanti@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20300418
+DTEND;VALUE=DATE:20300419
+SUMMARY:Hanuman Jayanti
+DESCRIPTION:Expected date. Please check it nearer the time.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2030-04-19-good-friday@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20300419
+DTEND;VALUE=DATE:20300420
+SUMMARY:Good Friday
+DESCRIPTION:A serious day of prayer. Do not say "Happy".
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2030-04-21-easter-sunday@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20300421
+DTEND;VALUE=DATE:20300422
+SUMMARY:Easter Sunday
+DESCRIPTION:The most joyful day for Christian families.\nYou
+  could say: "Happy Easter! Is everyone home for lunch?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2030-05-01-gujarat-day-and-maharashtra-day@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20300501
+DTEND;VALUE=DATE:20300502
+SUMMARY:Gujarat Day and Maharashtra Day
+DESCRIPTION:You could say: "Happy Gujarat Day! What is the m
+ ost Gujarati thing about you?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2030-05-05-akshaya-tritiya@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20300505
+DTEND;VALUE=DATE:20300506
+SUMMARY:Akshaya Tritiya
+DESCRIPTION:One of the best days of the year. Whatever begin
+ s today is believed to grow. Families buy gold and start bus
+ inesses. Expected date. Please check it nearer the time.\nYo
+ u could say: "Happy Akshaya Tritiya. Does the family still b
+ uy a little gold today?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2030-05-14-muharram-ashura-about-now@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20300514
+DTEND;VALUE=DATE:20300515
+SUMMARY:Muharram (Ashura)\, about now
+DESCRIPTION:A day of mourning for many Muslims. Do not send 
+ greetings. Expected date. Please check it nearer the time.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2030-05-17-buddha-purnima@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20300517
+DTEND;VALUE=DATE:20300518
+SUMMARY:Buddha Purnima
+DESCRIPTION:Expected date. Please check it nearer the time.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2030-06-12-nirjala-ekadashi@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20300612
+DTEND;VALUE=DATE:20300613
+SUMMARY:Nirjala Ekadashi
+DESCRIPTION:The hardest fast of the year\, without water. Ex
+ pected date. Please check it nearer the time.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2030-07-02-rath-yatra@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20300702
+DTEND;VALUE=DATE:20300703
+SUMMARY:Rath Yatra
+DESCRIPTION:Lord Jagannath's chariot. Huge in Puri and Ahmed
+ abad. New year for the Kutchi community.\nYou could say: "Ha
+ ppy Rath Yatra! Have you ever pulled the chariot rope?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2030-07-11-devshayani-ekadashi-chaturmas-begins@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20300711
+DTEND;VALUE=DATE:20300712
+SUMMARY:Devshayani Ekadashi: Chaturmas begins
+DESCRIPTION:Many Jain and Hindu families eat and travel more
+  simply. Expected date. Please check it nearer the time.\nYo
+ u could say: "Do you change anything at home for Chaturmas?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2030-07-15-guru-purnima@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20300715
+DTEND;VALUE=DATE:20300716
+SUMMARY:Guru Purnima
+DESCRIPTION:The day to thank teachers. Expected date. Please
+  check it nearer the time.\nYou could say: "Today is for tea
+ chers. Who taught you the most about business?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2030-08-04-nag-panchami@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20300804
+DTEND;VALUE=DATE:20300805
+SUMMARY:Nag Panchami
+DESCRIPTION:Expected date. Please check it nearer the time.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2030-08-13-raksha-bandhan@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20300813
+DTEND;VALUE=DATE:20300814
+SUMMARY:Raksha Bandhan
+DESCRIPTION:Brothers and sisters.\nYou could say: "Happy Rak
+ hi! Did your sister come home this year?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2030-08-15-independence-day@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20300815
+DTEND;VALUE=DATE:20300816
+SUMMARY:Independence Day
+DESCRIPTION:You could say: "Happy Independence Day. Does you
+ r family have a story from 1947?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2030-08-21-janmashtami@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20300821
+DTEND;VALUE=DATE:20300822
+SUMMARY:Janmashtami
+DESCRIPTION:Birth of Krishna at midnight. Expected date. Ple
+ ase check it nearer the time.\nYou could say: "Happy Janmash
+ tami! Is there a dahi handi near you?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2030-08-25-paryushan-about-now@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20300825
+DTEND;VALUE=DATE:20300903
+SUMMARY:Paryushan\, about now
+DESCRIPTION:The holiest days for Jain families: fasting and 
+ forgiveness. Dates differ a little by community. On the last
+  day they say "Micchami Dukkadam". Expected date. Please che
+ ck it nearer the time.\nYou could say: "Micchami Dukkadam. I
+ f I have hurt you in any way\, please forgive me."
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2030-09-01-ganesh-chaturthi@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20300901
+DTEND;VALUE=DATE:20300902
+SUMMARY:Ganesh Chaturthi
+DESCRIPTION:The remover of obstacles comes home. Very good f
+ or beginnings.\nYou could say: "Ganpati Bappa Morya! Do you 
+ bring him home?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2030-09-09-onam@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20300909
+DTEND;VALUE=DATE:20300910
+SUMMARY:Onam
+DESCRIPTION:Harvest festival of Kerala\, with a feast on a b
+ anana leaf.\nYou could say: "Happy Onam! How many dishes on 
+ the leaf this year?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2030-09-10-anant-chaturdashi@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20300910
+DTEND;VALUE=DATE:20300911
+SUMMARY:Anant Chaturdashi
+DESCRIPTION:Ganesh leaves. Traffic stops in Mumbai. Expected
+  date. Please check it nearer the time.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2030-09-27-rosh-hashanah-begins-in-the-evening@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20300927
+DTEND;VALUE=DATE:20300928
+SUMMARY:Rosh Hashanah begins in the evening
+DESCRIPTION:Jewish new year.\nYou could say: "Shana Tova! Ma
+ y it be a sweet year."
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2030-09-28-navratri-begins@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20300928
+DTEND;VALUE=DATE:20300929
+SUMMARY:Navratri begins
+DESCRIPTION:Nine nights of the goddess\, and Garba in Gujara
+ t. Shopping starts again.\nYou could say: "Happy Navratri! D
+ o you play Garba\, or only enjoy the music?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2030-10-02-gandhi-jayanti@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20301002
+DTEND;VALUE=DATE:20301003
+SUMMARY:Gandhi Jayanti
+DESCRIPTION:National holiday.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2030-10-04-durga-ashtami@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20301004
+DTEND;VALUE=DATE:20301005
+SUMMARY:Durga Ashtami
+DESCRIPTION:The heart of Durga Puja for Bengali families. Ex
+ pected date. Please check it nearer the time.\nYou could say
+ : "Shubho Ashtami! Which pandal is the best this year?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2030-10-06-dussehra@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20301006
+DTEND;VALUE=DATE:20301007
+SUMMARY:Dussehra
+DESCRIPTION:Good wins over evil. One of the best days for a 
+ car\, a home or a new business.\nYou could say: "Happy Dusse
+ hra! Anything new coming home today?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2030-10-10-sharad-purnima@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20301010
+DTEND;VALUE=DATE:20301011
+SUMMARY:Sharad Purnima
+DESCRIPTION:Kheer under the full moon. Expected date. Please
+  check it nearer the time.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2030-10-15-karwa-chauth@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20301015
+DTEND;VALUE=DATE:20301016
+SUMMARY:Karwa Chauth
+DESCRIPTION:Do not plan a dinner with a couple.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2030-10-24-dhanteras@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20301024
+DTEND;VALUE=DATE:20301025
+SUMMARY:Dhanteras
+DESCRIPTION:The day for gold\, silver and new things for the
+  house. Expected date. Please check it nearer the time.\nYou
+  could say: "Happy Dhanteras! Gold\, silver\, or just a new 
+ spoon?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2030-10-26-diwali@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20301026
+DTEND;VALUE=DATE:20301027
+SUMMARY:Diwali
+DESCRIPTION:Lakshmi Puja in the evening.\nYou could say: "Ha
+ ppy Diwali! Do you still buy one share in Muhurat trading\, 
+ for luck?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2030-10-27-gujarati-new-year-and-govardhan-puja@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20301027
+DTEND;VALUE=DATE:20301028
+SUMMARY:Gujarati new year and Govardhan Puja
+DESCRIPTION:Business families open new account books. Expect
+ ed date. Please check it nearer the time.\nYou could say: "S
+ aal Mubarak! May the new books be full of good news."
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2030-10-28-bhai-dooj@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20301028
+DTEND;VALUE=DATE:20301029
+SUMMARY:Bhai Dooj
+DESCRIPTION:
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2030-11-01-chhath-puja@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20301101
+DTEND;VALUE=DATE:20301102
+SUMMARY:Chhath Puja
+DESCRIPTION:The great festival of Bihar and eastern Uttar Pr
+ adesh.\nYou could say: "Happy Chhath! Do you go home for it?
+ "
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2030-11-05-dev-uthani-ekadashi-weddings-begin-again@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20301105
+DTEND;VALUE=DATE:20301106
+SUMMARY:Dev Uthani Ekadashi: weddings begin again
+DESCRIPTION:Chaturmas ends\, and the wedding season opens. E
+ xpected date. Please check it nearer the time.\nYou could sa
+ y: "The season has started. How many invitations have you go
+ t already?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2030-11-10-guru-nanak-jayanti-and-dev-deepawali@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20301110
+DTEND;VALUE=DATE:20301111
+SUMMARY:Guru Nanak Jayanti and Dev Deepawali
+DESCRIPTION:The most important day for Sikh families. Lamps 
+ on the river in Varanasi. Expected date. Please check it nea
+ rer the time.\nYou could say: "Happy Gurpurab! Have you seen
+  the Golden Temple at night?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2030-12-05-gita-jayanti@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20301205
+DTEND;VALUE=DATE:20301206
+SUMMARY:Gita Jayanti
+DESCRIPTION:Expected date. Please check it nearer the time.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2030-12-24-christmas@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20301224
+DTEND;VALUE=DATE:20301225
+SUMMARY:Christmas
+DESCRIPTION:You could say: "Merry Christmas! Is everyone hom
+ e this year?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2030-12-31-new-year-s-eve@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20301231
+DTEND;VALUE=DATE:20310101
+SUMMARY:New Year's Eve
+DESCRIPTION:You could say: "What was the best day of your ye
+ ar?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2031-01-13-lohri@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20310113
+DTEND;VALUE=DATE:20310114
+SUMMARY:Lohri
+DESCRIPTION:Bonfires in Punjabi homes. A first Lohri after a
+  wedding or a birth is a big day.\nYou could say: "Happy Loh
+ ri! Is it a special one in the family this year?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2031-01-14-uttarayan@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20310114
+DTEND;VALUE=DATE:20310115
+SUMMARY:Uttarayan
+DESCRIPTION:The kite festival\, and the biggest family day o
+ f winter in Gujarat.\nYou could say: "Are you on the terrace
+  today? Who is the kite expert in the family?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2031-01-15-makar-sankranti-and-pongal@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20310115
+DTEND;VALUE=DATE:20310116
+SUMMARY:Makar Sankranti and Pongal
+DESCRIPTION:The sun turns north. Weddings and new work begin
+  again. Pongal is the harvest festival of Tamil families.\nY
+ ou could say: "Happy Sankranti. Is there something new you a
+ re starting now?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2031-01-23-lunar-new-year@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20310123
+DTEND;VALUE=DATE:20310124
+SUMMARY:Lunar New Year
+DESCRIPTION:New year for Chinese families. For Hindus a day 
+ of silence and holy baths.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2031-01-25-eid-al-fitr-about-now@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20310125
+DTEND;VALUE=DATE:20310126
+SUMMARY:Eid al-Fitr\, about now
+DESCRIPTION:End of Ramadan. Depends on the moon. Expected da
+ te. Please check it nearer the time.\nYou could say: "Eid Mu
+ barak to you and the family!"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2031-01-26-republic-day@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20310126
+DTEND;VALUE=DATE:20310127
+SUMMARY:Republic Day
+DESCRIPTION:National holiday.\nYou could say: "Happy Republi
+ c Day. Do you watch the parade?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2031-01-27-vasant-panchami@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20310127
+DTEND;VALUE=DATE:20310128
+SUMMARY:Vasant Panchami
+DESCRIPTION:Day of Saraswati\, for learning\, music and begi
+ nnings. Many weddings.\nYou could say: "It is Saraswati Puja
+  today. How are the children doing in their studies?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2031-02-01-union-budget-expected@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20310201
+DTEND;VALUE=DATE:20310202
+SUMMARY:Union Budget\, expected
+DESCRIPTION:Check for the official notice. Tax changes matte
+ r to every client. Expected date. Please check it nearer the
+  time.\nYou could say: "What is the one thing you wish the B
+ udget would change?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2031-02-20-maha-shivaratri@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20310220
+DTEND;VALUE=DATE:20310221
+SUMMARY:Maha Shivaratri
+DESCRIPTION:Many keep a fast and stay awake at night. Expect
+ ed date. Please check it nearer the time.\nYou could say: "A
+ re you keeping the fast today?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2031-03-09-holi@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20310309
+DTEND;VALUE=DATE:20310310
+SUMMARY:Holi
+DESCRIPTION:You could say: "Happy Holi! Do you still play\, 
+ or do you watch now?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2031-03-21-navroz@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20310321
+DTEND;VALUE=DATE:20310322
+SUMMARY:Navroz
+DESCRIPTION:Spring new year for Parsi\, Iranian and Ismaili 
+ families. Holi bonfires at night.\nYou could say: "Navroz Mu
+ barak! What is always on your table today?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2031-03-24-gudi-padwa-ugadi-cheti-chand-and-navratri@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20310324
+DTEND;VALUE=DATE:20310325
+SUMMARY:Gudi Padwa\, Ugadi\, Cheti Chand and Navratri
+DESCRIPTION:Hindu new year for Marathi\, Telugu\, Kannada an
+ d Sindhi families. Very good for homes\, gold and new work.\
+ nYou could say: "Happy new year! Have you planned anything n
+ ew for today?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2031-03-31-financial-year-ends@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20310331
+DTEND;VALUE=DATE:20310401
+SUMMARY:Financial year ends
+DESCRIPTION:Clients and their accountants are busy.\nYou cou
+ ld say: "I know this is a busy week. Shall we talk calmly in
+  April?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2031-04-01-ram-navami@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20310401
+DTEND;VALUE=DATE:20310402
+SUMMARY:Ram Navami
+DESCRIPTION:Birth of Lord Ram.\nYou could say: "Happy Ram Na
+ vami. Do you have a puja at home?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2031-04-01-new-financial-year@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20310401
+DTEND;VALUE=DATE:20310402
+SUMMARY:New financial year
+DESCRIPTION:A natural time for a yearly review.\nYou could s
+ ay: "New year for the accounts. What would you like to do di
+ fferently this time?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2031-04-03-eid-al-adha-bakrid-about-now@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20310403
+DTEND;VALUE=DATE:20310404
+SUMMARY:Eid al-Adha (Bakrid)\, about now
+DESCRIPTION:Depends on the moon. Expected date. Please check
+  it nearer the time.\nYou could say: "Eid Mubarak! Is the fa
+ mily together today?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2031-04-05-mahavir-jayanti@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20310405
+DTEND;VALUE=DATE:20310406
+SUMMARY:Mahavir Jayanti
+DESCRIPTION:The most important birthday for Jain families. E
+ xpected date. Please check it nearer the time.\nYou could sa
+ y: "Happy Mahavir Jayanti to you and the family."
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2031-04-07-hanuman-jayanti@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20310407
+DTEND;VALUE=DATE:20310408
+SUMMARY:Hanuman Jayanti
+DESCRIPTION:Expected date. Please check it nearer the time.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2031-04-07-passover-begins-in-the-evening@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20310407
+DTEND;VALUE=DATE:20310408
+SUMMARY:Passover begins in the evening
+DESCRIPTION:Jewish families gather. Diamond clients may be a
+ way.\nYou could say: "Chag Sameach! Is the family together t
+ his week?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2031-04-11-good-friday@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20310411
+DTEND;VALUE=DATE:20310412
+SUMMARY:Good Friday
+DESCRIPTION:A serious day of prayer. Do not say "Happy".
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2031-04-13-easter-sunday@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20310413
+DTEND;VALUE=DATE:20310414
+SUMMARY:Easter Sunday
+DESCRIPTION:The most joyful day for Christian families.\nYou
+  could say: "Happy Easter! Is everyone home for lunch?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2031-04-14-baisakhi-vishu-tamil-new-year-and-ambedkar-jayanti@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20310414
+DTEND;VALUE=DATE:20310415
+SUMMARY:Baisakhi\, Vishu\, Tamil new year and Ambedkar Jayan
+ ti
+DESCRIPTION:New year in many states. Kharmas ends.\nYou coul
+ d say: "Happy Baisakhi! Is it a big day at home?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2031-04-24-akshaya-tritiya@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20310424
+DTEND;VALUE=DATE:20310425
+SUMMARY:Akshaya Tritiya
+DESCRIPTION:One of the best days of the year. Whatever begin
+ s today is believed to grow. Families buy gold and start bus
+ inesses. Expected date. Please check it nearer the time.\nYo
+ u could say: "Happy Akshaya Tritiya. Does the family still b
+ uy a little gold today?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2031-05-01-gujarat-day-and-maharashtra-day@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20310501
+DTEND;VALUE=DATE:20310502
+SUMMARY:Gujarat Day and Maharashtra Day
+DESCRIPTION:You could say: "Happy Gujarat Day! What is the m
+ ost Gujarati thing about you?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2031-05-03-muharram-ashura-about-now@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20310503
+DTEND;VALUE=DATE:20310504
+SUMMARY:Muharram (Ashura)\, about now
+DESCRIPTION:A day of mourning for many Muslims. Do not send 
+ greetings. Expected date. Please check it nearer the time.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2031-05-07-buddha-purnima@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20310507
+DTEND;VALUE=DATE:20310508
+SUMMARY:Buddha Purnima
+DESCRIPTION:Expected date. Please check it nearer the time.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2031-06-01-nirjala-ekadashi@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20310601
+DTEND;VALUE=DATE:20310602
+SUMMARY:Nirjala Ekadashi
+DESCRIPTION:The hardest fast of the year\, without water. Ex
+ pected date. Please check it nearer the time.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2031-06-22-rath-yatra@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20310622
+DTEND;VALUE=DATE:20310623
+SUMMARY:Rath Yatra
+DESCRIPTION:Lord Jagannath's chariot. Huge in Puri and Ahmed
+ abad. New year for the Kutchi community.\nYou could say: "Ha
+ ppy Rath Yatra! Have you ever pulled the chariot rope?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2031-07-01-devshayani-ekadashi-chaturmas-begins@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20310701
+DTEND;VALUE=DATE:20310702
+SUMMARY:Devshayani Ekadashi: Chaturmas begins
+DESCRIPTION:Many Jain and Hindu families eat and travel more
+  simply. Expected date. Please check it nearer the time.\nYo
+ u could say: "Do you change anything at home for Chaturmas?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2031-07-04-guru-purnima@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20310704
+DTEND;VALUE=DATE:20310705
+SUMMARY:Guru Purnima
+DESCRIPTION:The day to thank teachers. Expected date. Please
+  check it nearer the time.\nYou could say: "Today is for tea
+ chers. Who taught you the most about business?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2031-07-24-nag-panchami@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20310724
+DTEND;VALUE=DATE:20310725
+SUMMARY:Nag Panchami
+DESCRIPTION:Expected date. Please check it nearer the time.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2031-08-02-raksha-bandhan@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20310802
+DTEND;VALUE=DATE:20310803
+SUMMARY:Raksha Bandhan
+DESCRIPTION:Brothers and sisters. Expected date. Please chec
+ k it nearer the time.\nYou could say: "Happy Rakhi! Did your
+  sister come home this year?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2031-08-10-janmashtami@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20310810
+DTEND;VALUE=DATE:20310811
+SUMMARY:Janmashtami
+DESCRIPTION:Birth of Krishna at midnight. Expected date. Ple
+ ase check it nearer the time.\nYou could say: "Happy Janmash
+ tami! Is there a dahi handi near you?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2031-08-15-independence-day@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20310815
+DTEND;VALUE=DATE:20310816
+SUMMARY:Independence Day
+DESCRIPTION:You could say: "Happy Independence Day. Does you
+ r family have a story from 1947?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2031-08-30-onam@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20310830
+DTEND;VALUE=DATE:20310831
+SUMMARY:Onam
+DESCRIPTION:Harvest festival of Kerala\, with a feast on a b
+ anana leaf.\nYou could say: "Happy Onam! How many dishes on 
+ the leaf this year?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2031-09-13-paryushan-about-now@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20310913
+DTEND;VALUE=DATE:20310922
+SUMMARY:Paryushan\, about now
+DESCRIPTION:The holiest days for Jain families: fasting and 
+ forgiveness. Dates differ a little by community. On the last
+  day they say "Micchami Dukkadam". Expected date. Please che
+ ck it nearer the time.\nYou could say: "Micchami Dukkadam. I
+ f I have hurt you in any way\, please forgive me."
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2031-09-17-rosh-hashanah-begins-in-the-evening@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20310917
+DTEND;VALUE=DATE:20310918
+SUMMARY:Rosh Hashanah begins in the evening
+DESCRIPTION:Jewish new year.\nYou could say: "Shana Tova! Ma
+ y it be a sweet year."
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2031-09-20-ganesh-chaturthi@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20310920
+DTEND;VALUE=DATE:20310921
+SUMMARY:Ganesh Chaturthi
+DESCRIPTION:The remover of obstacles comes home. Very good f
+ or beginnings.\nYou could say: "Ganpati Bappa Morya! Do you 
+ bring him home?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2031-09-29-anant-chaturdashi@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20310929
+DTEND;VALUE=DATE:20310930
+SUMMARY:Anant Chaturdashi
+DESCRIPTION:Ganesh leaves. Traffic stops in Mumbai. Expected
+  date. Please check it nearer the time.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2031-10-02-gandhi-jayanti@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20311002
+DTEND;VALUE=DATE:20311003
+SUMMARY:Gandhi Jayanti
+DESCRIPTION:National holiday.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2031-10-17-navratri-begins@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20311017
+DTEND;VALUE=DATE:20311018
+SUMMARY:Navratri begins
+DESCRIPTION:Nine nights of the goddess\, and Garba in Gujara
+ t. Shopping starts again.\nYou could say: "Happy Navratri! D
+ o you play Garba\, or only enjoy the music?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2031-10-23-durga-ashtami@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20311023
+DTEND;VALUE=DATE:20311024
+SUMMARY:Durga Ashtami
+DESCRIPTION:The heart of Durga Puja for Bengali families. Ex
+ pected date. Please check it nearer the time.\nYou could say
+ : "Shubho Ashtami! Which pandal is the best this year?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2031-10-25-dussehra@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20311025
+DTEND;VALUE=DATE:20311026
+SUMMARY:Dussehra
+DESCRIPTION:Good wins over evil. One of the best days for a 
+ car\, a home or a new business.\nYou could say: "Happy Dusse
+ hra! Anything new coming home today?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2031-10-29-sharad-purnima@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20311029
+DTEND;VALUE=DATE:20311030
+SUMMARY:Sharad Purnima
+DESCRIPTION:Kheer under the full moon. Expected date. Please
+  check it nearer the time.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2031-11-02-karwa-chauth@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20311102
+DTEND;VALUE=DATE:20311103
+SUMMARY:Karwa Chauth
+DESCRIPTION:Do not plan a dinner with a couple.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2031-11-12-dhanteras@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20311112
+DTEND;VALUE=DATE:20311113
+SUMMARY:Dhanteras
+DESCRIPTION:The day for gold\, silver and new things for the
+  house. Expected date. Please check it nearer the time.\nYou
+  could say: "Happy Dhanteras! Gold\, silver\, or just a new 
+ spoon?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2031-11-14-diwali@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20311114
+DTEND;VALUE=DATE:20311115
+SUMMARY:Diwali
+DESCRIPTION:Lakshmi Puja in the evening.\nYou could say: "Ha
+ ppy Diwali! Do you still buy one share in Muhurat trading\, 
+ for luck?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2031-11-15-gujarati-new-year-and-govardhan-puja@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20311115
+DTEND;VALUE=DATE:20311116
+SUMMARY:Gujarati new year and Govardhan Puja
+DESCRIPTION:Business families open new account books. Expect
+ ed date. Please check it nearer the time.\nYou could say: "S
+ aal Mubarak! May the new books be full of good news."
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2031-11-16-bhai-dooj@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20311116
+DTEND;VALUE=DATE:20311117
+SUMMARY:Bhai Dooj
+DESCRIPTION:
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2031-11-20-chhath-puja@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20311120
+DTEND;VALUE=DATE:20311121
+SUMMARY:Chhath Puja
+DESCRIPTION:The great festival of Bihar and eastern Uttar Pr
+ adesh.\nYou could say: "Happy Chhath! Do you go home for it?
+ "
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2031-11-24-dev-uthani-ekadashi-weddings-begin-again@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20311124
+DTEND;VALUE=DATE:20311125
+SUMMARY:Dev Uthani Ekadashi: weddings begin again
+DESCRIPTION:Chaturmas ends\, and the wedding season opens. E
+ xpected date. Please check it nearer the time.\nYou could sa
+ y: "The season has started. How many invitations have you go
+ t already?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2031-11-28-guru-nanak-jayanti-and-dev-deepawali@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20311128
+DTEND;VALUE=DATE:20311129
+SUMMARY:Guru Nanak Jayanti and Dev Deepawali
+DESCRIPTION:The most important day for Sikh families. Lamps 
+ on the river in Varanasi. Expected date. Please check it nea
+ rer the time.\nYou could say: "Happy Gurpurab! Have you seen
+  the Golden Temple at night?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2031-12-16-ramadan-begins-about-now@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20311216
+DTEND;VALUE=DATE:20311217
+SUMMARY:Ramadan begins\, about now
+DESCRIPTION:Depends on the moon. Avoid lunch meetings with c
+ lients who fast. Late evening is better. Expected date. Plea
+ se check it nearer the time.\nYou could say: "Ramadan Mubara
+ k. What time suits you best this month?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2031-12-24-gita-jayanti@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20311224
+DTEND;VALUE=DATE:20311225
+SUMMARY:Gita Jayanti
+DESCRIPTION:Expected date. Please check it nearer the time.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2031-12-24-christmas@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20311224
+DTEND;VALUE=DATE:20311225
+SUMMARY:Christmas
+DESCRIPTION:You could say: "Merry Christmas! Is everyone hom
+ e this year?"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2031-12-31-new-year-s-eve@commonground.fundvaani.in
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20311231
+DTEND;VALUE=DATE:20320101
+SUMMARY:New Year's Eve
+DESCRIPTION:You could say: "What was the best day of your ye
+ ar?"
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
