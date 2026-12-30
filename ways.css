@@ -7,3 +7,8 @@
 .chat:has(.turn) #aibar:has(#gemx){display:none}
 /* The Gemini light */
 #gstat{display:block;border:0;background:none;font:inherit;font-size:14px;line-height:1.35;color:var(--mut);text-align:left;padding:4px 4px 8px;cursor:pointer}#gstat::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:8px;background:#8a94a6}#gstat.gs-ok::before{background:#1e9e5a}#gstat.gs-bad::before{background:#d23b3b}#gstat.gs-wait::before{background:#e0a100}
+/* Voice */
+#tf .in{grid-template-columns:minmax(0,1fr) 48px auto auto}#mic{padding:0;display:grid;place-items:center}#mic.live{background:#d23b3b;border-color:#d23b3b;color:#fff;animation:mic 1.2s ease-in-out infinite}@keyframes mic{50%{box-shadow:0 0 0 8px #d23b3b33}}#vsay{margin:0 4px 8px;color:var(--ink)}
+@media(max-width:560px){#tf .in{grid-template-columns:repeat(2,minmax(0,1fr))}#tf .in input{grid-area:1/1/2/3;padding-right:60px}#mic{grid-area:1/2;z-index:1;justify-self:end;align-self:center;width:44px;height:44px;margin-right:4px;border-color:transparent}#tf .in .btn{width:100%}}
+#talk{border:0;border-radius:28px;padding:26px 22px 20px;width:min(420px,calc(100vw - 32px));max-height:calc(100dvh - 32px);background:light-dark(#eff5fd,#18233a);color:var(--ink);text-align:center;box-shadow:0 24px 80px #1a2f5a55}#talk::backdrop{background:#0f1d38b3}#talk .face.big{width:190px;height:190px;margin:0 auto}#tstate{font-weight:600;font-size:18px;margin:18px 0 6px}#tcap{min-height:4.6em;color:var(--mut);margin:0 0 14px}#talk .row{justify-content:center;gap:10px;margin-bottom:14px}
+@media(prefers-reduced-motion:reduce){#mic.live{animation:none}}
