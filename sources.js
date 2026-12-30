@@ -17,7 +17,7 @@ const ASKS = {
     return d.data.filter(x => x.artist_title && (same(x.artist_title, t) || same(x.title, t))).slice(0, 2).map(x => ['Art Institute of Chicago', 'https://www.artic.edu/artworks/' + x.id, `"${bare(x.title)}" by ${x.artist_title}, ${x.date_display}. ${bare(x.short_description).split(/(?<=\.) /)[0]}`.trim()]);
   },
   async book(t) {
-    const d = await j('https://openlibrary.org/search.json?limit=5&fields=key,title,author_name,first_publish_year,edition_count&q=' + encodeURIComponent(t)), b = d.docs.filter(x => x.author_name && x.first_publish_year && (same(x.title, t) || same(x.author_name.join(' '), t))).sort((a, b) => b.edition_count - a.edition_count).slice(0, 2);
+    const d = await j('https://openlibrary.org/search.json?limit=5&fields=key,title,author_name,first_publish_year,edition_count&q=' + encodeURIComponent(t)), b = d.docs.filter(x => x.author_name && x.first_publish_year && x.edition_count > 2 && (same(x.title, t) || same(x.author_name.join(' '), t))).sort((a, b) => b.edition_count - a.edition_count).slice(0, 2);
     return b.map(x => ['Open Library', 'https://openlibrary.org' + x.key, `Book: "${x.title}" by ${x.author_name[0]}, first published in ${x.first_publish_year}, ${x.edition_count} editions since.`]);
   },
   async food(t) {
@@ -39,8 +39,11 @@ async function moreFrom(title, desc) {
   if (/sleep|diet|fasting|exercise|meditation|yoga|longevity|vitamin|stress|ageing|aging|health|wellness/i.test(t + ' ' + desc)) want.push('study');
   const r = await Promise.allSettled(want.map(w => ASKS[w](t))); return r.flatMap(x => x.status === 'fulfilled' ? x.value : []).slice(0, 4);
 }
-/* If Wikipedia does not answer, try to answer without it */
+/* If the full Wikipedia search is busy, try its short summary, a dictionary, a travel source and a recipe source */
 async function without(q) {
-  const t = lookWords(q).join(' '); if (!t) return null; const r = await Promise.allSettled(['word', 'place', 'food', 'book', 'art'].map(w => ASKS[w](t))), x = r.flatMap(y => y.status === 'fulfilled' ? y.value : []); if (!x.length) return null;
-  return { t: cap(t), d: '', i: x[0][2], f: [], a: KIND.at(-1)[2].map(a => a.replace(/\{t\}/g, t)), u: x[0][1], x: x.slice(1, 4), src: x[0][0], at: Date.now() };
+  const t = lookWords(q).join(' '); if (!t) return null; const title = cap(q.replace(R_INFO, '').replace(/^\s*(a|an|the|about|of|on)\s+/i, '').replace(/[?.!]+$/, '').trim() || t);
+  const sum = await j('https://en.wikipedia.org/api/rest_v1/page/summary/' + encodeURIComponent(title.replace(/ /g, '_')) + '?redirect=true').catch(() => null), ok = sum?.extract && sum.type === 'standard', s = ok ? sents(sum.extract) : [];
+  const r = await Promise.allSettled([ok ? moreFrom(sum.title, sum.description) : ASKS.word(t), ...(ok ? [] : [ASKS.place(t), ASKS.food(t)])]), x = r.flatMap(y => y.status === 'fulfilled' ? y.value : []); if (!s.length && !x.length) return null;
+  const kind = ok && KIND.find(k => k[1].test(sum.description || '')) || KIND.at(-1), a = kind[2].map(v => v.replace(/\{t\}/g, ok ? sum.title : t));
+  return s.length ? { t: sum.title, d: sum.description || '', i: s.slice(0, 2).join(' '), f: s.slice(2, 5), a, u: sum.content_urls.desktop.page, x, at: Date.now() } : { t: title, d: '', i: x[0][2], f: [], a, u: x[0][1], x: x.slice(1, 4), src: x[0][0], at: Date.now() };
 }

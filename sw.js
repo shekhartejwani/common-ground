@@ -1,10 +1,11 @@
 /* Keeps a copy of the app on the device. Online: newest version first. Offline: the saved copy. */
 const V = 'common-ground-v3', LIB = 'common-ground-lib';
-const FILES = ['./', 'app.css', 'avatar.css', 'cards.js', 'quiz.js', 'extra.js', 'industry.js', 'depth.js', 'names.js', 'funds.js', 'places.js', 'more.js', 'avatar.js', 'lookup.js', 'coach.js', 'app.js', 'install.js', 'icon.svg', 'manifest.webmanifest', 'data/daily.json'];
+const FILES = ['./', 'app.css', 'avatar.css', 'cards.js', 'quiz.js', 'extra.js', 'industry.js', 'depth.js', 'names.js', 'funds.js', 'places.js', 'more.js', 'avatar.js', 'lookup.js', 'sources.js', 'lines.js', 'mind.js', 'coach.js', 'app.js', 'grow.js', 'install.js', 'icon.svg', 'manifest.webmanifest', 'data/daily.json'];
 const CDN = 'https://cdn.jsdelivr.net/', FL = CDN + 'gh/microsoft/fluentui-emoji@1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/';
 const EXTRA = [CDN + 'npm/@fontsource-variable/figtree@5.3.1/files/figtree-latin-wght-normal.woff2', FL + 'Woman%20office%20worker/Medium/3D/woman_office_worker_3d_medium.png', FL + 'Man%20office%20worker/Medium/3D/man_office_worker_3d_medium.png'];
 self.addEventListener('install', e => e.waitUntil((async () => {
   const c = await caches.open(V); await c.addAll(FILES.map(f => new Request(f, { cache: 'reload' })));
+  try { await c.add('data/library.json'); } catch { }
   const l = await caches.open(LIB); for (const u of EXTRA) try { await l.add(u); } catch { }
   self.skipWaiting();
 })()));

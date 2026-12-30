@@ -12,3 +12,8 @@
 @media(min-width:900px){.stage{height:auto;padding-top:34px}.face.big{width:200px;height:200px}}
 @media(max-width:420px){.face.side{width:72px;height:72px}.hrow h1{padding-bottom:0}.rep .face{width:36px;height:36px}}
 @media(prefers-reduced-motion:reduce){.big.talks{animation:none}}
+/* Chat */
+.tell{font-size:17px;line-height:1.55;margin:0 0 10px}.cue{color:var(--mut);font-size:14px;margin:14px 0 2px}.next .q{margin:0 0 10px}
+.alt{margin:0 0 6px;padding-left:12px;border-left:2px solid light-dark(#c9d9f3,#3a4b6d)}.alt b{display:block;color:var(--mut);font-size:13px;font-weight:600}
+.flip{background:none;border:0;padding:4px 0 4px 8px;color:inherit;font:inherit;font-weight:500;text-decoration:underline;opacity:.9;cursor:pointer;min-height:28px}
+.acts{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:12px;font-size:15px}.acts a,.acts .lnk{min-height:32px;display:inline-flex;align-items:center}.aiopt{margin:18px 0}

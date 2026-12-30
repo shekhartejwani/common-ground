@@ -1,28 +1,44 @@
 // Runs every day on GitHub. Reads free public sources and writes data/daily.json. If one source fails, yesterday's part is kept.
 import { readFile, writeFile } from 'node:fs/promises';
+import { execSync } from 'node:child_process';
+import vm from 'node:vm';
 const UA = { 'User-Agent': 'Mozilla/5.0 (compatible; CommonGround/1.0; +https://github.com/shekhartejwani/common-ground)', Accept: '*/*' };
 const OUT = new URL('../data/daily.json', import.meta.url);
 const old = JSON.parse(await readFile(OUT, 'utf8').catch(() => '{}'));
-const get = async (u, o = {}) => { const r = await fetch(u, { headers: { ...UA, ...o }, signal: AbortSignal.timeout(30000) }); if (!r.ok) throw Error(r.status + ' ' + u); return r; };
+const get = async (u, o = {}) => { const r = await fetch(u, { headers: { ...UA, ...o }, signal: AbortSignal.timeout(30000) }); if (r.status === 403 && !o.again) return get(u, { ...o, again: '1', 'User-Agent': 'CommonGroundBot/1.0 (https://github.com/shekhartejwani/common-ground)' }); if (!r.ok) throw Error(r.status + ' ' + u); return r; };
 const safe = async (name, f, keep) => { try { const v = await f(); if (!v || v.length === 0) throw Error('empty'); console.log('ok  ', name); return v; } catch (e) { console.log('kept', name, e.message); return keep; } };
 const plain = s => String(s || '').replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1').replace(/<[^>]+>/g, '').replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(+n)).replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16))).replace(/&quot;/g, '"').replace(/&apos;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
 
+// Topic, address, how many headlines to keep (the app shows 30)
 const FEEDS = [
-  ['Markets', 'https://economictimes.indiatimes.com/markets/rssfeeds/1977021501.cms'],
-  ['Business', 'https://feeds.bbci.co.uk/news/business/rss.xml'],
-  ['Companies in India', 'https://www.livemint.com/rss/companies'],
-  ['World', 'https://feeds.bbci.co.uk/news/world/rss.xml'],
-  ['Sport', 'https://feeds.bbci.co.uk/sport/rss.xml'],
-  ['Watches', 'https://www.hodinkee.com/articles/rss.xml'],
-  ['Cars, homes and wine', 'https://robbreport.com/feed/'],
-  ['Art', 'https://www.theartnewspaper.com/rss.xml'],
-  ['Studying abroad', 'https://www.thepienews.com/feed/']
+  ['Markets', 'https://economictimes.indiatimes.com/markets/rssfeeds/1977021501.cms', 2],
+  ['Business', 'https://feeds.bbci.co.uk/news/business/rss.xml', 2],
+  ['Companies in India', 'https://www.livemint.com/rss/companies', 2],
+  ['Reserve Bank of India', 'https://www.rbi.org.in/pressreleases_rss.xml', 1],
+  ['SEBI', 'https://www.sebi.gov.in/sebirss.xml', 1],
+  ['US Federal Reserve', 'https://www.federalreserve.gov/feeds/press_all.xml', 1],
+  ['World', 'https://feeds.bbci.co.uk/news/world/rss.xml', 2],
+  ['Watches', 'https://www.hodinkee.com/articles/rss.xml', 2],
+  ['Cars, homes and wine', 'https://robbreport.com/feed/', 2],
+  ['Art', 'https://www.theartnewspaper.com/rss.xml', 2],
+  ['Travel', 'https://www.theguardian.com/uk/travel/rss', 1],
+  ['World heritage', 'https://whc.unesco.org/en/news/rss/', 1],
+  ['Food', 'https://www.theguardian.com/food/rss', 1],
+  ['Books', 'https://www.theguardian.com/books/rss', 1],
+  ['History and culture', 'https://www.smithsonianmag.com/rss/latest_articles/', 1],
+  ['Sport in India', 'https://www.thehindu.com/sport/feeder/default.rss', 1],
+  ['Sport', 'https://feeds.bbci.co.uk/sport/rss.xml', 1],
+  ['Studying abroad', 'https://www.thepienews.com/feed/', 1],
+  ['Research', 'https://news.harvard.edu/gazette/feed/', 1],
+  ['Health', 'https://www.sciencedaily.com/rss/health_medicine.xml', 1],
+  ['Space', 'https://www.nasa.gov/feed/', 1]
 ];
-const TIPS = /to buy|recommend|stock pick|price target|multibagger|horoscope/i;
+const TIPS = /to buy|recommend|stock pick|price target|multibagger|horoscope|upside|\bstocks? (to|with|for)\b|\d+ stocks|do you own/i;
+const DRY = /auction|money market operations|reserve money|recovery certificate|adjudication|certificate no|sectoral|lending and deposit|weekly statistical|penalty on|order in the matter|in respect of|settlement order|T-?bill|treasury bill|state government securities|murder|\brap(e|ist)|porn|killed|retard/i;
 const items = [];
-for (const [topic, url] of FEEDS) items.push(...await safe(topic, async () => {
+for (const [topic, url, max] of FEEDS) items.push(...await safe(topic, async () => {
   const x = await (await get(url)).text();
-  return [...x.matchAll(/<item[\s>][\s\S]*?<\/item>/g)].map(m => ({ topic, h: plain(m[0].match(/<title>([\s\S]*?)<\/title>/)?.[1]), url: plain(m[0].match(/<link>([\s\S]*?)<\/link>/)?.[1]) })).filter(i => i.h && /^https:\/\//.test(i.url) && !TIPS.test(i.h)).slice(0, 3);
+  return [...x.matchAll(/<item[\s>][\s\S]*?<\/item>/g)].filter(m => { const d = Date.parse(plain(m[0].match(/<pubDate>([\s\S]*?)<\/pubDate>/)?.[1])); return !(Date.now() - d > 30 * 864e5); }).map(m => ({ topic, h: plain(m[0].match(/<title>([\s\S]*?)<\/title>/)?.[1]), url: plain(m[0].match(/<link>([\s\S]*?)<\/link>/)?.[1]).replace(/^http:/, 'https:') })).filter(i => i.h && /^https:\/\//.test(i.url) && !TIPS.test(i.h) && !DRY.test(i.h)).slice(0, max);
 }, (old.items || []).filter(i => i.topic === topic)));
 
 const nf = (n, d = 0) => Number(n).toLocaleString('en-US', { minimumFractionDigits: d, maximumFractionDigits: d });
@@ -46,4 +62,57 @@ const story = await safe('Story of the day', async () => {
   return { title: plain(p.title), text: p.extract.split(/(?<=\.) (?=[A-Z])/).slice(0, 4).join(' '), url: p.content_urls.desktop.page };
 }, old.story);
 
-await writeFile(OUT, JSON.stringify({ at: Date.now(), items, figs: [...fx, ...cr], leaders, story }, null, 1) + '\n');
+// On this day in history
+const HARSH = /\b(wars?|kill\w*|massacre\w*|genocid\w*|holocaust|murder\w*|suicid\w*|rap(e|ist|ed)|sex\w*|porn\w*|tortur\w*|terror\w*|nazi\w*|slave\w*|abort\w*|bomb\w*|shoot\w*|shot|crash\w*|disaster\w*|earthquake|assassin\w*|execut(ed|ion)\w*|cancer|disease|epidemic|drugs?|cocaine|heroin|weapons?|battles?|invasion|invad\w*|attack\w*|died|deaths?|dead|hijack\w*|riots?|militant\w*|penis|vagina|prostitut\w*|cannibal\w*)\b/i;
+const ist = new Date(Date.now() + 198e5), pad = n => String(n).padStart(2, '0'), day = ist.toISOString().slice(0, 10);
+const onday = await safe('On this day', async () => {
+  const d = await (await get(`https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/${pad(ist.getUTCMonth() + 1)}/${pad(ist.getUTCDate())}`)).json();
+  return d.selected.map(e => ({ y: e.year, t: plain(e.text).replace(/\s*\(pictured\)/i, ''), u: e.pages?.[0]?.content_urls?.desktop?.page || '' })).filter(e => !HARSH.test(e.t) && !/fired on|crushed|rebellion|investigation|protest|rupture|oil spill|flood|cyclone|hurricane|storm/i.test(e.t)).slice(0, 4);
+}, []);
+await writeFile(OUT, JSON.stringify({ at: Date.now(), items, figs: [...fx, ...cr], leaders, story, onday }, null, 1) + '\n');
+
+// New lessons every day. They are picked from Wikipedia's own list of its most important articles, so the app never runs out.
+const LIB = new URL('../data/library.json', import.meta.url), PER_DAY = 3, FIRST = 40, MAX = 500;
+const lib = JSON.parse(await readFile(LIB, 'utf8').catch(() => '{"items":[]}'));
+const { KIND, sents } = vm.runInNewContext(await readFile(new URL('../lookup.js', import.meta.url), 'utf8') + ';({KIND,sents})', {});
+// Wikipedia asks robots to say who they are, go slowly and wait when told to
+const BOT = { 'User-Agent': 'CommonGroundBot/1.0 (https://github.com/shekhartejwani/common-ground)' }, STOP_AT = Date.now() + (+process.env.MINUTES || 6) * 6e4, wait = ms => new Promise(r => setTimeout(r, ms));
+const wiki = async p => {
+  for (let n = 0; ; n++) {
+    await wait(1200); const r = await fetch('https://en.wikipedia.org/w/api.php?' + new URLSearchParams({ action: 'query', format: 'json', redirects: 1, ...p }), { headers: BOT, signal: AbortSignal.timeout(30000) });
+    if (r.ok) return r.json(); const s = Math.min(+r.headers.get('retry-after') || 20, 70);
+    if (n > 3 || Date.now() + s * 1000 > STOP_AT) throw Error(r.status + ' Wikipedia is busy'); await wait(s * 1000 + 500);
+  }
+};
+const GROUPS = [['Everyday life', 'Everyday life'], ['Arts', 'Arts'], ['Places', 'Geography'], ['History', 'History'], ['Ideas', 'Philosophy and religion'], ['Society', 'Society and social sciences'], ['Technology', 'Technology']];
+// The list of topics is kept in data/topics.json and refreshed once a month
+const TOP = new URL('../data/topics.json', import.meta.url), top = JSON.parse(await readFile(TOP, 'utf8').catch(() => '{}'));
+const pool = async g => {
+  if (top[g]?.month === day.slice(0, 7)) return top[g].list;
+  try { const out = []; let c = {}; do { const d = await wiki({ prop: 'links', titles: 'Wikipedia:Vital articles/Level/4/' + g, plnamespace: 0, pllimit: 'max', ...c }); for (const p of Object.values(d.query.pages)) out.push(...(p.links || []).map(l => l.title)); c = d.continue; } while (c);
+    if (out.length < 50) throw Error('short list ' + g); top[g] = { month: day.slice(0, 7), list: out.filter(t => !HARSH.test(t)) }; await writeFile(TOP, JSON.stringify(top) + '\n'); } catch (e) { if (!top[g]) throw e; }
+  return top[g].list;
+};
+async function lesson(title, group) {
+  const p = Object.values((await wiki({ prop: 'extracts|description|info', inprop: 'url', explaintext: 1, exsectionformat: 'plain', titles: title })).query.pages)[0];
+  if (!p?.extract || /may refer to:/.test(p.extract.slice(0, 200))) return null;
+  const lines = p.extract.split('\n').filter(l => l.length > 60 && /[.!?]["”]?$/.test(l.trim())), intro = sents(lines.slice(0, 3).join(' '));
+  if (intro.length < 2 || HARSH.test(p.title + ' ' + (p.description || '') + ' ' + intro.slice(0, 2).join(' '))) return null;
+  const good = sents(lines.slice(3).join(' ').slice(0, 40000)).filter(x => !HARSH.test(x) && !/^(This|These|It|He|She|They|However|But|Also|In addition|For example|Another|Such|Some|Both|His|Her|Their|Thus|Therefore|Moreover|Similarly|Other)\b/.test(x)).map((x, i) => ({ x, v: (/\b(first|largest|oldest|only|never|invented|named after|known for|record|famous|originally|legend)\b/i.test(x) ? 2 : 0) + (/\d/.test(x) ? .5 : 0) + (x.length < 170 ? .6 : 0) - i * .006 })).sort((a, b) => b.v - a.v).map(o => o.x);
+  const f = [...new Set(good)].slice(0, 4); if (f.length < 3) return null;
+  const kind = KIND.find(k => k[1].test(p.description || '')) || KIND.at(-1);
+  return { t: p.title, g: group, d: p.description || '', i: intro.slice(0, 2).join(' '), f, a: kind[2].slice(0, 3).map(x => x.replace(/\{t\}/g, p.title)), u: p.fullurl, on: day };
+}
+if (lib.day !== day || lib.items.length < FIRST) {
+  const have = new Set(lib.items.map(x => x.t)), want = lib.items.length < FIRST ? FIRST - lib.items.length : PER_DAY, add = [], old = lib.items, save = () => writeFile(LIB, JSON.stringify({ day: old.length + add.length < FIRST ? '' : day, onday, items: [...add, ...old].slice(0, MAX) }, null, 1) + '\n');
+  await save();
+  for (let tries = 0; add.length < want && tries < want * 6 + 12 && Date.now() < STOP_AT; tries++) await safe('Lesson', async () => {
+    let title, group;
+    const own = TOPICS.filter(t => !have.has(t)); if (own.length && add.length % 3 === 0) { title = own[Math.floor(Math.random() * own.length)]; group = 'Good to talk about'; }
+    else { const g = GROUPS[Math.floor(Math.random() * GROUPS.length)], l = await pool(g[1]); title = l[Math.floor(Math.random() * l.length)]; group = g[0]; }
+    if (have.has(title)) return 'seen'; have.add(title); const x = await lesson(title, group);
+    if (!x || have.has(x.t) && x.t !== title) return 'skipped ' + title; have.add(x.t); add.push(x); await save(); return x;
+  }, null);
+  if (add.length) console.log('Lessons added:', add.map(x => x.t).join(' | '));
+}
+if (process.env.GITHUB_ACTIONS) execSync('git add data');
