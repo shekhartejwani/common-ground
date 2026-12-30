@@ -5,3 +5,5 @@
 /* Once Gemini is connected: one small line on the first screen, and nothing during a chat */
 .gem:has(#gemx){background:none;border:0;box-shadow:none;padding:4px 0;text-align:center}.gem:has(#gemx) h2{display:inline;font-size:15px;font-weight:600;color:var(--mut)}.gem:has(#gemx) h2+p:not(.mut){display:none}.gem:has(#gemx) p.mut{margin:4px 0}.gem #gemx{font-size:15px}
 .chat:has(.turn) #aibar:has(#gemx){display:none}
+/* The Gemini light */
+#gstat{display:block;border:0;background:none;font:inherit;font-size:14px;line-height:1.35;color:var(--mut);text-align:left;padding:4px 4px 8px;cursor:pointer}#gstat::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:8px;background:#8a94a6}#gstat.gs-ok::before{background:#1e9e5a}#gstat.gs-bad::before{background:#d23b3b}#gstat.gs-wait::before{background:#e0a100}
