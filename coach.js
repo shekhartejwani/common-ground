@@ -73,10 +73,10 @@ const WHOSE = { said: 'They said', info: 'You asked', craft: 'You asked', scene:
 const line = s => `<p class="q">${esc(s.startsWith('(') ? s : '“' + s + '”')}</p>`;
 function turnHTML(t) {
   const r = t.r, a = t.ai, tell = a?.tell || (a && r.mode === 'said' ? '' : r.tell), say = a ? a.say : r.say, alts = a ? (a.or ? [['Or', a.or]] : []) : r.alts || [], last = t.n === T.turns.length - 1, w = t.wiki;
-  return `<p class="them"><b>${WHOSE[t.as]}${last && ['said', 'info', 'craft'].includes(t.as) ? ` <button class="flip" data-n="${t.n}">${t.as === 'said' ? 'No, I am asking you' : 'No, they said it'}</button>` : ''}</b>${esc(t.q)}</p><div class="rep">${face(guide(), last ? 'on mini' : 'mini')}<div class="next">
+  return `<p class="them"><b>${WHOSE[t.as]}${last && ['said', 'info', 'craft', 'hi'].includes(t.as) ? ` <button class="flip" data-n="${t.n}">${t.as === 'said' ? 'No, I am asking you' : 'No, they said it'}</button>` : ''}</b>${esc(t.q)}</p><div class="rep">${face(guide(), last ? 'on mini' : 'mini')}<div class="next">
   ${tell && !(w && w.i && r.miss) ? `<p class="tell">${esc(tell)}</p>` : ''}${w?.i ? `<p class="tell">${esc(w.i)}</p>${w.f[0] ? `<p class="tell">${esc(w.f[0])}</p>` : ''}` : ''}${say ? (tell || w?.i ? '<p class="cue">You could say</p>' : '') + line(say) : ''}
   ${alts.map(x => `<p class="alt"><b>${esc(x[0])}</b>${esc(x[1])}</p>`).join('')}${r.tip ? `<p class="careful">${esc(r.tip)}</p>` : ''}
-  ${w === 1 ? '<p class="mut sm" role="status">Looking it up…</p>' : w === 0 && r.miss ? `<p class="mut sm">${navigator.onLine ? 'I found nothing reliable online. Try fewer words.' : 'You are offline, so I could not look it up.'}</p>` : w?.i ? `<details><summary>More, and where this comes from</summary>${wikiHTML(w)}</details>` : ''}
+  ${w === 1 ? '<p class="mut sm" role="status">Looking it up…</p>' : w === 0 && r.miss && !r.topic ? `<p class="mut sm">${navigator.onLine ? 'I found nothing reliable online. Try fewer words.' : 'You are offline, so I could not look it up.'}</p>` : w?.i ? `<details><summary>More, and where this comes from</summary>${wikiHTML(w)}</details>` : ''}
   ${t.wait && !a ? '<p class="mut sm" role="status">Finding better words…</p>' : ''}
   ${last || r.topic ? `<div class="acts">${last && say && r.mode !== 'hi' ? `<button class="lnk more" data-n="${t.n}">Another line</button>` : ''}${r.topic ? `<a href="#c-${r.topic.id}">Read: ${esc(r.topic.t)}</a>` : ''}</div>` : ''}</div></div>`;
 }
