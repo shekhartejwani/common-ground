@@ -2,6 +2,8 @@
 import { readFile, writeFile } from 'node:fs/promises';
 import { execSync } from 'node:child_process';
 import vm from 'node:vm';
+import { bank } from './bank.mjs';
+import { reading } from './reading.mjs';
 const UA = { 'User-Agent': 'Mozilla/5.0 (compatible; CommonGround/1.0; +https://github.com/shekhartejwani/common-ground)', Accept: '*/*' };
 const OUT = new URL('../data/daily.json', import.meta.url);
 const old = JSON.parse(await readFile(OUT, 'utf8').catch(() => '{}'));
@@ -76,7 +78,7 @@ const LIB = new URL('../data/library.json', import.meta.url), PER_DAY = 3, FIRST
 const lib = JSON.parse(await readFile(LIB, 'utf8').catch(() => '{"items":[]}'));
 const { KIND, sents } = vm.runInNewContext(await readFile(new URL('../lookup.js', import.meta.url), 'utf8') + ';({KIND,sents})', {});
 // Wikipedia asks robots to say who they are, go slowly and wait when told to
-const BOT = { 'User-Agent': 'CommonGroundBot/1.0 (https://github.com/shekhartejwani/common-ground)' }, STOP_AT = Date.now() + (+process.env.MINUTES || 6) * 6e4, wait = ms => new Promise(r => setTimeout(r, ms));
+const BOT = { 'User-Agent': 'CommonGroundBot/1.0 (https://github.com/shekhartejwani/common-ground)' }, STOP_AT = Date.now() + (+process.env.MINUTES || 5) * 6e4, wait = ms => new Promise(r => setTimeout(r, ms));
 const wiki = async p => {
   for (let n = 0; ; n++) {
     await wait(1200); const r = await fetch('https://en.wikipedia.org/w/api.php?' + new URLSearchParams({ action: 'query', format: 'json', redirects: 1, ...p }), { headers: BOT, signal: AbortSignal.timeout(30000) });
@@ -115,4 +117,6 @@ if (lib.day !== day || lib.items.length < FIRST) {
   }, null);
   if (add.length) console.log('Lessons added:', add.map(x => x.t).join(' | '));
 }
+await safe('Reading room', () => reading(get), 1);
+await safe('Subject bank', () => bank(get, plain, Date.now() + 15e4), 1);
 if (process.env.GITHUB_ACTIONS) execSync('git add data');
