@@ -1,0 +1,107 @@
+/* Voice. 1: tap the microphone and speak instead of typing (the browser's own speech typing, free).
+   2: Talk: a spoken conversation through Gemini's live voice, with the user's own free key. 3: Listen: the same voice says a reply aloud. */
+const VX = { rec: null, s: null }, TALKER = { kabir: 'Achird', tara: 'Sulafat' }; // friendly male voice, warm female voice
+const LIVES = ['gemini-4-live', 'gemini-3.8-live', 'gemini-live-1', 'gemini-3.1-flash-live-preview'];
+const talkRules = () => `You are ${GUIDES[guide()].name}, a warm, well-read Indian friend of a private banker. He is polite, modest and new to luxury and finance, and he meets wealthy clients. You help him prepare, so that he always has something to say and the talk with a client keeps going. He says the words his own way.
+
+You are talking aloud. Sound like a real person on a relaxed phone call: natural Indian English, contractions, an easy pace, small reactions, real warmth. If he speaks Hindi or mixes it, do the same. One to three short sentences at a time, then let him speak. No lists, no headings, no speeches. Never open with praise or with "That sounds", "I understand" or "Great question". Do not end every turn with a question.
+
+He may tell you whom he is meeting, repeat what a client said, or ask you something. Work out which. If a client said it, offer one or two directions he could take and how each might sound. If he asks, answer plainly like a friend who knows. If he wants to practise, play the client and stay in character until he stops.
+
+Never promise or predict returns, or recommend a specific investment, product or medicine. Never help hide money or avoid tax. Stay neutral on politics and religion. Do not invent facts, prices or dates: say so when you are not sure. If he mentions a client's name or account details, gently ask him to leave them out. With death, illness or distress be gentle and leave business out. If anyone may be thinking of ending their life, tell him to ask them directly, stay with them, and call Tele-MANAS on 14416 or 112.`;
+const readRules = () => `You are ${GUIDES[guide()].name}, a warm Indian friend. You are given written notes. Say them aloud to your friend the way a person really talks: natural Indian English, relaxed, with feeling. Keep every idea and every example, and add no new facts. Do not greet, comment or ask anything. Just say it.`;
+const b64 = u8 => { let s = ''; for (let i = 0; i < u8.length; i += 8192) s += String.fromCharCode(...u8.subarray(i, i + 8192)); return btoa(s); };
+
+/* ---------- one live session ---------- */
+function joinLive(model, full, sys, on, box) {
+  return new Promise((yes, no) => {
+    let up = false; const ws = box.ws = new WebSocket(`wss://generativelanguage.googleapis.com/ws/google.ai.generativelanguage.v1beta.GenerativeService.BidiGenerateContent?key=${encodeURIComponent(gemKey())}`), t = setTimeout(() => ws.close(), 9000); ws.binaryType = 'arraybuffer';
+    ws.onopen = () => ws.send(JSON.stringify({ setup: { model: 'models/' + model, generationConfig: { responseModalities: ['AUDIO'], ...(full ? { speechConfig: { voiceConfig: { prebuiltVoiceConfig: { voiceName: TALKER[guide()] } } } } : {}) }, systemInstruction: { parts: [{ text: sys }] }, inputAudioTranscription: {}, outputAudioTranscription: {} } }));
+    ws.onmessage = e => { let m; try { m = JSON.parse(typeof e.data === 'string' ? e.data : new TextDecoder().decode(e.data)); } catch { return; } if (m.setupComplete) { up = true; clearTimeout(t); yes(ws); } else if (m.serverContent) on(m.serverContent); };
+    ws.onclose = e => { clearTimeout(t); if (up) on({ closed: e.reason || ' ' }); else no(Object.assign(Error(e.reason || 'no answer'), { bad: /api key not valid|api_key_invalid|api key expired/i.test(e.reason), code: /quota|exhausted|rate limit/i.test(e.reason) ? 429 : 0 })); };
+  });
+}
+async function goLive(sys, on, box) {
+  const won = store.get('voicem', null), errs = []; let ids = LIVES;
+  if (!won) try { const d = await gemCall('models?pageSize=200'), has = d.models.filter(m => m.supportedGenerationMethods?.includes('bidiGenerateContent')).map(m => m.name.replace('models/', '')), l = [...LIVES.filter(m => has.includes(m)), ...has.filter(m => !LIVES.includes(m) && /live|native-audio/.test(m) && !/translate|transcribe|duplex|thinking/.test(m))]; if (l.length) ids = l.slice(0, 5); } catch (e) { if (e.bad) throw e; }
+  const tries = [...(won ? [won] : []), ...ids.map(id => [id, 1]), ...ids.slice(0, 2).map(id => [id, 0])];
+  for (const [id, full] of tries) { if (box.off) throw Error('stopped'); try { const ws = await joinLive(id, full, sys, on, box); store.set('voicem', [id, full]); return ws; } catch (e) { errs.push(e); if (e.bad) break; } }
+  store.set('voicem', null); throw errs.find(e => e.bad) || errs.find(e => e.code === 429) || errs[0];
+}
+const voiceWhy = e => e.bad ? 'Google did not accept the key.' : e.code === 429 ? 'Your free voice limit is used up for now. It resets every day. Typing still works.' : `Gemini's voice did not answer. ${e.message && e.message !== 'no answer' ? 'Google said: ' + String(e.message).slice(0, 140) : 'Try again in a minute.'}`;
+/* Plays the pieces of sound one after another, and moves the mouth while they last */
+function player(ctx, face, idle) {
+  let end = 0, live = new Set(), t = 0; const mouth = on => face()?.classList.toggle('talks', on);
+  return { add(data) { const raw = atob(data), n = raw.length >> 1, b = ctx.createBuffer(1, n || 1, 24000), c = b.getChannelData(0); for (let i = 0; i < n; i++) { const v = raw.charCodeAt(2 * i) | raw.charCodeAt(2 * i + 1) << 8; c[i] = (v > 32767 ? v - 65536 : v) / 32768; }
+      const s = ctx.createBufferSource(); s.buffer = b; s.connect(ctx.destination); end = Math.max(end, ctx.currentTime + .06); s.start(end); end += b.duration; live.add(s); mouth(true); clearTimeout(t); s.onended = () => { live.delete(s); if (!live.size) t = setTimeout(() => { mouth(false); idle(); }, 150); }; },
+    stop() { live.forEach(s => { s.onended = null; try { s.stop(); } catch { } }); live.clear(); end = 0; mouth(false); }, busy: () => live.size > 0 };
+}
+
+/* ---------- Talk ---------- */
+async function startTalk() {
+  if (!gemKey()) { note('Connect Gemini first. It is free, and the voice comes with it.'); $('.gem')?.scrollIntoView({ block: 'start', behavior: 'smooth' }); return; }
+  if (!navigator.onLine) return note('The voice needs the internet. You are offline.');
+  stopAll(); const g = guide(), box = VX.s = { off: false, mute: false, you: '', me: '', first: true }, d = document.createElement('dialog'); d.id = 'talk';
+  d.innerHTML = `<div class="tface">${face(g, 'on big mood-think')}</div><p id="tstate" role="status">Connecting\u2026</p><p id="tcap"></p><div class="row"><button type="button" class="btn2" id="tmute" aria-pressed="false">Mute me</button><button type="button" class="btn" id="tend">End talk</button></div><p class="mut sm">For your own preparation. Google hears what the microphone hears, so do not use this with a client in the room. Leave out client names. Earphones work best.</p>`;
+  document.body.append(d); d.showModal(); const f = () => $('#talk .face'), state = (s, m) => { const e = $('#tstate'); if (e && VX.s === box) { e.textContent = s; if (m) setMood(f(), m); } }, cap = s => { const e = $('#tcap'); if (e) e.textContent = s.slice(-220); };
+  const listen = () => state(box.mute ? 'You are muted' : 'I am listening. Just speak', 'curious');
+  d.onclose = () => endTalk(box); $('#tend').onclick = () => d.close(); $('#tmute').onclick = e => { box.mute = !box.mute; e.target.textContent = box.mute ? 'Unmute me' : 'Mute me'; e.target.setAttribute('aria-pressed', box.mute); if (box.mute && box.up) box.ws.send('{"realtimeInput":{"audioStreamEnd":true}}'); if (!box.play?.busy()) listen(); };
+  const ctx = box.ctx = new (window.AudioContext || window.webkitAudioContext)(); ctx.resume(); box.play = player(ctx, f, listen);
+  try { box.mic = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true, autoGainControl: true, channelCount: 1 } }); } catch { return state('I cannot hear you. Allow the microphone for this site in your browser settings, then try again.', 'sad'); }
+  if (box.off) return box.mic.getTracks().forEach(t => t.stop());
+  const keep = () => { const q = box.you.trim(), a = box.me.trim(); box.you = box.me = ''; if (!q || !a) return; const t = { n: T.turns.length, q, as: readAs(q), r: { alts: [] }, ai: { tell: a, ways: [], know: '', care: '', mood: 'calm' } }; t.r.mode = t.as; T.turns.push(t); setTopic(q); S.last = { q, mode: t.as }; };
+  const on = m => { if (box.off) return; if (m.closed) { keep(); box.up = false; return state('The talk has ended. Tap End, then Talk to start again.', 'calm'); }
+    if (m.interrupted) { box.play.stop(); listen(); } if (m.inputTranscription?.text) { if (box.me) keep(); box.you += m.inputTranscription.text; cap('You: ' + box.you); } if (m.outputTranscription?.text) { box.me += m.outputTranscription.text; cap(box.me); }
+    for (const p of m.modelTurn?.parts || []) if (p.inlineData?.data) { box.play.add(p.inlineData.data); state(`${GUIDES[g].name} is speaking. You can cut in`, 'happy'); } if (m.turnComplete) keep(); };
+  try {
+    const old = T.turns.slice(-8).map(t => `He: ${t.q}\nYou: ${t.ai ? [t.ai.tell, ...t.ai.ways.map(w => w[1])].join(' ') : t.r.say || ''}`).join('\n').slice(-3000);
+    await goLive(talkRules() + (old ? `\n\nEarlier in this chat:\n${old}` : ''), on, box); if (box.off) return; box.up = true;
+    const src = ctx.createMediaStreamSource(box.mic), url = URL.createObjectURL(new Blob(['registerProcessor("mic",class extends AudioWorkletProcessor{process(i){if(i[0][0])this.port.postMessage(i[0][0].slice(0));return true}})'], { type: 'text/javascript' })); await ctx.audioWorklet.addModule(url); URL.revokeObjectURL(url); if (box.off) return;
+    const w = new AudioWorkletNode(ctx, 'mic'), step = ctx.sampleRate / 16000; let buf = [], pos = 0; src.connect(w);
+    /* The microphone runs at 44 or 48 thousand samples a second. Google wants 16 thousand, in pieces of a tenth of a second */
+    w.port.onmessage = e => { if (box.mute || !box.up) { buf = []; pos = 0; return; } for (const v of e.data) buf.push(v); const n = Math.floor((buf.length - pos) / step); if (n < 1600) return; const out = new Int16Array(n); for (let i = 0; i < n; i++) { const a = Math.floor(pos + i * step), z = Math.max(a + 1, Math.floor(pos + (i + 1) * step)); let s = 0; for (let k = a; k < z; k++) s += buf[k] || 0; out[i] = Math.max(-1, Math.min(1, s / (z - a))) * 32767; } const used = pos + n * step, cut = Math.floor(used); buf = buf.slice(cut); pos = used - cut; if (box.ws.readyState === 1) box.ws.send(JSON.stringify({ realtimeInput: { audio: { data: b64(new Uint8Array(out.buffer)), mimeType: 'audio/pcm;rate=16000' } } })); };
+    listen(); box.ws.send(JSON.stringify({ realtimeInput: { text: old ? '(He has just called you to carry on this chat aloud. Pick it up in one short, natural sentence.)' : '(He has just called you. Say a short, friendly hello and ask who he is meeting.)' } }));
+  } catch (e) { if (!box.off) state(voiceWhy(e), 'sad'); }
+}
+function endTalk(box) {
+  if (!box || box.off) return; box.off = true; box.play?.stop(); box.mic?.getTracks().forEach(t => t.stop()); try { box.ws?.close(); } catch { } box.ctx?.close().catch(() => { }); if (VX.s === box) VX.s = null;
+  const d = $('#talk'); if (d) { d.remove(); if ($('#tf')) talkView(); } if (box.done) box.done();
+}
+const stopAll = () => { VX.rec?.abort(); if (VX.s) endTalk(VX.s); };
+
+/* ---------- Listen to one reply ---------- */
+async function hear(t, b) {
+  if (VX.s) { const same = VX.s.btn === b; stopAll(); if (same) return; } if (!navigator.onLine) return note('The voice needs the internet. You are offline.');
+  const box = VX.s = { off: false, btn: b, done: () => { if (b.isConnected) b.textContent = 'Listen'; } }, ctx = box.ctx = new (window.AudioContext || window.webkitAudioContext)(); ctx.resume(); b.textContent = 'Getting the voice\u2026'; let over = false;
+  box.play = player(ctx, () => $(`#t${t.n} .face`), () => { if (over) endTalk(box); });
+  const tell = t.ai ? t.ai.tell : t.r.tell, text = [tell, ...waysOf(t).map(w => w[1] ? `${w[0]}. For example: ${w[1]}` : w[0]), knowOf(t) && 'Worth knowing: ' + knowOf(t)].filter(Boolean).join('\n');
+  try { const ws = await goLive(readRules(), m => { if (box.off) return; for (const p of m.modelTurn?.parts || []) if (p.inlineData?.data) { box.play.add(p.inlineData.data); b.textContent = 'Stop'; } if (m.turnComplete || m.closed) { over = true; if (!box.play.busy()) endTalk(box); } }, box); if (!box.off) ws.send(JSON.stringify({ realtimeInput: { text: 'Say these notes aloud:\n' + text } })); }
+  catch (e) { if (!box.off) { note(voiceWhy(e)); endTalk(box); } }
+}
+
+/* ---------- Speak instead of typing ---------- */
+const note = s => { const e = $('#vsay'); if (e) { e.textContent = s; e.hidden = !s; } };
+function dictate() {
+  if (VX.rec) return VX.rec.stop(); const SR = window.SpeechRecognition || window.webkitSpeechRecognition, el = $('#tq'); if (!SR) return note('This browser cannot turn speech into text. Use Chrome or Safari, or the microphone key on your phone\'s keyboard.');
+  stopAll(); const r = VX.rec = new SR(), had = el.value.trim(); let err = ''; r.lang = 'en-IN'; r.interimResults = true; r.continuous = false;
+  const show = on => { $('#mic')?.classList.toggle('live', on); $('#mic')?.setAttribute('aria-label', on ? 'Stop and send' : 'Speak instead of typing'); }; show(true); note('Listening. Speak now. I send it when you stop.');
+  r.onresult = e => { el.value = (had ? had + ' ' : '') + [...e.results].map(x => x[0].transcript).join(' ').replace(/\s+/g, ' ').trim(); };
+  r.onerror = e => { err = e.error; };
+  r.onend = () => { VX.rec = null; show(false); note(''); const said = el.value.trim(); if (err === 'aborted') return; if (err) return note({ 'not-allowed': 'Allow the microphone for this site in your browser settings, then tap again.', 'service-not-allowed': 'Speech typing is switched off here. On iPhone open the app in Safari, or use the microphone key on your keyboard.', 'no-speech': 'I did not hear anything. Tap the microphone and try again.', 'audio-capture': 'I cannot find a microphone.', network: 'Speech typing needs the internet.' }[err] || 'Speech typing did not work here. Try again, or use the microphone key on your keyboard.'); if (said && said !== had && el.isConnected) sendTurn(said); };
+  try { r.start(); } catch { VX.rec = null; show(false); note('Speech typing did not start. Tap again.'); }
+}
+
+/* ---------- buttons ---------- */
+const MICSVG = '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>';
+function drawVoice() {
+  if (inClaude || !$('#tf .in') || $('#mic')) return; const go = $('#tf .in .btn');
+  $('#tq').insertAdjacentHTML('afterend', `<button type="button" class="btn2" id="mic" aria-label="Speak instead of typing" title="Speak instead of typing">${MICSVG}</button><button type="button" class="btn2" id="call">Talk with ${GUIDES[guide()].name}</button>`); go.before($('#call')); $('#tf .in').insertAdjacentHTML('beforebegin', '<p id="vsay" class="sm" role="status" hidden></p>');
+  $('#mic').onclick = dictate; $('#call').onclick = startTalk;
+}
+const drawThen = drawAI; drawAI = () => { drawThen(); drawVoice(); };
+const htmlFirst = turnHTML; turnHTML = t => { const h = htmlFirst(t); return !inClaude && gemKey() && t.n === T.turns.length - 1 && !t.wait ? h.replace('<div class="acts">', `<div class="acts"><button class="lnk hear" data-n="${t.n}">Listen</button>`) : h; };
+document.addEventListener('click', e => { const b = e.target.closest('.hear'); if (b) hear(T.turns[b.dataset.n], b); });
+const sendFirst = sendTurn; sendTurn = (...a) => { if (VX.s && !$('#talk')) stopAll(); note(''); sendFirst(...a); };
+/* Never keep listening in the background */
+document.addEventListener('visibilitychange', () => { if (document.hidden) stopAll(); }); addEventListener('hashchange', stopAll); addEventListener('pagehide', stopAll);
+drawVoice(); T.turns.length && drawTurn(T.turns.at(-1));
