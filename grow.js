@@ -16,8 +16,19 @@ function addLibrary(L) {
   addLibrary(L);
 })();
 /* Sad or serious news always comes before anything else, even as the first message of a chat */
-const readFirst = readAs;
-readAs = q => !/^(meeting|what|how|should|can i|explain)\b/i.test(q) && ['died', 'serious', 'low', 'breakup'].includes(LINES.find(l => l[1].test(q))?.[0]) ? 'said' : readFirst(q);
+const readFirst = readAs, aboutThing = q => /^(the|our|a|an)\b/i.test(q) && R_VERB.test(q) && !/\b(client|customer|prospect|who|exporter|importer|founder|owner|family|collector|couple|man|woman|lady|gentleman)\b/i.test(q);
+readAs = q => !/^(meeting|what|how|should|can i|explain)\b/i.test(q) && ['died', 'serious', 'low', 'breakup'].includes(LINES.find(l => l[1].test(q))?.[0]) || aboutThing(q) ? 'said' : readFirst(q);
 byId.ilegacy.t = 'Handing over the business and the family story'; IDX.find(d => d.x.id === 'ilegacy').t.delete('pass');
 const thinkFirst = think;
 think = (q, m) => { if (m !== 'scene' || !['died', 'serious'].includes(LINES.find(l => l[1].test(q))?.[0])) return thinkFirst(q, m); const x = byId.ksad; T.set = true; S.sad = true; S.last = { q, mode: m }; return { mode: m, tell: two(x), say: 'I am so sorry. I do not have the right words.', alts: [['Then, only if they want to', 'Would you like to tell me about them?']], tip: x.care, topic: x, safe: true }; };
+/* Small household troubles */
+LINES.unshift(['broken', /\b(not|isn'?t|stopped|stops|never) work(ing|s)?\b|\bbroken?\b|broke down|leak(ing|s)?\b|out of order|repair|power cut|no (water|electricity|internet|signal)/i, { r: [`Oh, how tiresome.`, `That is the last thing you need.`], q: [`Is someone coming to look at it?`, `How long has it been like that?`, `Are you managing without it?`], c: `A small household trouble. Be sympathetic for a moment, offer a contact if you have a good one, then move on.` }]);
+LINES.unshift(['staff', /\b(cook|maid|driver|nanny|gardener|helper|watchman|servant)\b.*\b(left|gone|quit|sick|leave|absent|away|late)\b/i, { r: [`Oh no, that turns the whole house upside down.`, `Ah, and good people are so hard to replace.`], q: [`Are you managing in the meantime?`, `Had they been with you long?`] }]);
+/* When no saved line fits, stay short and neutral. Never pull in an unrelated topic. */
+const saidFirst = said, vague = /^(small|talk\w*|works?|working|thing|things|people|keep|move|moving|buying|good|first|cook)$/;
+said = q => {
+  const words = toks(q).filter(w => !vague.test(w)).join(' ');
+  if (LINES.some(l => l[1].test(q)) || glossOf(q).length) { const r = saidFirst(q); if (r.topic && !named(r.topic, words)) r.topic = null; return r; }
+  sense(q); const x = setTopic(q).find(y => named(y, words)), a = x && [...(x.asks || []), x.ask].filter(Boolean).map(unq).find(v => !T.used.has(v)); if (a) T.used.add(a);
+  return { mode: 'said', say: a || choose([`Oh, I see. What happened?`, `Is that so? Do go on.`, `I see. How are you finding it?`, `Really? How did that come about?`], q), alts: [], topic: x, weak: !x };
+};
