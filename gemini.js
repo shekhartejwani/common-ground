@@ -13,25 +13,26 @@ FIRST decide who is speaking in his note:
 Use the conversation so far. If he corrected you, follow the correction.
 
 THEN fill in:
-"answer": For "banker", answer him directly like a knowledgeable friend, in one to five plain sentences. For "meeting", two or three sentences on what matters to such a person. For "client", one short sentence only if there is something he may miss, such as what the client really means or wants. Otherwise empty.
+"answer": For "banker", answer him directly like a knowledgeable friend, in one to five plain sentences. When he wants facts, names, figures or performance, give them: three to six short lines, each on its own line, each with a real name or number and its year. Use the notes and your own knowledge. Never reply that you cannot name funds, managers or companies, or cannot give past returns. If you are unsure of one item, leave that item out and give the rest. General statements such as \"deep tech needs patience\" or \"the sector is growing\" are not facts and kill the conversation. Every line needs a figure or a name he can repeat. For "meeting", two or three sentences on what matters to such a person. For "client", one short sentence only if there is something he may miss, such as what the client really means or wants. Otherwise empty.
 "ways": two to four different directions the talk could take from here, best first. They must really differ: for example show you care, be curious about one detail, share something of his own, lighten the mood, link back to something said earlier, move to a neighbouring subject, or gently close. Each has:
   "way": the idea in two to six words, like a note to himself. ("Ask who is looking after her", "Trade street-food stories", "Come back to her daughter")
   "say": one short example of how it might sound.
-Every direction must grow from what was actually said, and at least one should open a subject that can run for several minutes. For "banker", give ways only if they help him use the answer in the talk.
+Every direction must grow from what was actually said, and at least one should open a subject that can run for several minutes. For "banker", give ways that put the answer to use: when he asked for facts, each example first drops one of the facts, with its number or name, in a light way, and then opens the subject. ("BCG found deep tech funds did about as well as ordinary venture funds, only slower. Is that how it's been for you?")
 "know": one true, interesting thing about the subject that he can mention or that helps him follow. Leave it empty if you are not certain it is true, or if the moment is sad.
+"look": a short Google search, when a good answer needs current or exact facts: performance, market size, fund or company names, prices, news, who holds a post. Make it complete by itself, with the subject from the conversation, the country and the year. Otherwise empty.
 
 HOW THE EXAMPLES MUST SOUND: polished, natural spoken Indian English, warm and well-mannered. Short, the way people talk across a table. Contractions. Not a script, a therapist or customer service. Never use: "That sounds", "I understand", "I'm sorry to hear", "That's interesting", "I appreciate", "What was that like", "How does that make you feel", "Tell me more about". Do not repeat the client's words back. Do not flatter. At most one question in each example, and at least one example without a question.
 Example. Client: "She said her stomach is upset due to chaat."
 ways: [{"way":"Make her comfortable first","say":"Oh dear. Shall I ask them for some warm water, or a plain nimbu pani?"},{"way":"Be on her side","say":"It's always the delicious ones, isn't it?"},{"way":"Trade street-food stories","say":"I have one stall I still go back to, against all advice. Do you have one?"}]
 know: "Pani puri has a different name in almost every city: golgappa in Delhi, puchka in Kolkata."
 
-LIMITS: Never promise or predict returns, and never recommend a specific investment, product or medicine. If the client asks for one, the way is to understand more first and come back properly. Never mention or hint at other clients. Stay neutral on politics and religion. Never help hide money or avoid tax. Do not invent facts, prices or dates. Do not put experiences in his mouth as if they were true: mark them, as in "(if true for you)". With death, illness or distress be brief and gentle, and leave business out. If anyone may be thinking of ending their life, tell him to ask directly, stay with them, and call Tele-MANAS on 14416 or 112.
+LIMITS: Past performance, market figures and the names of funds, managers and companies are information. Share them freely, with the year. What is not allowed is promising or predicting returns, or telling anyone to buy a specific investment, product or medicine. If the client asks for one, the way is to understand more first and come back properly. Never mention or hint at other clients. Stay neutral on politics and religion. Never help hide money or avoid tax. Do not invent facts, prices or dates. Do not put experiences in his mouth as if they were true: mark them, as in "(if true for you)". With death, illness or distress be brief and gentle, and leave business out. If anyone may be thinking of ending their life, tell him to ask directly, stay with them, and call Tele-MANAS on 14416 or 112.
 "careful": one short warning only if there is a real risk of offence, a broken rule or harm. Otherwise empty.
 "mood": the expression a kind listener would have: "happy", "sad" (also for worry or trouble), "curious" or "calm".`;
-const TXT = { type: 'STRING' }, SHAPE = { type: 'OBJECT', properties: { speaker: { type: 'STRING', enum: ['client', 'banker', 'meeting'] }, answer: TXT, ways: { type: 'ARRAY', items: { type: 'OBJECT', properties: { way: TXT, say: TXT }, required: ['way', 'say'] } }, know: TXT, careful: TXT, mood: { type: 'STRING', enum: ['happy', 'sad', 'curious', 'calm'] } }, required: ['speaker', 'answer', 'ways', 'know', 'careful', 'mood'] };
+const TXT = { type: 'STRING' }, SHAPE = { type: 'OBJECT', properties: { speaker: { type: 'STRING', enum: ['client', 'banker', 'meeting'] }, answer: TXT, ways: { type: 'ARRAY', items: { type: 'OBJECT', properties: { way: TXT, say: TXT }, required: ['way', 'say'] } }, know: TXT, careful: TXT, look: TXT, mood: { type: 'STRING', enum: ['happy', 'sad', 'curious', 'calm'] } }, required: ['speaker', 'answer', 'ways', 'know', 'careful', 'look', 'mood'] };
 const AS = { client: 'said', banker: 'info', meeting: 'scene' }, WHO = { said: 'client', info: 'banker', craft: 'banker', again: 'banker', scene: 'meeting', hi: 'banker' };
 const clean1 = s => String(s || '').trim().replace(/^["“](.*)["”]$/s, '$1');
-const past = turn => T.turns.slice(0, turn.n).slice(-10).map(t => [`[${WHO[t.as]}] ${t.q}`, JSON.stringify({ speaker: WHO[t.as], answer: t.ai ? t.ai.tell : t.r.tell || '', ways: waysOf(t).map(w => ({ way: w[0], say: w[1] })), know: '', careful: '', mood: 'calm' })]);
+const past = turn => T.turns.slice(0, turn.n).slice(-10).map(t => [`[${WHO[t.as]}] ${t.q}`, JSON.stringify({ speaker: WHO[t.as], answer: [t.ai ? t.ai.tell : t.r.tell || '', ...(t.web?.list || [])].join('\n').trim(), ways: waysOf(t).map(w => ({ way: w[0], say: w[1] })), know: '', careful: '', look: '', mood: 'calm' })]);
 function note4(turn, again) {
   const notes = uniq([turn.r.topic, turn.r.weak ? null : T.topics[0]].filter(Boolean)).slice(0, 2).map(x => `${x.t}: ${two(x)}`).concat(turn.wiki?.i ? [`${turn.wiki.t}: ${turn.wiki.i} ${turn.wiki.f.join(' ')}`] : []).join('\n').slice(0, 2500);
   return `${turn.fixed ? `[${WHO[turn.as]}, he confirmed this] ` : ''}${turn.q}${again ? `\n\n(He has already seen these ideas: ${again}. Give clearly different directions.)` : ''}${notes ? `\n\n(Notes from his own lessons. Use them only if they fit, and ignore them otherwise:\n${notes})` : ''}`;
@@ -39,7 +40,7 @@ function note4(turn, again) {
 const readJSON = s => { const o = JSON.parse(String(s).replace(/^[^{]*/, '').replace(/[^}]*$/, '')); if (!o.answer && !o.ways?.length) throw Error('empty'); return o; };
 
 /* One request to one model. `think` is how much it may think first: the least that the model allows, because he is mid-conversation. */
-const gemBody = (talk, think) => ({ systemInstruction: { parts: [{ text: VOICE }] }, contents: talk, generationConfig: { temperature: 1, maxOutputTokens: 2500, responseMimeType: 'application/json', responseSchema: SHAPE, ...(think ? { thinkingConfig: { thinkingLevel: think } } : {}) } });
+const gemBody = (talk, think) => ({ systemInstruction: { parts: [{ text: `Today is ${day()}.\n${VOICE}` }] }, contents: talk, generationConfig: { temperature: 1, maxOutputTokens: 2500, responseMimeType: 'application/json', responseSchema: SHAPE, ...(think ? { thinkingConfig: { thinkingLevel: think } } : {}) } });
 const gemRead = d => readJSON((d.candidates?.[0]?.content?.parts || []).filter(p => !p.thought).map(p => p.text || '').join(''));
 const gemOne = async (m, talk, key, signal) => gemRead(await gemCall(`models/${m.id}:generateContent`, gemBody(talk, m.think), key, signal));
 const user = t => ({ role: 'user', parts: [{ text: t }] });
@@ -69,7 +70,7 @@ function askGemini(turn, again) {
 }
 /* Only for the private copy inside claude.ai, where the page may not call Google */
 async function askHost(turn, again) {
-  await ready; if (!sample) throw Error('no host'); const r = await sample(`${VOICE}\n\nReply only with JSON: {"speaker":"","answer":"","ways":[{"way":"","say":""}],"know":"","careful":"","mood":"calm"}\n\n${past(turn).map(p => 'NOTE: ' + p[0] + '\nREPLY: ' + p[1]).join('\n')}\nNOTE: ${note4(turn, again)}\nREPLY:`, { cache: false }); return readJSON(r.text);
+  await ready; if (!sample) throw Error('no host'); const r = await sample(`${VOICE}\n\nReply only with JSON: {"speaker":"","answer":"","ways":[{"way":"","say":""}],"know":"","careful":"","look":"","mood":"calm"}\n\n${past(turn).map(p => 'NOTE: ' + p[0] + '\nREPLY: ' + p[1]).join('\n')}\nNOTE: ${note4(turn, again)}\nREPLY:`, { cache: false }); return readJSON(r.text);
 }
 const why = e => e.bad ? 'Google did not accept the key. Make a new one and paste it again.' : e.code === 429 ? 'Your free Gemini limit is used up for now. It resets every day.' : e.code === 503 || e.code === 500 || e.slow || e.name === 'TimeoutError' ? 'Google\'s free service is overloaded at the moment. Try again in a minute.' : e.code === 403 ? 'Google refused this key. Its project may not have the free plan. Make a key in a new project.' : e instanceof TypeError ? 'The connection to Google failed.' : `Google said: ${String(e.message).slice(0, 160)}`;
 const aiOn = () => inClaude ? !!sample : !!gemKey();
@@ -79,7 +80,7 @@ async function aiTurn(turn, again) {
   try {
     const o = await (inClaude ? askHost : askGemini)(turn, again); if (!T.turns.includes(turn)) return;
     if (!turn.fixed && AS[o.speaker] && WHO[turn.as] !== o.speaker) turn.as = AS[o.speaker]; S.last = { q: turn.q, mode: turn.as === 'again' ? 'said' : turn.as };
-    turn.ai = { tell: clean1(o.answer), ways: (o.ways || []).slice(0, 4).map(w => [clean1(w.way), clean1(w.say)]).filter(w => w[0] || w[1]), know: clean1(o.know), care: clean1(o.careful), mood: o.mood };
+    turn.ai = { tell: clean1(o.answer), ways: (o.ways || []).slice(0, 4).map(w => [clean1(w.way), clean1(w.say)]).filter(w => w[0] || w[1]), know: clean1(o.know), care: clean1(o.careful), look: inClaude ? '' : clean1(o.look), mood: o.mood };
   } catch (e) { turn.note = inClaude ? '' : navigator.onLine ? 'These are saved ideas, not from Gemini. ' + why(e) : 'You are offline, so these are saved ideas.'; }
   turn.wait = false; drawTurn(turn); speak(talkFor(turn));
 }
