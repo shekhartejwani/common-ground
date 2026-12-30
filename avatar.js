@@ -1,13 +1,10 @@
-/* The guides. Pictures: Fluent Emoji 3D by Microsoft, MIT License, Copyright (c) Microsoft Corporation.
-   https://github.com/microsoft/fluentui-emoji */
-const FLUENT = 'https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/';
-const GUIDES = {
-  tara: { name: 'Tara', src: window.AV?.tara || FLUENT + 'Woman%20office%20worker/Medium/3D/woman_office_worker_3d_medium.png' },
-  kabir: { name: 'Kabir', src: window.AV?.kabir || FLUENT + 'Man%20office%20worker/Medium/3D/man_office_worker_3d_medium.png' }
-};
-function face(id, cls = '') {
-  const g = GUIDES[id] || GUIDES.tara;
-  return `<span class="face ${cls}" role="img" aria-label="${g.name}, your guide"><img src="${g.src}" alt="" width="256" height="256" crossorigin="anonymous" draggable="false"></span>`;
+/* The picture beside each reply: the user's own photo or logo if they add one, otherwise a plain glass orb. It stays in this browser. */
+const myPic = () => { const p = store.get('pic', ''); return /^data:image\/(webp|jpeg|png);base64,/.test(p) ? p : ''; };
+function face(id, cls = '') { const p = myPic(); return `<span class="face ${p ? '' : 'orb'} ${cls}" aria-hidden="true">${p ? `<img src="${p}" alt="" draggable="false">` : ''}</span>`; }
+const guide = () => 'me';
+const picHTML = () => `<label class="btn2 pic">${myPic() ? 'Change picture' : 'Add your own picture'}<input type="file" id="pic" accept="image/*"></label>${myPic() ? '<button type="button" class="lnk" id="picx">Remove</button>' : ''}<span class="mut sm" id="picsay" role="status"></span>`;
+function wirePic(done) {
+  const f = $('#pic'), x = $('#picx'); if (x) x.onclick = () => { store.set('pic', ''); done(); };
+  if (f) f.onchange = async () => { try { const b = await createImageBitmap(f.files[0]), n = Math.min(b.width, b.height), c = document.createElement('canvas'); c.width = c.height = 480; const k = c.getContext('2d'); k.fillStyle = '#fff'; k.fillRect(0, 0, 480, 480); k.drawImage(b, (b.width - n) / 2, Math.max(0, (b.height - n) * .3), n, n, 0, 0, 480, 480); store.set('pic', c.toDataURL('image/jpeg', .88)); done(); } catch { $('#picsay').textContent = 'That file could not be opened. Try a JPG or PNG photo.'; } };
 }
-const guide = () => GUIDES[store.get('guide', 'tara')] ? store.get('guide', 'tara') : 'tara';
 function speak(ms = 1500) { document.querySelectorAll('.face.on').forEach(f => { f.classList.add('talks'); setTimeout(() => f.classList.remove('talks'), ms); }); }
