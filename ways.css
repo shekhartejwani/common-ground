@@ -2,3 +2,6 @@
 .gem h3{font-size:17px;margin:18px 0 4px}.turn{scroll-margin-top:14px}@media(min-width:900px){.turn{scroll-margin-top:104px}}
 .ways{list-style:none;margin:6px 0 12px;padding:0;display:grid;gap:12px}.ways li{margin:0;padding-left:14px;border-left:3px solid light-dark(#bcd0f2,#40557d)}.ways b{display:block;font-size:18px;line-height:1.35}.ways span{display:block;color:var(--mut);font-size:16px;line-height:1.45}
 .know{background:light-dark(#eaf2fe,#22304d);border-radius:14px;padding:12px 16px;margin:0 0 10px;font-size:16px}.know b{display:block;font-size:13.500px;color:var(--mut)}
+/* Once Gemini is connected: one small line on the first screen, and nothing during a chat */
+.gem:has(#gemx){background:none;border:0;box-shadow:none;padding:4px 0;text-align:center}.gem:has(#gemx) h2{display:inline;font-size:15px;font-weight:600;color:var(--mut)}.gem:has(#gemx) h2+p:not(.mut){display:none}.gem:has(#gemx) p.mut{margin:4px 0}.gem #gemx{font-size:15px}
+.chat:has(.turn) #aibar:has(#gemx){display:none}
