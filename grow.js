@@ -21,3 +21,12 @@ readAs = q => !/^(meeting|what|how|should|can i|explain)\b/i.test(q) && ['died',
 byId.ilegacy.t = 'Handing over the business and the family story'; IDX.find(d => d.x.id === 'ilegacy').t.delete('pass');
 const thinkFirst = think;
 think = (q, m) => { if (m !== 'scene' || !['died', 'serious'].includes(LINES.find(l => l[1].test(q))?.[0])) return thinkFirst(q, m); const x = byId.ksad; T.set = true; S.sad = true; S.last = { q, mode: m }; return { mode: m, tell: two(x), say: 'I am so sorry. I do not have the right words.', alts: [['Then, only if they want to', 'Would you like to tell me about them?']], tip: x.care, topic: x, safe: true }; };
+/* Small household troubles */
+LINES.unshift(['broken', /\b(not|isn'?t|stopped|stops|never) work(ing|s)?\b|\bbroken?\b|broke down|leak(ing|s)?\b|out of order|repair|power cut|no (water|electricity|internet|signal)/i, { r: [`Oh, how tiresome.`, `That is the last thing you need.`], q: [`Is someone coming to look at it?`, `How long has it been like that?`, `Are you managing without it?`], c: `A small household trouble. Be sympathetic for a moment, offer a contact if you have a good one, then move on.` }]);
+/* When no saved line fits, stay short and neutral. Never pull in an unrelated topic. */
+const saidFirst = said, vague = /^(small|talk\w*|works?|working|thing|things|people|keep|move|moving|buying|good|first)$/;
+said = q => {
+  if (LINES.some(l => l[1].test(q)) || glossOf(q).length) return saidFirst(q);
+  sense(q); const words = toks(q).filter(w => !vague.test(w)).join(' '), x = setTopic(q).find(y => named(y, words)), a = x && [...(x.asks || []), x.ask].filter(Boolean).map(unq).find(v => !T.used.has(v)); if (a) T.used.add(a);
+  return { mode: 'said', say: a || choose([`Oh, I see. What happened?`, `Is that so? Do go on.`, `I see. How are you finding it?`, `Really? How did that come about?`], q), alts: [], topic: x, weak: !x };
+};
