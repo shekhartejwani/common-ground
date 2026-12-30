@@ -1,18 +1,29 @@
-/* Picture beside each reply */
+/* The drawn guides: shapes are in avatar.js, movement and expressions are here */
+.face svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.m,.ec{opacity:0}.mood-calm .calm,.mood-curious .calm,.mood-happy .happy,.mood-sad .sad,.mood-think .think{opacity:1}
+.bw,.pu,.eo,.hd,.bod,.hb,.chk{transition:transform .4s ease,opacity .4s}
+.hd,.hb{transform-origin:200px 310px}.bod{transform-origin:200px 410px}.bL{transform-origin:158px 150px}.bR{transform-origin:242px 150px}.eo{transform-origin:164px 181px}
+.mood-happy .bw{transform:translateY(-4px)}.mood-happy .eo{transform:scaleY(.86)}.mood-happy .chk{opacity:.6}
+.mood-sad .bL{transform:translateY(-2px) rotate(-12deg)}.mood-sad .bR{transform:translateY(-2px) rotate(12deg)}.mood-sad .hd,.mood-sad .hb{transform:rotate(-3.5deg) translateY(2px)}
+.mood-curious .bw{transform:translateY(-7px)}.mood-curious .hd,.mood-curious .hb{transform:rotate(3.5deg)}
+.mood-think .bL{transform:translateY(-7px) rotate(-3deg)}.mood-think .bR{transform:translateY(1px)}.mood-think .pu{transform:translate(calc(var(--d)*4px),-4px)}.mood-think .hd,.mood-think .hb{transform:rotate(2deg)}
+.on .hd,.on .hb{animation:sway 7s ease-in-out infinite}.on .bod{animation:breathe 4.200s ease-in-out infinite}.on .eo{animation:open 4.600s infinite}.on .ec{animation:shut 4.600s infinite}.on:not(.mood-think) .pu{animation:glance 9s ease-in-out infinite}
+@keyframes sway{0%,100%{rotate:-1deg;translate:0 0}50%{rotate:1deg;translate:0 -2px}}@keyframes breathe{50%{scale:1.006 1.014}}
+@keyframes open{0%,93.900%,97.100%,100%{opacity:1}94%,97%{opacity:0}}@keyframes shut{0%,93.900%,97.100%,100%{opacity:0}94%,97%{opacity:1}}
+@keyframes glance{0%,40%,58%,100%{translate:0 0}43%,55%{translate:calc(var(--d)*3px) 0}}
+.talks .m{opacity:0}.talks .t1{animation:v1 .52s infinite}.talks .t2{animation:v2 .52s infinite}.talks .calm{animation:v3 .52s infinite}.talks .bw{animation:lift 1.300s ease-in-out infinite}
+@keyframes v1{0%,34%,68%,84%{opacity:1}35%,67%,85%,100%{opacity:0}}@keyframes v2{0%,34%,68%,100%{opacity:0}35%,67%{opacity:1}}@keyframes v3{0%,84%{opacity:0}85%,100%{opacity:1}}@keyframes lift{40%{translate:0 -3px}}
+@media(prefers-reduced-motion:reduce){.face *{animation:none!important;transition:none!important}}
 .face{display:block;position:relative;flex:none;overflow:hidden;border-radius:50%;background:linear-gradient(165deg,#fdfeff,#d3e3fb 50%,#b3c4f3);box-shadow:0 0 0 1px #9fb6e055,0 2px 6px #3c64a01f}
-.face img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;margin:0;border-radius:0}
-.orb{background:radial-gradient(circle at 34% 28%,#fff 0 8%,#ffffff00 42%),radial-gradient(circle at 82% 84%,#f7c6dc 0,#f7c6dc00 52%),radial-gradient(circle at 16% 78%,#74adff 0,#74adff00 55%),linear-gradient(150deg,#d8e7ff,#8ea5f4)}
 .stage{height:auto;overflow:visible;padding:20px 0 18px;align-items:center}
-.face.big{width:132px;height:132px;margin:0;animation:none;box-shadow:0 0 0 6px light-dark(#ffffffb8,#33446a),0 18px 44px #3c64a038}
+.face.big{width:184px;height:184px;margin:0;animation:none;box-shadow:0 0 0 6px light-dark(#ffffffb8,#33446a),0 18px 44px #3c64a038}
 .face.side{width:92px;height:92px;box-shadow:0 0 0 4px light-dark(#ffffffb8,#33446a),0 10px 26px #3c64a02b}
-.face.mini,.rep .face{width:42px;height:42px}
+.face.mini,.rep .face{width:42px;height:42px}.rep .face.now{width:72px;height:72px}
 .hrow{align-items:center;margin-bottom:14px}.hrow h1{padding-bottom:0;margin-bottom:0}
-.big.talks{animation:glow 1.4s ease-in-out infinite}
-@keyframes glow{50%{box-shadow:0 0 0 12px light-dark(#ffffff80,#33446a88),0 18px 44px #3c64a038}}
-@media(min-width:900px){.stage{height:auto;padding-top:34px}.face.big{width:160px;height:160px}}
-@media(max-width:420px){.face.side{width:72px;height:72px}.hrow h1{padding-bottom:0}.rep .face{width:36px;height:36px}}
-.gbtn{border:2px solid transparent;border-radius:50%;padding:3px;background:none;line-height:0}.gbtn[aria-pressed=true]{border-color:var(--rose)}.gbtn .face.mini{width:56px;height:56px}
-.pic{position:relative;cursor:pointer;display:inline-flex;align-items:center}.pic input{position:absolute;inset:0;opacity:0;width:100%;cursor:pointer}.pic:focus-within{outline:3px solid var(--rose);outline-offset:2px}
+@media(min-width:900px){.stage{height:auto;padding-top:34px}.face.big{width:220px;height:220px}}
+@media(max-width:420px){.face.side{width:72px;height:72px}.hrow h1{padding-bottom:0}.rep .face{width:36px;height:36px}.rep .face.now{width:62px;height:62px}}
+.gbtn{display:inline-flex;align-items:center;gap:8px;border:2px solid transparent;border-radius:999px;padding:4px 16px 4px 4px;background:none}.gbtn[aria-pressed=true]{border-color:var(--rose);background:light-dark(#fff,#2c3d60)}.gbtn .face.mini{width:52px;height:52px}
+.hi{border:0;background:none;padding:0;border-radius:50%;cursor:pointer}
 /* Chat */
 .tell{font-size:17px;line-height:1.55;margin:0 0 10px}.cue{color:var(--mut);font-size:14px;margin:14px 0 2px}.next .q{margin:0 0 10px}
 .alt{margin:0 0 6px;padding-left:12px;border-left:2px solid light-dark(#c9d9f3,#3a4b6d)}.alt b{display:block;color:var(--mut);font-size:13px;font-weight:600}
@@ -21,4 +32,4 @@
 .gem{background:var(--card);border-radius:24px;padding:18px 20px;margin:20px 0}.gem h2{font-size:21px;margin:0 0 6px}.gem ol{padding-left:22px;margin:8px 0 14px}.gem li{margin:4px 0}.gem p{margin:8px 0}
 #gemk{flex:1;min-width:0;font:inherit;padding:12px 16px;border-radius:999px;border:1px solid light-dark(#c5d5ef,#3a4b6d);background:light-dark(#fff,#18233a);color:var(--ink)}#gemf{display:flex;gap:8px}
 .dots{display:flex;gap:6px;padding:8px 0;margin:0}.dots i{width:9px;height:9px;border-radius:50%;background:var(--rose);opacity:.3;animation:dt 1.1s infinite}.dots i:nth-child(2){animation-delay:.18s}.dots i:nth-child(3){animation-delay:.36s}@keyframes dt{40%{opacity:1}}
-@media(prefers-reduced-motion:reduce){.big.talks,.dots i{animation:none}}
+@media(prefers-reduced-motion:reduce){.dots i{animation:none}}
