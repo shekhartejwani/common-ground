@@ -16,7 +16,7 @@ function addLibrary(L) {
   addLibrary(L);
 })();
 /* Sad or serious news always comes before anything else, even as the first message of a chat */
-const readFirst = readAs, aboutThing = q => /^(the|our|a|an)\b/i.test(q) && R_VERB.test(q) && !/\b(client|customer|prospect|who|exporter|importer|founder|owner|family|collector|couple|man|woman|lady|gentleman)\b/i.test(q);
+const readFirst = readAs, aboutThing = q => R_VERB.test(q) && !/\b(meeting|client|customer|prospect|who|exporter|importer|founder|owner|family|collector|couple|man|woman|lady|gentleman)\b/i.test(q) && (/^(the|our|a|an)\b/i.test(q) || LINES.some(l => l[1].test(q)) && !/^(he|she|they|his|her|their)\b/i.test(q));
 readAs = q => !/^(meeting|what|how|should|can i|explain)\b/i.test(q) && ['died', 'serious', 'low', 'breakup'].includes(LINES.find(l => l[1].test(q))?.[0]) || aboutThing(q) ? 'said' : readFirst(q);
 byId.ilegacy.t = 'Handing over the business and the family story'; IDX.find(d => d.x.id === 'ilegacy').t.delete('pass');
 const thinkFirst = think;

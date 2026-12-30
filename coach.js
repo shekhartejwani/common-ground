@@ -52,8 +52,9 @@ Client: "My father started this in 1985." -> "1985! Nobody would have given him 
 Client: "Ship was late again." -> "Again? Your buyer must be losing patience by now."
 
 LIMITS: Never promise or predict returns, and never recommend a specific investment, product or medicine. If the client asks for one, he should say gracefully that he would like to understand more first and will come back properly. Never mention or hint at other clients. Stay neutral on politics and religion. Never help hide money or avoid tax. Do not make up facts, prices, dates, or experiences the banker has not had. If you are not sure of a fact, say so in "answer". With death, illness or distress be brief, gentle and leave business out. If anyone may be thinking of ending their life, tell the banker to ask directly, stay with them, and call Tele-MANAS on 14416 or 112.
-In "careful", add one short warning only if there is a real risk of offence, a rule being broken, or harm. Otherwise leave it empty.`;
-const SHAPE = { type: 'OBJECT', properties: { speaker: { type: 'STRING', enum: ['client', 'banker', 'meeting'] }, answer: { type: 'STRING' }, say: { type: 'STRING' }, other: { type: 'STRING' }, careful: { type: 'STRING' } }, required: ['speaker', 'answer', 'say', 'other', 'careful'] };
+In "careful", add one short warning only if there is a real risk of offence, a rule being broken, or harm. Otherwise leave it empty.
+In "mood", choose the expression a kind listener would have: "happy", "sad" (also for worry or trouble), "curious" or "calm".`;
+const SHAPE = { type: 'OBJECT', properties: { speaker: { type: 'STRING', enum: ['client', 'banker', 'meeting'] }, answer: { type: 'STRING' }, say: { type: 'STRING' }, other: { type: 'STRING' }, careful: { type: 'STRING' }, mood: { type: 'STRING', enum: ['happy', 'sad', 'curious', 'calm'] } }, required: ['speaker', 'answer', 'say', 'other', 'careful', 'mood'] };
 const AS = { client: 'said', banker: 'info', meeting: 'scene' }, WHO = { said: 'client', info: 'banker', craft: 'banker', again: 'banker', scene: 'meeting', hi: 'banker' };
 const clean1 = s => String(s || '').trim().replace(/^["“](.*)["”]$/s, '$1');
 const past = turn => T.turns.slice(0, turn.n).slice(-10).map(t => [`[${WHO[t.as]}] ${t.q}`, JSON.stringify({ speaker: WHO[t.as], answer: t.ai?.tell || t.r.tell || '', say: t.ai?.say || t.r.say || '', other: '', careful: '' })]);
@@ -71,17 +72,18 @@ async function askGemini(turn, again) {
 }
 /* Only for the private copy inside claude.ai, where the page may not call Google */
 async function askHost(turn, again) {
-  await ready; if (!sample) throw Error('no host'); const r = await sample(`${VOICE}\n\nReply only with JSON: {"speaker":"","answer":"","say":"","other":"","careful":""}\n\n${past(turn).map(p => 'NOTE: ' + p[0] + '\nREPLY: ' + p[1]).join('\n')}\nNOTE: ${note4(turn, again)}\nREPLY:`, { cache: false }); return readJSON(r.text);
+  await ready; if (!sample) throw Error('no host'); const r = await sample(`${VOICE}\n\nReply only with JSON: {"speaker":"","answer":"","say":"","other":"","careful":"","mood":"calm"}\n\n${past(turn).map(p => 'NOTE: ' + p[0] + '\nREPLY: ' + p[1]).join('\n')}\nNOTE: ${note4(turn, again)}\nREPLY:`, { cache: false }); return readJSON(r.text);
 }
 const aiOn = () => inClaude ? !!sample : !!gemKey();
+const talkFor = t => Math.min(4500, 900 + ((t.ai?.say || t.ai?.tell || t.r.say || t.r.tell || '').length) * 22);
 async function aiTurn(turn, again) {
   T.busy++; turn.wait = true; turn.note = ''; turn.ai = null; drawTurn(turn);
   try {
     const o = await (inClaude ? askHost : askGemini)(turn, again); if (!T.turns.includes(turn)) return;
     if (!turn.fixed && AS[o.speaker] && WHO[turn.as] !== o.speaker) turn.as = AS[o.speaker]; S.last = { q: turn.q, mode: turn.as === 'again' ? 'said' : turn.as };
-    turn.ai = { tell: clean1(o.answer), say: clean1(o.say), or: clean1(o.other), care: clean1(o.careful) };
+    turn.ai = { tell: clean1(o.answer), say: clean1(o.say), or: clean1(o.other), care: clean1(o.careful), mood: o.mood };
   } catch (e) { turn.note = inClaude ? '' : e.bad || e.code === 403 ? 'Google did not accept the key, so this is a saved line. Disconnect below and paste a new key.' : e.code === 429 ? 'The free Gemini limit is used up for now, so this is a saved line. It resets every day.' : navigator.onLine ? 'Gemini did not answer in time, so this is a saved line.' : 'You are offline, so this is a saved line.'; }
-  turn.wait = false; drawTurn(turn); speak();
+  turn.wait = false; drawTurn(turn); speak(talkFor(turn));
 }
 async function saveKey(k) {
   const el = $('#gemsay'); k = k.trim(); if (!k) return; el.textContent = 'Checking the key with Google…';
@@ -99,7 +101,7 @@ const WHOSE = { said: 'They said', info: 'You asked', craft: 'You asked', scene:
 const line = s => `<p class="q">${esc(s.startsWith('(') ? s : '“' + s + '”')}</p>`;
 function turnHTML(t) {
   const r = t.r, a = t.ai, tell = a ? a.tell : r.tell, say = a ? a.say : r.say, alts = a ? (a.or ? [['Or', a.or]] : []) : r.alts || [], last = t.n === T.turns.length - 1, w = t.wiki, hold = t.wait && !a, link = r.topic && (!a || named(r.topic, t.q)) ? r.topic : null, tip = a ? a.care : r.tip;
-  return `<p class="them"><b>${WHOSE[t.as]}${last && ['said', 'info', 'craft', 'hi'].includes(t.as) ? ` <button class="flip" data-n="${t.n}">${t.as === 'said' ? 'No, I am asking you' : 'No, they said it'}</button>` : ''}</b>${esc(t.q)}</p><div class="rep">${face(guide(), last ? 'on mini' : 'mini')}<div class="next">${hold ? '<p class="dots" role="status" aria-label="Thinking"><i></i><i></i><i></i></p></div></div>' : `
+  return `<p class="them"><b>${WHOSE[t.as]}${last && ['said', 'info', 'craft', 'hi'].includes(t.as) ? ` <button class="flip" data-n="${t.n}">${t.as === 'said' ? 'No, I am asking you' : 'No, they said it'}</button>` : ''}</b>${esc(t.q)}</p><div class="rep">${face(guide(), (last ? 'on now' : 'mini') + ' mood-' + moodOf(t))}<div class="next">${hold ? '<p class="dots" role="status" aria-label="Thinking"><i></i><i></i><i></i></p></div></div>' : `
   ${tell && (a || !(w && w.i && r.miss)) ? `<p class="tell">${esc(tell)}</p>` : ''}${w?.i && !a ? `<p class="tell">${esc(w.i)}</p>${w.f[0] ? `<p class="tell">${esc(w.f[0])}</p>` : ''}` : ''}${say ? (tell || (w?.i && !a) ? '<p class="cue">You could say</p>' : '') + line(say) : ''}
   ${alts.map(x => `<p class="alt"><b>${esc(x[0])}</b>${esc(x[1])}</p>`).join('')}${tip ? `<p class="careful">${esc(tip)}</p>` : ''}
   ${w === 1 ? '<p class="mut sm" role="status">Looking it up…</p>' : w === 0 && r.miss && !r.topic && !a ? `<p class="mut sm">${navigator.onLine ? 'I found nothing reliable online. Try fewer words.' : 'You are offline, so I could not look it up.'}</p>` : w?.i ? `<details><summary>More, and where this comes from</summary>${wikiHTML(w)}</details>` : ''}
@@ -125,18 +127,20 @@ function sendTurn(text, force, match) {
   T.turns.push(t); $('#hello')?.remove(); const tp = $('.top'); if (tp) tp.hidden = false; $('.qk').hidden = false; if (t.n) drawTurn(T.turns[t.n - 1]);
   $('#log').insertAdjacentHTML('beforeend', `<div class="turn" id="t${t.n}"></div>`); answer(t);
   $('#tq').value = ''; $('#tq').placeholder = 'What did they say? Or ask me anything'; $('#t' + t.n).scrollIntoView({ block: 'start' });
-  document.querySelectorAll('.face.on').forEach(f => { if (!f.closest('#t' + t.n)) f.classList.remove('on'); }); speak();
+  document.querySelectorAll('.face.on').forEach(f => { if (!f.closest('#t' + t.n)) f.classList.remove('on'); }); speak(talkFor(t));
 }
 const QUICK = [['They went quiet', 'went quiet'], ['They laughed', 'laugh'], ['They asked about other clients', 'other clients'], ['They are upset', 'i am upset'], ['Time to finish', 'have to go']];
 function talkView() {
   const g = guide(), h = new Date().getHours();
-  main.innerHTML = `<div class="wrap chat"><div id="log" aria-live="polite">${T.turns.length ? `<div class="row top"><p class="mut sm" id="topic">${T.topics[0] ? 'Topic: ' + esc(T.topics[0].t) : ''}</p><button class="btn2" id="tn">New chat</button></div>` + T.turns.map(t => `<div class="turn" id="t${t.n}">${turnHTML(t)}</div>`).join('') : `<div id="hello"><div class="stage">${face(g, 'on big')}</div><div class="panel"><p class="mut">${h < 12 ? 'Good morning' : h < 17 ? 'Good afternoon' : 'Good evening'}.</p><h1 class="ch">Who are you meeting today?</h1><p>Tell me about them, type what they just said, or ask me anything. I will work out which it is.</p>${inClaude || gemKey() ? '' : '<p><button class="btn" id="togem">Connect the free AI for natural replies</button></p>'}<div class="pick">${['Coal exporter who wants to expand', 'She wears a Cartier watch', 'His son is going to study in London', 'How do I start with a quiet client?', 'What is a family office?'].map(e => `<button class="btn2 st">${e}</button>`).join('')}</div><div class="row who">${picHTML()}</div></div></div><div class="row top" hidden><p class="mut sm" id="topic"></p><button class="btn2" id="tn">New chat</button></div>`}</div><div id="aibar"></div></div>
+  main.innerHTML = `<div class="wrap chat"><div id="log" aria-live="polite">${T.turns.length ? `<div class="row top"><p class="mut sm" id="topic">${T.topics[0] ? 'Topic: ' + esc(T.topics[0].t) : ''}</p><button class="btn2" id="tn">New chat</button></div>` + T.turns.map(t => `<div class="turn" id="t${t.n}">${turnHTML(t)}</div>`).join('') : `<div id="hello"><div class="stage"><button type="button" class="hi" aria-label="${GUIDES[g].name}. Tap to see an expression">${face(g, 'on big mood-happy')}</button></div><div class="panel"><p class="mut">${h < 12 ? 'Good morning' : h < 17 ? 'Good afternoon' : 'Good evening'}, I am ${GUIDES[g].name}.</p><h1 class="ch">Who are you meeting today?</h1><p>Tell me about them, type what they just said, or ask me anything. I will work out which it is.</p>${inClaude || gemKey() ? '' : '<p><button class="btn" id="togem">Connect the free AI for natural replies</button></p>'}<div class="pick">${['Coal exporter who wants to expand', 'She wears a Cartier watch', 'His son is going to study in London', 'How do I start with a quiet client?', 'What is a family office?'].map(e => `<button class="btn2 st">${e}</button>`).join('')}</div><div class="row who"><span class="mut sm">Your guide</span>${Object.keys(GUIDES).map(k => `<button type="button" class="gbtn" data-g="${k}" aria-pressed="${k === g}">${face(k, 'mini')}<span>${GUIDES[k].name}</span></button>`).join('')}</div></div></div><div class="row top" hidden><p class="mut sm" id="topic"></p><button class="btn2" id="tn">New chat</button></div>`}</div><div id="aibar"></div></div>
   <form class="say" id="tf"><div class="wrap"><div class="qk" ${T.turns.length ? '' : 'hidden'}>${QUICK.map((k, i) => `<button type="button" class="btn2" data-q="${i}">${k[0]}</button>`).join('')}</div><div class="in"><label for="tq" hidden>What they said, or your question</label><input type="text" id="tq" autocomplete="off" placeholder="${T.turns.length ? 'What did they say? Or ask me anything' : 'A client, their words, or a question'}"><button class="btn">Send</button></div></div></form>`;
-  wirePic(talkView); const tg = $('#togem'); if (tg) tg.onclick = () => { $('.gem')?.scrollIntoView({ block: 'start', behavior: 'smooth' }); $('#gemk')?.focus({ preventScroll: true }); };
+  main.querySelectorAll('[data-g]').forEach(b => b.onclick = () => { store.set('guide', b.dataset.g); talkView(); });
+  const hb = $('.hi'), hf = hb?.firstElementChild, seq = ['curious', 'think', 'sad', 'happy', 'calm']; let si = 0; if (hb) { hb.onclick = () => setMood(hf, seq[si++ % 5]); setTimeout(() => { if (!si) setMood(hf, 'calm'); }, 5000); }
+  const tg = $('#togem'); if (tg) tg.onclick = () => { $('.gem')?.scrollIntoView({ block: 'start', behavior: 'smooth' }); $('#gemk')?.focus({ preventScroll: true }); };
   $('#log').onclick = e => { const b = e.target.closest('.flip,.more'); if (!b) return; const t = T.turns[b.dataset.n]; if (b.classList.contains('flip')) { t.as = t.as === 'said' ? (R_CRAFT.some(r => r.test(t.q)) ? 'craft' : 'info') : 'said'; t.wiki = undefined; t.fixed = true; } answer(t, b.classList.contains('more') ? t.ai?.say || t.r.say : ''); };
   $('#tf').onsubmit = e => { e.preventDefault(); sendTurn($('#tq').value); };
   main.querySelectorAll('.st').forEach(b => b.onclick = () => sendTurn(b.textContent));
   main.querySelectorAll('[data-q]').forEach(b => b.onclick = () => sendTurn(QUICK[b.dataset.q][0], 'said', QUICK[b.dataset.q][1]));
   $('#tn').onclick = () => { Object.assign(T, { turns: [], topics: [], used: new Set(), set: false }); resetMind(); T.busy++; talkView(); scrollTo(0, 0); };
-  drawAI(); if (!T.turns.length) speak(1800); if (T.turns.length) $('#t' + (T.turns.length - 1)).scrollIntoView({ block: 'start' });
+  drawAI(); if (!T.turns.length) speak(2200); if (T.turns.length) $('#t' + (T.turns.length - 1)).scrollIntoView({ block: 'start' });
 }
