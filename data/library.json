@@ -1,18 +1,85 @@
 {
- "day": "2026-12-30",
+ "day": "2026-12-31",
  "onday": [
   {
-   "y": 1940,
-   "t": "The Arroyo Seco Parkway, one of the first freeways built in the U.S., connecting downtown Los Angeles with Pasadena, California, was officially dedicated.",
-   "u": "https://en.wikipedia.org/wiki/Arroyo_Seco_Parkway"
+   "y": 1999,
+   "t": "Russian prime minister Vladimir Putin became acting president upon President Boris Yeltsin's unexpected resignation.",
+   "u": "https://en.wikipedia.org/wiki/Vladimir_Putin"
   },
   {
-   "y": 1902,
-   "t": "The Discovery Expedition under Robert Falcon Scott attained a new Farthest South point in Antarctica.",
-   "u": "https://en.wikipedia.org/wiki/Discovery_Expedition"
+   "y": 1998,
+   "t": "The European Exchange Rate Mechanism froze the exchange rates of the legacy currencies in the eurozone, establishing the value of the euro.",
+   "u": "https://en.wikipedia.org/wiki/European_Exchange_Rate_Mechanism"
+  },
+  {
+   "y": 1983,
+   "t": "Two Australian biologists published an article titled \"A Synopsis of the Class Reptilia in Australia\", initiating the Wells and Wellington affair.",
+   "u": "https://en.wikipedia.org/wiki/Wells_and_Wellington_affair"
+  },
+  {
+   "y": 1981,
+   "t": "Ghanaian president Hilla Limann and his government were overthrown and replaced by a military junta led by Flight lieutenant Jerry Rawlings.",
+   "u": "https://en.wikipedia.org/wiki/Hilla_Limann"
   }
  ],
  "items": [
+  {
+   "t": "Machu Picchu",
+   "g": "Good to talk about",
+   "d": "15th-century Inca citadel in Peru",
+   "i": "Machu Picchu is a 15th-century Inca citadel located in the Eastern Cordillera of southern Peru on a mountain ridge at 2,430 meters. It is situated in the Machupicchu District of Urubamba Province about 80 kilometers northwest of Cusco, above the Sacred Valley and along the Urubamba River, which forms a deep canyon with a subtropical mountain climate.",
+   "f": [
+    "Though Bingham was not the first to visit the ruins, he was considered the scientific discoverer who brought Machu Picchu to international attention.",
+    "In the late 16th century, Spaniards who had gained control of the area documented that indigenous individuals mentioned returning to \"Huayna Picchu\", the name that is believed to be originally given to the site by locals.",
+    "As was the case with Machu Picchu, the site was so heavily overgrown that Bingham could only note a few of the buildings.",
+    "Evidence suggests it was originally roofed by a three‑wall timber truss system resting on wooden beams and pilasters set into side pockets in the masonry."
+   ],
+   "a": [
+    "\"How would you explain it to a complete beginner?\"",
+    "\"How did you first come across it?\"",
+    "\"What do most people get wrong about it?\""
+   ],
+   "u": "https://en.wikipedia.org/wiki/Machu_Picchu",
+   "on": "2026-12-31"
+  },
+  {
+   "t": "Unicorn",
+   "g": "Ideas",
+   "d": "Legendary single-horned horse-like creature",
+   "i": "The unicorn is a legendary creature that has been described since antiquity as a beast with a single large, pointed, spiraling horn projecting from its forehead. In European literature and art, the unicorn has, for the last thousand years or so, been depicted as a white horse- or goat-like animal with a long, straight horn with spiraling grooves, cloven hooves, and sometimes a goat's beard.",
+   "f": [
+    "In South Asia, the unicorn is only seen during the Indus Valley period, and disappeared in South Asian art after this.",
+    "The unicorn, tamable only by a virgin woman, was well established in medieval lore by the time Marco Polo described them as \"scarcely smaller than elephants.",
+    "The myths refer to a beast with one horn that can only be tamed by a virgin; subsequently, some writers translated this into an allegory for Christ's relationship with the Virgin Mary.",
+    "The famous late Gothic series of seven tapestry hangings The Hunt of the Unicorn are a high point in European tapestry manufacture, combining both secular and religious themes."
+   ],
+   "a": [
+    "\"How would you explain it to a complete beginner?\"",
+    "\"How did you first come across it?\"",
+    "\"What do most people get wrong about it?\""
+   ],
+   "u": "https://en.wikipedia.org/wiki/Unicorn",
+   "on": "2026-12-31"
+  },
+  {
+   "t": "Radio broadcasting",
+   "g": "Technology",
+   "d": "Transmission of radio waves intended to reach a wide audience",
+   "i": "Radio broadcasting is the transmission of signals, especially audio, to receivers using radio waves over a wide area. Listeners require a broadcast radio receiver to receive these signals.",
+   "f": [
+    "Lee de Forest established experimental station 2XG in the Highbridge section of New York City, which was one of the first to use a vacuum-tube transmitter.",
+    "In 1921, de Forest described 6XC as the \"first radio-telephone station devoted solely\" to broadcasting to the public.",
+    "AM radio transmitters can transmit audio frequencies up to 15 kHz, but most receivers are only capable of reproducing frequencies up to 5 kHz or less.",
+    "Edwin Howard Armstrong invented wide-band FM radio in the early 1930s to overcome the problem of radio-frequency interference, which plagued AM radio reception."
+   ],
+   "a": [
+    "\"How would you explain it to a complete beginner?\"",
+    "\"How did you first come across it?\"",
+    "\"What do most people get wrong about it?\""
+   ],
+   "u": "https://en.wikipedia.org/wiki/Radio_broadcasting",
+   "on": "2026-12-31"
+  },
   {
    "t": "Asiatic lion",
    "g": "Good to talk about",
