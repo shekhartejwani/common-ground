@@ -1,28 +1,85 @@
 {
- "day": "2026-12-31",
+ "day": "2027-01-01",
  "onday": [
   {
-   "y": 1999,
-   "t": "Russian prime minister Vladimir Putin became acting president upon President Boris Yeltsin's unexpected resignation.",
-   "u": "https://en.wikipedia.org/wiki/Vladimir_Putin"
+   "y": 2019,
+   "t": "The NASA space probe New Horizons flew by the trans-Neptunian object Arrokoth, making it the farthest object visited by a spacecraft.",
+   "u": "https://en.wikipedia.org/wiki/NASA"
+  },
+  {
+   "y": 2005,
+   "t": "Jeanna Giese, the first known rabies survivor who did not receive the vaccine, was discharged from Children's Wisconsin.",
+   "u": "https://en.wikipedia.org/wiki/Jeanna_Giese"
   },
   {
    "y": 1998,
-   "t": "The European Exchange Rate Mechanism froze the exchange rates of the legacy currencies in the eurozone, establishing the value of the euro.",
-   "u": "https://en.wikipedia.org/wiki/European_Exchange_Rate_Mechanism"
+   "t": "Argentinian physicist Juan Maldacena published a landmark paper initiating the study of AdS/CFT correspondence, which links string theory and quantum gravity.",
+   "u": "https://en.wikipedia.org/wiki/Juan_Maldacena"
   },
   {
-   "y": 1983,
-   "t": "Two Australian biologists published an article titled \"A Synopsis of the Class Reptilia in Australia\", initiating the Wells and Wellington affair.",
-   "u": "https://en.wikipedia.org/wiki/Wells_and_Wellington_affair"
-  },
-  {
-   "y": 1981,
-   "t": "Ghanaian president Hilla Limann and his government were overthrown and replaced by a military junta led by Flight lieutenant Jerry Rawlings.",
-   "u": "https://en.wikipedia.org/wiki/Hilla_Limann"
+   "y": 1995,
+   "t": "The World Trade Organization, the international organization designed to supervise and liberalize international trade, came into being, replacing the General Agreement on Tariffs and Trade.",
+   "u": "https://en.wikipedia.org/wiki/World_Trade_Organization"
   }
  ],
  "items": [
+  {
+   "t": "S. H. Raza",
+   "g": "Good to talk about",
+   "d": "Indian painter",
+   "i": "Sayed Haider Raza was an Indian painter who lived and worked in France for most of his career. He moved to France in 1950, marrying the French artist Janine Mongillat in 1959.",
+   "f": [
+    "The group had its first show in 1948.",
+    "Krishen Khanna speaks of the first exhibition Raza, Akbar Padamsee and F.",
+    "School of Art, Mumbai, before moving to France in October 1950 to study at the École Nationale supérieure des Beaux-Arts, Paris on a Government of France scholarship.",
+    "The year of 1947 proved to be a very important year for him."
+   ],
+   "a": [
+    "\"What do you admire most about S. H. Raza?\"",
+    "\"Did you ever see or meet them?\"",
+    "\"What do people get wrong about them?\""
+   ],
+   "u": "https://en.wikipedia.org/wiki/S._H._Raza",
+   "on": "2027-01-01"
+  },
+  {
+   "t": "Lamb and mutton",
+   "g": "Everyday life",
+   "d": "Meat of domestic sheep",
+   "i": "Lamb and mutton, collectively sheep meat, is meat from the domestic sheep, Ovis aries. It is generally divided into three types: lamb, from sheep in their first year; hogget, from sheep in their second; and mutton, from older sheep.",
+   "f": [
+    "Outside of the OECD, the largest per capita consumer overall is Mongolia, with 45.1 kg.",
+    "Average per-capita consumption of lamb in the United States is only 400 grams per year.",
+    "In ancient times, sheep was eaten during work in the countryside, while abbacchio was consumed only during the Easter holidays.",
+    "The rib chops include a rib bone; the loin chops include only a chine bone."
+   ],
+   "a": [
+    "\"How would you explain it to a complete beginner?\"",
+    "\"How did you first come across it?\"",
+    "\"What do most people get wrong about it?\""
+   ],
+   "u": "https://en.wikipedia.org/wiki/Lamb_and_mutton",
+   "on": "2027-01-01"
+  },
+  {
+   "t": "Herb",
+   "g": "Everyday life",
+   "d": "Plant used for food, medicine or perfume",
+   "i": "Herbs are a widely distributed and widespread group of plants, excluding vegetables, with savory or aromatic properties that are used for flavoring and garnishing food, for medicinal purposes, or for fragrances. Culinary use typically distinguishes herbs from spices.",
+   "f": [
+    "In 162 CE, the physician Galen was known for concocting complicated herbal remedies that contained up to 100 ingredients.",
+    "Herbs have long been used as the basis of traditional Chinese herbal medicine, with usage dating as far back as the first century CE and far before.",
+    "Originally, there was always doubt in ancient societies, especially in the sceptical medium of western traditions, as to the efficacy of herbal medicines.",
+    "Famous herbalist of the Western tradition include Avicenna, Galen, Paracelsus, Culpepper and the botanically inclined Eclectic physicians of 19th century/early 20th century America."
+   ],
+   "a": [
+    "\"Who makes the best one you have ever had?\"",
+    "\"Is there a right way to have it?\"",
+    "\"Does it remind you of somewhere?\""
+   ],
+   "u": "https://en.wikipedia.org/wiki/Herb",
+   "on": "2027-01-01"
+  },
   {
    "t": "Machu Picchu",
    "g": "Good to talk about",
