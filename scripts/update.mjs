@@ -45,13 +45,22 @@ const nf = (n, d = 0) => Number(n).toLocaleString('en-US', { minimumFractionDigi
 const fx = await safe('Exchange rates', async () => { const { rates: r } = await (await get('https://open.er-api.com/v6/latest/USD')).json(); return [['1 US dollar', '₹' + nf(r.INR, 2)], ['1 euro', '₹' + nf(r.INR / r.EUR, 2)], ['1 British pound', '₹' + nf(r.INR / r.GBP, 2)], ['1 UAE dirham', '₹' + nf(r.INR / r.AED, 2)]]; }, (old.figs || []).slice(0, 4));
 const cr = await safe('Gold and Bitcoin', async () => { const c = await (await get('https://api.coingecko.com/api/v3/simple/price?ids=bitcoin,pax-gold&vs_currencies=usd')).json(); return [['Gold, 1 ounce (by gold token)', '$' + nf(c['pax-gold'].usd)], ['Bitcoin', '$' + nf(c.bitcoin.usd)]]; }, (old.figs || []).slice(4));
 
-const LANDS = ['Q668', 'Q30', 'Q145', 'Q148', 'Q17', 'Q334', 'Q878', 'Q851', 'Q846', 'Q801', 'Q142', 'Q183', 'Q38', 'Q29', 'Q28', 'Q159', 'Q16', 'Q408', 'Q155', 'Q884', 'Q252', 'Q902', 'Q837', 'Q258', 'Q114', 'Q1033'];
+// Wikipedia's list is kept up to date by many editors. Wikidata, used before, named former leaders and showed codes for some names.
+const LANDS = ['India', 'United States', 'United Kingdom', 'China', 'Japan', 'Singapore', 'United Arab Emirates', 'Saudi Arabia', 'Qatar', 'Israel', 'France', 'Germany', 'Italy', 'Spain', 'Hungary', 'Russia', 'Canada', 'Australia', 'Brazil', 'South Korea', 'Indonesia', 'Bangladesh', 'Nepal', 'South Africa', 'Kenya', 'Nigeria'];
 const leaders = await safe('World leaders', async () => {
-  const q = `SELECT ?c ?cLabel ?s ?sLabel ?g ?gLabel WHERE { VALUES ?c { ${LANDS.map(x => 'wd:' + x).join(' ')} } OPTIONAL { ?c wdt:P35 ?s } OPTIONAL { ?c wdt:P6 ?g } SERVICE wikibase:label { bd:serviceParam wikibase:language "en". } }`;
-  const b = (await (await get('https://query.wikidata.org/sparql?query=' + encodeURIComponent(q), { Accept: 'application/sparql-results+json' })).json()).results.bindings, m = {};
-  for (const r of b) { const k = r.c.value.split('/').pop(), v = m[k] ??= { n: r.cLabel.value.replace("People's Republic of China", 'China'), s: new Set(), g: new Set() }; if (r.sLabel) v.s.add(r.sLabel.value); if (r.gLabel) v.g.add(r.gLabel.value); }
-  const rows = LANDS.filter(k => m[k]).map(k => { const { n, s, g } = m[k], S = [...s].join(' / '), G = [...g].join(' / '); return [n, S === G || !G ? S : !S ? G : `${G} (government). ${S} (head of state)`]; }).filter(r => r[1]);
-  if (rows.length < 20) throw Error('too few'); return rows;
+  const h = (await (await get('https://en.wikipedia.org/w/api.php?' + new URLSearchParams({ action: 'parse', format: 'json', page: 'List of current heads of state and government', prop: 'text', redirects: 1 }), { 'User-Agent': 'CommonGroundBot/1.0 (https://github.com/shekhartejwani/common-ground)' })).json()).parse.text['*'];
+  const m = {}; let land = '';
+  for (const [, row] of h.matchAll(/<tr[^>]*>([\s\S]*?)<\/tr>/g)) {
+    const th = row.match(/<th scope="row"[\s\S]*?<\/th>/); if (th) land = plain([...th[0].matchAll(/<a [^>]*>([^<]+)<\/a>/g)].at(-1)?.[1]);
+    if (!land) continue;
+    for (const [, td] of row.matchAll(/<td[^>]*>([\s\S]*?)<\/td>/g)) for (const part of td.replace(/<sup[\s\S]*?<\/sup>/g, '').split(/<br ?\/?>|<\/?li>|<\/?p>/)) {
+      const [, office, name] = plain(part).match(/^(.{3,60}?) – (.{3,60})$/) || []; if (!name || /^Q\d+$/.test(name) || /governor.general/i.test(office)) continue;
+      const l = m[land] ??= [], i = l.findIndex(x => x.startsWith(name + ' (')), t = `${name} (${office})`; // one line per person, under the best-known title
+      if (i < 0) l.push(t); else if (/^(President|Prime Minister)$/.test(office)) l[i] = t;
+    }
+  }
+  const rows = LANDS.filter(k => m[k]).map(k => [k, m[k].reverse().join('. ')]);
+  if (rows.length < 22) throw Error('too few: ' + rows.length); return rows;
 }, old.leaders || []);
 
 // One good conversation topic a day, in turn
