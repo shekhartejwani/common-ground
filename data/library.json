@@ -1,28 +1,85 @@
 {
- "day": "2027-01-01",
+ "day": "2027-01-02",
  "onday": [
   {
-   "y": 2019,
-   "t": "The NASA space probe New Horizons flew by the trans-Neptunian object Arrokoth, making it the farthest object visited by a spacecraft.",
-   "u": "https://en.wikipedia.org/wiki/NASA"
+   "y": 2004,
+   "t": "The Stardust space probe flew by the comet Wild 2 and collected particle samples from its coma, which were later returned to Earth.",
+   "u": "https://en.wikipedia.org/wiki/Stardust_(spacecraft)"
   },
   {
-   "y": 2005,
-   "t": "Jeanna Giese, the first known rabies survivor who did not receive the vaccine, was discharged from Children's Wisconsin.",
-   "u": "https://en.wikipedia.org/wiki/Jeanna_Giese"
+   "y": 1991,
+   "t": "Sharon Pratt Dixon was sworn in as the mayor of Washington, D.C., becoming the first African-American woman to hold the position.",
+   "u": "https://en.wikipedia.org/wiki/Sharon_Pratt"
   },
   {
-   "y": 1998,
-   "t": "Argentinian physicist Juan Maldacena published a landmark paper initiating the study of AdS/CFT correspondence, which links string theory and quantum gravity.",
-   "u": "https://en.wikipedia.org/wiki/Juan_Maldacena"
+   "y": 1967,
+   "t": "Ronald Reagan began his career in government when he was sworn in as the 33rd governor of California.",
+   "u": "https://en.wikipedia.org/wiki/Ronald_Reagan"
   },
   {
-   "y": 1995,
-   "t": "The World Trade Organization, the international organization designed to supervise and liberalize international trade, came into being, replacing the General Agreement on Tariffs and Trade.",
-   "u": "https://en.wikipedia.org/wiki/World_Trade_Organization"
+   "y": 1959,
+   "t": "Luna 1 (replica pictured), the first spacecraft to reach the vicinity of the Moon, was launched by a Vostok rocket from the Baikonur Cosmodrome in the Soviet Union.",
+   "u": "https://en.wikipedia.org/wiki/Luna_1"
   }
  ],
  "items": [
+  {
+   "t": "Coffee",
+   "g": "Good to talk about",
+   "d": "Brewed beverage",
+   "i": "Coffee is a beverage brewed from roasted, ground coffee beans. Dark-colored and bitter, coffee has a stimulating effect on humans due to its caffeine content; however decaffeinated coffee is also commercially available.",
+   "f": [
+    "Its consumption first appears in Yemen, particularly in regions such as Aden, Mocha and Zabid during the 15th century.",
+    "Within the Ottoman Empire, the first coffeehouse opened in 1555 in Tahtakale, Istanbul.",
+    "The first European coffeehouse outside of the Ottoman Empire opened in Venice in 1647.",
+    "The first exports of Indonesian coffee from Java to the Netherlands occurred in 1711."
+   ],
+   "a": [
+    "\"Who makes the best one you have ever had?\"",
+    "\"Is there a right way to have it?\"",
+    "\"Does it remind you of somewhere?\""
+   ],
+   "u": "https://en.wikipedia.org/wiki/Coffee",
+   "on": "2027-01-02"
+  },
+  {
+   "t": "Pyramid",
+   "g": "Technology",
+   "d": "Structure shaped as a geometric pyramid",
+   "i": "A pyramid is a structure whose visible surfaces are triangular in broad outline and converge toward the top, making the appearance roughly a pyramid in the geometric sense. The base of a pyramid can be of any polygon shape, such as triangular or quadrilateral, and its surface-lines either filled or stepped.",
+   "f": [
+    "At 17 metres in height it is the largest pre-colonial architectural monument in Gao.",
+    "The first base section was 60 ft in circumference and 3 ft in height.",
+    "Constructed from the 3rd century BC to the 9th century AD, this pyramid is the world's largest monument, and is still not fully excavated.",
+    "Among the largest and best-known of these structures is Monks Mound at the site of Cahokia in what became Illinois, completed around 1100 AD."
+   ],
+   "a": [
+    "\"How would you explain it to a complete beginner?\"",
+    "\"How did you first come across it?\"",
+    "\"What do most people get wrong about it?\""
+   ],
+   "u": "https://en.wikipedia.org/wiki/Pyramid",
+   "on": "2027-01-02"
+  },
+  {
+   "t": "India",
+   "g": "Places",
+   "d": "Country in South Asia",
+   "i": "India, officially the Republic of India, is a country in South Asia. It is the world's seventh-largest country by area and its most populous.",
+   "f": [
+    "In the 6th and 7th centuries, the first devotional hymns were composed in Tamil.",
+    "A second urbanisation took place in India by the middle-first-millennium BCE.",
+    "The rise of the two religions was a backdrop to the emergence of the first loose-knit, geographically extensive power in South Asia, the Maurya Empire.",
+    "A modern rendering of the historical name Bharatavarsha, which applied originally to North India, Bharat gained increased currency from the mid-19th century as a native name for India."
+   ],
+   "a": [
+    "\"What should a first-time visitor not miss?\"",
+    "\"What is the best time of year to go?\"",
+    "\"Is it a place to visit or a place to live?\""
+   ],
+   "u": "https://en.wikipedia.org/wiki/India",
+   "on": "2027-01-02"
+  },
   {
    "t": "S. H. Raza",
    "g": "Good to talk about",
